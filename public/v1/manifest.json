@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-11-19",
+  "generated": "2026-11-27",
   "engines": [
     {
       "id": "gen1recomp",
@@ -8729,8 +8729,8 @@
         "name": "ElvieBlooms",
         "url": "https://github.com/ElvieBlooms/facets"
       },
-      "version": "1.3.1",
-      "releasedAt": "2026-11-18",
+      "version": "1.3.3",
+      "releasedAt": "2026-11-25",
       "license": {
         "spdx": "MIT"
       },
@@ -8745,9 +8745,9 @@
         }
       ],
       "download": {
-        "url": "https://github.com/ElvieBlooms/facets/releases/download/v1.3.1/facets-1.3.1.zip",
-        "sizeBytes": 5608781,
-        "sha256": "2000f2f6a65ece92f8848f110a069725b8931df12917722fc083181df9988d02",
+        "url": "https://github.com/ElvieBlooms/facets/releases/download/v1.3.3/facets-1.3.3.zip",
+        "sizeBytes": 5637022,
+        "sha256": "62b37c4bfc7b73f3430203007edc4a44a34519e62e8c5cbd3bfc443f288e7eaf",
         "manifestPath": "facets/manifest.json"
       },
       "engine": {
@@ -8912,8 +8912,8 @@
         "name": "ElvieBlooms",
         "url": "https://github.com/ElvieBlooms/name_tags"
       },
-      "version": "1.3.0",
-      "releasedAt": "2026-11-13",
+      "version": "1.4.1",
+      "releasedAt": "2026-11-27",
       "license": {
         "spdx": "MIT"
       },
@@ -8924,9 +8924,9 @@
       "target": "Gen1Recomp",
       "screenshots": [],
       "download": {
-        "url": "https://github.com/ElvieBlooms/name_tags/releases/download/v1.3.0/name_tags-1.3.0.zip",
-        "sizeBytes": 55354,
-        "sha256": "c98dcf6f58f11789e533d6b28b7c9f1c1a7e6650c1b726a1c8c0dc5bb884560f",
+        "url": "https://github.com/ElvieBlooms/name_tags/releases/download/v1.4.1/name_tags-1.4.1.zip",
+        "sizeBytes": 68000,
+        "sha256": "d6fb6ec583d5796f846a183ad1d2bcde7bc26f243f857aca52ac5c83d7a9f61d",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -9017,8 +9017,8 @@
         "name": "Wooble",
         "url": "https://github.com/poooooby/wilds-of-hoenn"
       },
-      "version": "2.0.6",
-      "releasedAt": "2026-11-19",
+      "version": "2.1.2",
+      "releasedAt": "2026-11-23",
       "license": {
         "spdx": "MIT"
       },
@@ -9042,9 +9042,9 @@
         }
       ],
       "download": {
-        "url": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.0.6/vivid-worlds-v2.0.6.zip",
-        "sizeBytes": 39063440,
-        "sha256": "08af72192b3ee887b62e01114c82bcc5c64b12e1acfc00ae0d4a0f67bc22d5cd",
+        "url": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.1.2/vivid-worlds-v2.1.2.zip",
+        "sizeBytes": 39244484,
+        "sha256": "f00f0494abc9fb3859907c103f27eed668e93b20d79b1afc80455a56170b386a",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -9090,8 +9090,8 @@
         "name": "poooooby",
         "url": "https://github.com/poooooby/PlayNav"
       },
-      "version": "1.3.0",
-      "releasedAt": "2026-11-14",
+      "version": "1.3.2",
+      "releasedAt": "2026-11-24",
       "license": {
         "spdx": "MIT"
       },
@@ -9121,9 +9121,9 @@
         }
       ],
       "download": {
-        "url": "https://github.com/poooooby/PlayNav/releases/download/v1.3.0/play_nav-1.3.0.zip",
-        "sizeBytes": 4492817,
-        "sha256": "3078b4a15a1e8608c6f077953b995d038ce817b074e35559f629231efa82fe09",
+        "url": "https://github.com/poooooby/PlayNav/releases/download/v1.3.2/play_nav-1.3.2.zip",
+        "sizeBytes": 4494788,
+        "sha256": "5e408fbcaa3cb21f5f90a18a47ea185b4589a19384905773a0275c259f0e9dc8",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -9318,8 +9318,8 @@
         "name": "ElvieBlooms",
         "url": "https://github.com/ElvieBlooms/prism_importer"
       },
-      "version": "0.3.0",
-      "releasedAt": "2026-11-09",
+      "version": "0.4.0",
+      "releasedAt": "2026-11-25",
       "license": {
         "spdx": "MIT"
       },
@@ -9330,10 +9330,10 @@
       "target": "Gen1Recomp",
       "screenshots": [],
       "download": {
-        "url": "https://github.com/ElvieBlooms/prism_importer/releases/download/v0.3.0/prism_importer-0.3.0.zip",
-        "sizeBytes": 40953,
-        "sha256": "be898f393c8d11f49fa623510b3d9acaa1f359b37d3a8d93a30668f39dd79bf1",
-        "manifestPath": "manifest.json"
+        "url": "https://github.com/ElvieBlooms/prism_importer/releases/download/v0.4.0/prism_importer-0.4.0.zip",
+        "sizeBytes": 49652,
+        "sha256": "beabc665f36a89527e8e15a7955abca0c8cfc262caeabec9f6f9b5fd59dd3e48",
+        "manifestPath": "prism_importer/manifest.json"
       },
       "engine": {
         "id": "gen1recomp",
@@ -9651,8 +9651,8 @@
         "name": "poooooby",
         "url": "https://github.com/poooooby/vivid-worlds-og"
       },
-      "version": "1.0.17",
-      "releasedAt": "2026-11-16",
+      "version": "1.1.2",
+      "releasedAt": "2026-11-23",
       "license": {
         "spdx": "MIT"
       },
@@ -9663,9 +9663,9 @@
       "target": "Gen1Recomp",
       "screenshots": [],
       "download": {
-        "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.0.17/vivid-worlds-og-v1.0.17.zip",
-        "sizeBytes": 3301122,
-        "sha256": "aa1b3e5563fa691c47452915ea1355318899d7387c175bbbcf592596e839716b",
+        "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.1.2/vivid-worlds-og-v1.1.2.zip",
+        "sizeBytes": 3282350,
+        "sha256": "2bf85a5b69178507a28f92a3f441a9022cd97e8e1f193c5e1d679c4a6f4f8af0",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -10104,6 +10104,56 @@
         "downloads": 118,
         "stars": 0,
         "asOf": "2026-11-19"
+      }
+    },
+    {
+      "id": "gen1recomp-exp-share-modes",
+      "kind": "luaMod",
+      "name": "Expanded EXP Share Modes",
+      "tagline": "Adds selectable Off, Classic Even Split, Modern Progressive, and Even Split EXP sharing modes for Red/Blue/Yellow, Gold/Silver/Crystal, and FireRed/LeafGreen/Ruby/Sapphire/Emerald.",
+      "description": "Adds selectable Off, Classic Even Split, Modern Progressive, and Even Split EXP sharing modes for Red/Blue/Yellow, Gold/Silver/Crystal, and FireRed/LeafGreen/Ruby/Sapphire/Emerald.",
+      "author": {
+        "name": "Bookfan97",
+        "url": "https://github.com/Bookfan97/gen1recomp_exp_share_modes"
+      },
+      "version": "1.3.0",
+      "releasedAt": "2026-10-07",
+      "license": {
+        "spdx": "MIT"
+      },
+      "permission": "open-license",
+      "categories": [
+        "QOL"
+      ],
+      "target": "Gen1Recomp",
+      "screenshots": [],
+      "download": {
+        "url": "https://github.com/Bookfan97/gen1recomp_exp_share_modes/releases/download/1.3.0/EXPANDED_EXP_SHARE_MODES-1.3.0.zip",
+        "sizeBytes": 7223,
+        "sha256": "eb330b54a4059dd9e2445658f541b568ab989ef30bfb976ac8836c6a34808382",
+        "manifestPath": "manifest.json"
+      },
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "modID": "expanded_exp_share_modes",
+      "requirements": {
+        "games": [
+          "red",
+          "blue",
+          "yellow",
+          "gold",
+          "silver",
+          "crystal",
+          "firered",
+          "leafgreen",
+          "ruby",
+          "sapphire",
+          "emerald"
+        ],
+        "engineRange": ">=0.0.0-0 <2.0.0"
       }
     },
     {
@@ -18806,13 +18856,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.7.17",
-      "releasedAt": "2026-09-24T19:44:35Z",
+      "version": "1.8.0",
+      "releasedAt": "2026-11-22T17:59:55Z",
       "modID": "Kanto-Reforged",
       "download": {
-        "url": "https://github.com/1Jamie/Kanto-Reforged/releases/download/v1.7.17/Kanto-Reforged.zip",
-        "sizeBytes": 11145271,
-        "sha256": "7495b444fdb130691077ccf322110d645bf822cad77f5c4335e646e5fc0b33ff",
+        "url": "https://github.com/1Jamie/Kanto-Reforged/releases/download/v1.8.0/Kanto-Reforged.zip",
+        "sizeBytes": 11749799,
+        "sha256": "c9e51349cf22d9c85a19620aacfff8a8680d453afc2c5b7f4a30acc74b7788c5",
         "manifestPath": "Kanto-Reforged/manifest.json"
       },
       "project": {
@@ -18826,7 +18876,9 @@
           "yellow",
           "gold",
           "silver",
-          "crystal"
+          "crystal",
+          "firered",
+          "leafgreen"
         ],
         "requires": [
           "pokegear_cards"
@@ -25905,13 +25957,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.4.0",
-      "releasedAt": "2026-11-14T00:04:41Z",
+      "version": "0.5.2",
+      "releasedAt": "2026-11-26T05:00:21Z",
       "modID": "decap_names",
       "download": {
-        "url": "https://github.com/JOttenmiller/Gen3-Decap/releases/download/0.4.1/decap-0.4.1.zip",
-        "sizeBytes": 6075,
-        "sha256": "f7a80a23946857a1a65ad40113a1f5a8dbce2141dde317c998f13a782da0ec53",
+        "url": "https://github.com/JOttenmiller/Gen3-Decap/releases/download/0.5.2/decap-0.5.2.zip",
+        "sizeBytes": 15159,
+        "sha256": "334e260f9de0b2a3d891df6b230b14dea59e862d7bbb79c6999176fc43ec3334",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -26205,13 +26257,13 @@
           "url": "https://github.com/user-attachments/assets/d9d7a051-cd6e-4961-8dcd-4abde6fcd81a"
         }
       ],
-      "version": "1.1.1",
-      "releasedAt": "2026-11-13T09:36:53Z",
+      "version": "1.3.1",
+      "releasedAt": "2026-11-28T13:51:05Z",
       "modID": "emerald_lens",
       "download": {
-        "url": "https://github.com/ElvieBlooms/emerald_lens/releases/download/v1.1.1/emerald_lens-1.1.1.zip",
-        "sizeBytes": 1660001,
-        "sha256": "f1b9192392ca403067113a946f8ea52dc9d3beee77438b422fbd54e4f669558b",
+        "url": "https://github.com/ElvieBlooms/emerald_lens/releases/download/v1.3.1/emerald_lens-1.3.1.zip",
+        "sizeBytes": 2118681,
+        "sha256": "6b6983835e735585f833b8f3cced03e686d6aac87a1c93a915c4483cff32e3b4",
         "manifestPath": "emerald_lens/manifest.json"
       },
       "project": {
@@ -26232,7 +26284,7 @@
           "sapphire",
           "emerald"
         ],
-        "engineRange": ">=0.3.98"
+        "engineRange": ">=0.4.8"
       },
       "popularity": {
         "downloads": 1517,
@@ -26898,13 +26950,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "2.8.0",
-      "releasedAt": "2026-11-13T01:23:04Z",
+      "version": "2.9.1",
+      "releasedAt": "2026-11-26T04:29:47Z",
       "modID": "recomp_achievements",
       "download": {
-        "url": "https://github.com/ElvieBlooms/recomp_achievements/releases/download/v2.8.0/recomp_achievements-2.8.0.zip",
-        "sizeBytes": 479934,
-        "sha256": "a3871b175964f28ee3891203aa58b003d8e4b7e22fe990a8337c0ac745ad0e96",
+        "url": "https://github.com/ElvieBlooms/recomp_achievements/releases/download/v2.9.1/recomp_achievements-2.9.1.zip",
+        "sizeBytes": 497221,
+        "sha256": "f60c8a9105a3486704c11d445f70c53889c60ef7d886cdffd6d1ddd5e87667c0",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -27391,13 +27443,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.16.0",
-      "releasedAt": "2026-11-18T04:07:38Z",
+      "version": "1.20.3",
+      "releasedAt": "2026-11-26T01:25:16Z",
       "modID": "national_dex_gen3",
       "download": {
-        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.16.0/national_dex_gen3-1.16.0.zip",
-        "sizeBytes": 10927155,
-        "sha256": "69df28a5e17f063ffb84dc3a3684fafe585240cac8eaf68b6ace3fbe5f190ddc",
+        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.20.3/national_dex_gen3-1.20.3.zip",
+        "sizeBytes": 18484572,
+        "sha256": "1f453c64a68dcae5a3ecf21af2c7be0563ac0f6beb06a61b18fd9c97d1a243fb",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -27449,13 +27501,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.7.0",
-      "releasedAt": "2026-11-17T23:04:36Z",
+      "version": "1.9.3",
+      "releasedAt": "2026-11-26T18:28:08Z",
       "modID": "g9-battle-sprites-gen3",
       "download": {
-        "url": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.7.0/g9-battle-sprites-gen3-1.7.0.zip",
-        "sizeBytes": 43809657,
-        "sha256": "b4ae7668efa7e9b7cfe332bf826b68b888c0688d68bbac32d4cdc0d6c4c16c7d",
+        "url": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.9.3/g9-battle-sprites-gen3-1.9.3.zip",
+        "sizeBytes": 44464813,
+        "sha256": "88a7ee6618429afd8d89ab806a99aff229e4b7f34259839aa8be858ed9db83e5",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -27526,13 +27578,13 @@
           "url": "https://raw.githubusercontent.com/poooooby/woob_os/main/docs/screenshots/map.png"
         }
       ],
-      "version": "0.18.0",
-      "releasedAt": "2026-11-19T15:49:58Z",
+      "version": "0.28.0",
+      "releasedAt": "2026-11-26T18:30:57Z",
       "modID": "woob_os",
       "download": {
-        "url": "https://github.com/poooooby/woob_os/releases/download/v0.18.0/woob_os-0.18.0.zip",
-        "sizeBytes": 948691,
-        "sha256": "02b50d4298077c2a9801247b10786781bea9f06bb7be5bd5893eaa9dea411cb5",
+        "url": "https://github.com/poooooby/woob_os/releases/download/v0.28.0/woob_os-0.28.0.zip",
+        "sizeBytes": 1214005,
+        "sha256": "3c47b38b6a8e39c383c2b5108410365e8b6bd22e59c307a56a2ba75d5fdb9d87",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -27848,13 +27900,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.16.0",
-      "releasedAt": "2026-11-18T05:08:15Z",
+      "version": "0.20.1",
+      "releasedAt": "2026-11-22T19:26:14Z",
       "modID": "modern_spawns",
       "download": {
-        "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.16.0/modern_spawns-0.16.0.zip",
-        "sizeBytes": 136085,
-        "sha256": "fdd72c2d7d72eb55b656badb3419b74432d072f304b9a216adba57ed93b82036",
+        "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.20.1/modern_spawns-0.20.1.zip",
+        "sizeBytes": 254540,
+        "sha256": "2d751c522d8bf5fa3142d5d48691a10952fd6928b899b6156c990b42c11e332f",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -28833,13 +28885,13 @@
           "url": "https://raw.githubusercontent.com/poooooby/max-raids/master/assets/gdenatflow.gif"
         }
       ],
-      "version": "0.6.2",
-      "releasedAt": "2026-11-15T06:59:25Z",
+      "version": "1.0.1",
+      "releasedAt": "2026-11-23T07:57:17Z",
       "modID": "max_raids",
       "download": {
-        "url": "https://github.com/poooooby/max-raids/releases/download/v0.6.2/max_raids-0.6.2.zip",
-        "sizeBytes": 24089697,
-        "sha256": "ff4e337aa17259f0c73666fa2115c00daea3162c1514ef73430b25c64a4ca1e2",
+        "url": "https://github.com/poooooby/max-raids/releases/download/v1.0.1/max_raids-1.0.1.zip",
+        "sizeBytes": 24391576,
+        "sha256": "37ec1e9da0970ef29803336220a3f4bebbb7b942a9dc8ac7a5a68e9cd57593ec",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -28881,20 +28933,10 @@
       ],
       "target": "Gen1Recomp",
       "engine": {
-        "id": "gen1recomp",
         "family": "gen1recomp",
         "games": []
       },
       "screenshots": [],
-      "version": "0.8.17",
-      "releasedAt": "2026-11-02T03:24:37Z",
-      "modID": "g3_coop",
-      "download": {
-        "url": "https://github.com/PandaKisor/g3-coop/releases/download/v0.8.17/g3_coop-0.8.17.zip",
-        "sizeBytes": 113649,
-        "sha256": "74414020c6c4af15bbe3859d372efd4cd5c5423c69436d245a051e913eddb0bf",
-        "manifestPath": "manifest.json"
-      },
       "project": {
         "url": "https://github.com/PandaKisor/g3-coop/releases",
         "status": "permission-needed"
@@ -28906,8 +28948,7 @@
           "ruby",
           "sapphire",
           "emerald"
-        ],
-        "engineRange": ">=0.0.0-0 <2.0.0"
+        ]
       },
       "popularity": {
         "downloads": 57,
@@ -29121,20 +29162,10 @@
       ],
       "target": "Gen1Recomp",
       "engine": {
-        "id": "gen1recomp",
         "family": "gen1recomp",
         "games": []
       },
       "screenshots": [],
-      "version": "0.43.10",
-      "releasedAt": "2026-11-02T03:28:21Z",
-      "modID": "g3_campaign",
-      "download": {
-        "url": "https://github.com/PandaKisor/emerald-doubles-soullink/releases/download/v0.43.10/g3_campaign-0.43.10.zip",
-        "sizeBytes": 12005021,
-        "sha256": "cbe718b7a85a3bc6bc1529c582032d456b887f69bcfbbee9b6fce6b2494a952a",
-        "manifestPath": "manifest.json"
-      },
       "project": {
         "url": "https://github.com/PandaKisor/emerald-doubles-soullink/releases",
         "status": "permission-needed"
@@ -29172,13 +29203,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.10.5",
-      "releasedAt": "2026-11-18T05:48:09Z",
+      "version": "0.18.0",
+      "releasedAt": "2026-11-24T06:22:52Z",
       "modID": "gen3-hd-sprites",
       "download": {
-        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.10.5/gen3-hd-sprites-0.10.5.zip",
-        "sizeBytes": 992515,
-        "sha256": "1fca9f23743650d857b8cc292e2abf6586655fb7940dc609487c5f41f34392aa",
+        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.0/gen3-hd-sprites-0.18.0.zip",
+        "sizeBytes": 1066139,
+        "sha256": "2f5e2a2010413614aa7077566b690325229e5e6169552d8efecae66853cc5e73",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -29909,13 +29940,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.0.0",
-      "releasedAt": "2026-11-17T23:27:33Z",
+      "version": "1.0.1",
+      "releasedAt": "2026-11-20T23:37:07Z",
       "modID": "modern_exp_share",
       "download": {
-        "url": "https://github.com/Tooandorisu/Modern-EXP-Share/releases/download/v1.0.0/modern_exp_share-1.0.0.zip",
-        "sizeBytes": 9563,
-        "sha256": "c418f353a87219bdecd1b4c0b5ee475c54ef1e12d4d72b8cd3d420e4cad422b1",
+        "url": "https://github.com/Tooandorisu/Modern-EXP-Share/releases/download/v1.0.1/modern_exp_share-1.0.1.zip",
+        "sizeBytes": 10247,
+        "sha256": "8f772e0bc52516a0c038084025d34ffbf346bb69accc127d17a01526109e71f3",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -33405,13 +33436,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.4.1",
+      "version": "1.5.0",
       "releasedAt": "2026-09-05T12:16:06Z",
       "modID": "performance_monitor",
       "download": {
-        "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/b1adda349f8410a2eb4ceff16e46143ca563d605/performance_monitor_v1.4.1.zip",
-        "sizeBytes": 18890,
-        "sha256": "34688ca51894ab68e4f6dad51e5ce3a0bc8c17913a45eb3d0ddb318560412379",
+        "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/b1adda349f8410a2eb4ceff16e46143ca563d605/performance_monitor_v1.5.0_android_edition.zip",
+        "sizeBytes": 25244,
+        "sha256": "9e03cc84d3b2cc05e2d775dbce0b26889d7cd8b6c13cb02f23260b21949acbd2",
         "manifestPath": "performance_monitor/manifest.json"
       },
       "project": {
@@ -33425,6 +33456,367 @@
           "yellow"
         ],
         "engineRange": ">=0.1.51 <2.0.0"
+      }
+    },
+    {
+      "id": "gen1recomp-summon",
+      "kind": "luaMod",
+      "name": "Summon",
+      "tagline": "MODS",
+      "author": {
+        "name": "FAFF0x",
+        "url": "https://github.com/FAFF0x/gen1recomp"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "1.0.2",
+      "releasedAt": "2026-09-05T12:16:06Z",
+      "modID": "summon",
+      "download": {
+        "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/b1adda349f8410a2eb4ceff16e46143ca563d605/summon_v1.0.2.zip",
+        "sizeBytes": 7142,
+        "sha256": "9613f552227416eb764b94b3533dc5f6bc0c66a271589d363dccd3deae6a758d",
+        "manifestPath": "summon/manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/FAFF0x/gen1recomp",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "games": [
+          "red",
+          "blue",
+          "yellow"
+        ],
+        "engineRange": ">=0.0.0-0 <2.0.0"
+      }
+    },
+    {
+      "id": "gen1recomp-mod-releases",
+      "kind": "luaMod",
+      "name": "Auto Breeder",
+      "tagline": "FireRed and LeafGreen mod releases, features and screenshots for gen1recomp",
+      "author": {
+        "name": "CapnJames95",
+        "url": "https://github.com/CapnJames95/gen1recomp-mod-releases"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "1.1.5",
+      "releasedAt": "2026-11-04T19:32:38Z",
+      "modID": "autobreeder",
+      "download": {
+        "url": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.5.3/autobreeder-1.1.5.zip",
+        "sizeBytes": 67801,
+        "sha256": "4215b5b1a7f4a9038d2b933429e5614dfbca3c83a29e658fb39b2696297e6eac",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "games": [
+          "firered",
+          "leafgreen",
+          "ruby",
+          "sapphire",
+          "emerald"
+        ],
+        "engineRange": ">=0.3.39 <10.0.0"
+      }
+    },
+    {
+      "id": "qol-comp",
+      "kind": "luaMod",
+      "name": "QoL Comp",
+      "tagline": "One quality-of-life compilation mod for all eleven games in Gen1Recomp Deluxe",
+      "author": {
+        "name": "Theeohn",
+        "url": "https://github.com/Theeohn/QoL-Comp"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "QOL"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "1.6",
+      "releasedAt": "2026-11-26T06:30:57Z",
+      "modID": "qol_comp",
+      "download": {
+        "url": "https://github.com/Theeohn/QoL-Comp/releases/download/1.6/QoL-Comp-v1.6.zip",
+        "sizeBytes": 109561,
+        "sha256": "9128970487aeb79014e67394298feeee21613375aba477e266c8ade5231f9716",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/Theeohn/QoL-Comp/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "games": [
+          "red",
+          "blue",
+          "yellow",
+          "gold",
+          "silver",
+          "crystal",
+          "firered",
+          "leafgreen",
+          "ruby",
+          "sapphire",
+          "emerald"
+        ],
+        "engineRange": "0.0.0-dev || >=0.1.69 <3.0.0"
+      }
+    },
+    {
+      "id": "gen2-gsc-pt-br-mod",
+      "kind": "luaMod",
+      "name": "[PT-BR] Versão Brasileira (GSC)",
+      "tagline": "Tradução para português do Brasil dos jogos de Pokémon da 2ª geração, para o gen1recomp.",
+      "author": {
+        "name": "leomontenegro6",
+        "url": "https://github.com/leomontenegro6/gen2_gsc_pt-br_mod"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "TRANSLATION"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "0.1.0",
+      "releasedAt": "2026-11-23T01:33:34Z",
+      "modID": "gen2_gsc_pt-br_mod",
+      "download": {
+        "url": "https://github.com/leomontenegro6/gen2_gsc_pt-br_mod/releases/download/v0.1.0/gen2_gsc_pt-br_mod-0.1.0.zip",
+        "sizeBytes": 1247091,
+        "sha256": "43620548960ead19b872ca2262e6d9bcb4ce5c13a361a4f3092c343e0ad05298",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/leomontenegro6/gen2_gsc_pt-br_mod/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "games": [
+          "gold",
+          "silver",
+          "crystal"
+        ],
+        "engineRange": ">=0.0.0-dev <1.0.0"
+      }
+    },
+    {
+      "id": "post-game-rematches-gen-1-pokemon-games",
+      "kind": "luaMod",
+      "name": "Trainer Rematch",
+      "tagline": "a gen1recomp mod to challenge regular trainers, gym leader, elite 4 and prof. oak for rematches.",
+      "author": {
+        "name": "Gr00vy21C5",
+        "url": "https://github.com/Gr00vy21C5/post-game-rematches-gen-1-pokemon-games"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "GAMEPLAY"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "0.8.0",
+      "releasedAt": "2026-11-10T13:44:51Z",
+      "modID": "trainer_rematch",
+      "download": {
+        "url": "https://raw.githubusercontent.com/Gr00vy21C5/post-game-rematches-gen-1-pokemon-games/3885424078640a75d16bdba13b9c0021b1272e7d/post game rematches.zip",
+        "sizeBytes": 51382,
+        "sha256": "59ba0885880f69de5c58e4ccb96751f6efadf59a076610dd12dc40c679aa26d0",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/Gr00vy21C5/post-game-rematches-gen-1-pokemon-games",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "games": [
+          "red",
+          "blue",
+          "yellow",
+          "gold",
+          "silver",
+          "crystal"
+        ],
+        "engineRange": "0.0.0-dev || >=0.1.17 <1.0.0"
+      }
+    },
+    {
+      "id": "free-roam",
+      "kind": "luaMod",
+      "name": "Free Roam",
+      "tagline": "Gen1Recomp Deluxe mod that adds omni-directional movement on the ordinary 2D overhead map, across Gen 1, 2 and 3",
+      "author": {
+        "name": "Theeohn",
+        "url": "https://github.com/Theeohn/Free-Roam"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "QOL"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "0.5.21",
+      "releasedAt": "2026-11-26T05:50:19Z",
+      "modID": "Free-Roam",
+      "download": {
+        "url": "https://github.com/Theeohn/Free-Roam/releases/download/0.5.21/Free-Roam-v0.5.21.zip",
+        "sizeBytes": 58943,
+        "sha256": "da4d15a7f4bf2b73b57c22566d84aef3399b79af321862d74fab3fdd44522cba",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/Theeohn/Free-Roam/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "games": [
+          "red",
+          "blue",
+          "yellow",
+          "gold",
+          "silver",
+          "crystal",
+          "firered",
+          "leafgreen",
+          "ruby",
+          "sapphire",
+          "emerald"
+        ],
+        "engineRange": "0.0.0-dev || >=0.1.69 <3.0.0"
+      }
+    },
+    {
+      "id": "seasonal-world",
+      "kind": "luaMod",
+      "name": "Seasonal World",
+      "tagline": "Seasonal environments for Gen1Recomp. The first release brings Christmas snow, lights, and decorations to Kanto in Pokémon Red, Blue, and Yellow.",
+      "author": {
+        "name": "Tooandorisu",
+        "url": "https://github.com/Tooandorisu/Seasonal-World"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "1.4.0-beta.1",
+      "releasedAt": "2026-11-27T11:34:36Z",
+      "modID": "seasonal_world",
+      "download": {
+        "url": "https://github.com/Tooandorisu/Seasonal-World/releases/download/1.4.0-beta1/seasonal_world-1.4.0-beta1.zip",
+        "sizeBytes": 210699,
+        "sha256": "180439234c43fc0ef1995f9cba829ec0e1f8929c7673c796db4f962f53121a41",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/Tooandorisu/Seasonal-World/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "games": [
+          "red",
+          "blue",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "pokemon-rosso-recomp-traduzione-ita",
+      "kind": "luaMod",
+      "name": "Italian translation",
+      "tagline": "traduzione italiana per Pokemon Rosso",
+      "author": {
+        "name": "AlmighalX",
+        "url": "https://github.com/AlmighalX/Pokemon-Rosso-Recomp-Traduzione-ITA"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "TRANSLATION"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "0.6.0",
+      "releasedAt": "2026-08-09T04:31:34Z",
+      "modID": "translation-it",
+      "download": {
+        "url": "https://raw.githubusercontent.com/AlmighalX/Pokemon-Rosso-Recomp-Traduzione-ITA/c11ad0674c0e9840de9f7fc566520c30a9031a82/translation-it-0.6.0.zip",
+        "sizeBytes": 1061248,
+        "sha256": "794a60c5f1d2ff08fd1e57aed72e0fd1f8fa9acc394c2dc40f5b79dfe7ac3825",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/AlmighalX/Pokemon-Rosso-Recomp-Traduzione-ITA",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "games": [
+          "red",
+          "blue",
+          "yellow"
+        ],
+        "engineRange": ">=0.0.0-dev <1.0.0"
       }
     }
   ]

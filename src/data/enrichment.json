@@ -7276,7 +7276,9 @@
         "yellow",
         "gold",
         "silver",
-        "crystal"
+        "crystal",
+        "firered",
+        "leafgreen"
       ],
       "requires": [
         "pokegear_cards"
@@ -9792,7 +9794,7 @@
         "sapphire",
         "emerald"
       ],
-      "engineRange": ">=0.3.98"
+      "engineRange": ">=0.4.8"
     }
   },
   "gen1recomp-encounter-reset": {
@@ -12334,6 +12336,124 @@
         "yellow"
       ],
       "engineRange": ">=0.1.51 <2.0.0"
+    }
+  },
+  "gen1recomp-exp-share-modes": {
+    "requirements": {
+      "games": [
+        "red",
+        "blue",
+        "yellow",
+        "gold",
+        "silver",
+        "crystal",
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ],
+      "engineRange": ">=0.0.0-0 <2.0.0"
+    }
+  },
+  "gen1recomp-summon": {
+    "requirements": {
+      "games": [
+        "red",
+        "blue",
+        "yellow"
+      ],
+      "engineRange": ">=0.0.0-0 <2.0.0"
+    }
+  },
+  "gen1recomp-mod-releases": {
+    "requirements": {
+      "games": [
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ],
+      "engineRange": ">=0.3.39 <10.0.0"
+    }
+  },
+  "qol-comp": {
+    "requirements": {
+      "games": [
+        "red",
+        "blue",
+        "yellow",
+        "gold",
+        "silver",
+        "crystal",
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ],
+      "engineRange": "0.0.0-dev || >=0.1.69 <3.0.0"
+    }
+  },
+  "gen2-gsc-pt-br-mod": {
+    "requirements": {
+      "games": [
+        "gold",
+        "silver",
+        "crystal"
+      ],
+      "engineRange": ">=0.0.0-dev <1.0.0"
+    }
+  },
+  "post-game-rematches-gen-1-pokemon-games": {
+    "requirements": {
+      "games": [
+        "red",
+        "blue",
+        "yellow",
+        "gold",
+        "silver",
+        "crystal"
+      ],
+      "engineRange": "0.0.0-dev || >=0.1.17 <1.0.0"
+    }
+  },
+  "free-roam": {
+    "requirements": {
+      "games": [
+        "red",
+        "blue",
+        "yellow",
+        "gold",
+        "silver",
+        "crystal",
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ],
+      "engineRange": "0.0.0-dev || >=0.1.69 <3.0.0"
+    }
+  },
+  "seasonal-world": {
+    "requirements": {
+      "games": [
+        "red",
+        "blue",
+        "yellow"
+      ]
+    }
+  },
+  "pokemon-rosso-recomp-traduzione-ita": {
+    "requirements": {
+      "games": [
+        "red",
+        "blue",
+        "yellow"
+      ],
+      "engineRange": ">=0.0.0-dev <1.0.0"
     }
   }
 }
