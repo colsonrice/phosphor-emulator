@@ -2,6 +2,32 @@
   "note": "Builds of gen1recomp (https://github.com/bryanthaboi/gen1recomp) by BOIS CLUB GAMES, packaged and published by Phosphor. Phosphor is not an official build of gen1recomp and is not endorsed by its authors.",
   "entries": [
     {
+      "id": "gen1recomp-e6c248abe44d",
+      "engineID": "gen1recomp",
+      "engineVersion": "0.4.9",
+      "upstream": "cd7e10b6fe0432a897120dd899f80d2f0225cac3",
+      "snapshotDate": "2026-12-04T11:33:31-05:00",
+      "sha256": "e6c248abe44d3c38d86b030b1aee692b52aa12ea9daf56a911f26f74f42443b6",
+      "bytes": 43111663,
+      "url": "https://github.com/colsonrice/phosphor-emulator/releases/download/gen1recomp-0.4.9/gen1recomp-e6c248abe44d.love",
+      "shippedIn": null,
+      "games": [
+        "blue",
+        "crystal",
+        "emerald",
+        "firered",
+        "gold",
+        "leafgreen",
+        "red",
+        "ruby",
+        "sapphire",
+        "silver",
+        "yellow"
+      ],
+      "overlay": "b9d396e9e3b9608f1df9c99ecf768558d813ccece14b0e545547eaddd4882b02",
+      "ordinal": 101
+    },
+    {
       "id": "gen1recomp-51e954bb2ba5",
       "engineID": "gen1recomp",
       "engineVersion": "0.4.8",
