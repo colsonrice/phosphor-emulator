@@ -162,6 +162,11 @@ do
                     return 1
                   elseif e == "touchpressed" and CrashScreen.hitClose(screen, b, c) then
                     return 1
+                  elseif e == "mousepressed" and c == 1 and not d
+                      and CrashScreen.hitCopy(screen, a, b) then
+                    CrashScreen.copyLog(screen)
+                  elseif e == "touchpressed" and CrashScreen.hitCopy(screen, b, c) then
+                    CrashScreen.copyLog(screen)
                   elseif e == "mousepressed" and c == 1 and not d then
                     CrashScreen.pointerPressed(screen, "mouse", a, b)
                   elseif e == "mousereleased" and c == 1 and not d then
@@ -187,11 +192,9 @@ do
                   elseif e == "gamepadpressed" and (b == "dpup" or b == "dpdown") then
                     CrashScreen.scroll(screen,
                       (b == "dpdown" and 1 or -1) * 3 * (screen.lineHeight or 16))
-                  elseif e == "keypressed" and a == "c" and screen.canCopy
+                  elseif e == "keypressed" and a == "c" and love.keyboard
                       and love.keyboard.isDown("lctrl", "rctrl") then
-                    local copyOk, copied = pcall(love.system.setClipboardText,
-                      report.logPath)
-                    if copyOk and copied ~= false then screen.copied = true end
+                    CrashScreen.copyLog(screen)
                   end
                 end
                 checkEmergencyQuit(0.016)
@@ -1295,6 +1298,7 @@ function love.load(args)
   -- dev / source checkout no-ops (see src/update/Boot.lua).
   local Boot = require("src.update.Boot")
   if Boot.run(args) then return end
+  if require("src.core.G1RFolder").ensure() then return end
 
   -- Embedding-host contract (see src/core/HostSeam.lua). Both calls no-op
   -- when the host/ files are absent, which is every standalone install.
