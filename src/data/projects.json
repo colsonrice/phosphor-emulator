@@ -5325,15 +5325,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/rogazrok/modern-field-moves/releases/download/v1.3.0/modern_field_moves-v1.3.0.zip",
-      "sha256": "46314f90fbc9ed92c275d680e505f496cf755ff75b873ff6634b8e7fa890494e",
-      "fileSizeBytes": 36376,
-      "version": "1.3.0",
-      "releasedAt": "2026-10-10T09:35:31Z",
+      "fileUrl": "https://github.com/rogazrok/modern-field-moves/releases/download/v1.3.2/modern_field_moves-v1.3.2.zip",
+      "sha256": "73fbf54d4b214ab7ec287add963fb32b80e568eeeb7a65da4a30c279fad6a7a8",
+      "fileSizeBytes": 42935,
+      "version": "1.3.2",
+      "releasedAt": "2026-12-06T18:06:30Z",
       "manifestPath": "manifest.json",
       "modId": "surf_without_hm_red",
       "gameVersion": null,
-      "surveyedRelease": "v1.3.0"
+      "surveyedRelease": "v1.3.2"
     }
   },
   {
@@ -9281,15 +9281,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/LordSangreal/gen3_frlg_pt-br_mod/releases/download/v0.1.7/gen3_frlg_pt-br_mod-0.1.7.zip",
-      "sha256": "fa975afe6b72052bcb3192449c80f1a46595a428cf48146478c64e2ee6e4ad50",
-      "fileSizeBytes": 441240,
-      "version": "0.1.7",
-      "releasedAt": "2026-11-11T09:54:46Z",
+      "fileUrl": "https://github.com/LordSangreal/gen3_frlg_pt-br_mod/releases/download/v0.1.9/gen3_frlg_pt-br_mod-0.1.9.zip",
+      "sha256": "f5178b098025f39a02cc6129d4dc43a7362b0089ab12c1fda8060a4d2c4004e1",
+      "fileSizeBytes": 577162,
+      "version": "0.1.9",
+      "releasedAt": "2026-12-02T15:07:49Z",
       "manifestPath": "manifest.json",
       "modId": "gen3_frlg_pt-br_mod",
       "gameVersion": ">=0.0.0-dev <1.0.0",
-      "surveyedRelease": "v0.1.7"
+      "surveyedRelease": "v0.1.9"
     }
   },
   {
@@ -9377,7 +9377,7 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/JOttenmiller/Gen3-Decap/releases/download/0.5.2/decap-0.5.2.zip",
+      "fileUrl": "https://github.com/Fumblers-R-Us/Gen3-Decap/releases/download/0.5.2/decap-0.5.2.zip",
       "sha256": "334e260f9de0b2a3d891df6b230b14dea59e862d7bbb79c6999176fc43ec3334",
       "fileSizeBytes": 15159,
       "version": "0.5.2",
@@ -10224,15 +10224,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.20.3/national_dex_gen3-1.20.3.zip",
-      "sha256": "1f453c64a68dcae5a3ecf21af2c7be0563ac0f6beb06a61b18fd9c97d1a243fb",
-      "fileSizeBytes": 18484572,
-      "version": "1.20.3",
-      "releasedAt": "2026-11-26T01:25:16Z",
+      "fileUrl": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.22.3/national_dex_gen3-1.22.3.zip",
+      "sha256": "20d50a62256614c0b2c0ff8ec120765cf6d04cb8c61a29cf1d991f235b0ac894",
+      "fileSizeBytes": 18491621,
+      "version": "1.22.3",
+      "releasedAt": "2026-12-05T20:43:13Z",
       "manifestPath": "manifest.json",
       "modId": "national_dex_gen3",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v1.20.3"
+      "surveyedRelease": "v1.22.3"
     }
   },
   {
@@ -10256,15 +10256,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.9.3/g9-battle-sprites-gen3-1.9.3.zip",
-      "sha256": "88a7ee6618429afd8d89ab806a99aff229e4b7f34259839aa8be858ed9db83e5",
-      "fileSizeBytes": 44464813,
-      "version": "1.9.3",
-      "releasedAt": "2026-11-26T18:28:08Z",
+      "fileUrl": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.10.0/g9-battle-sprites-gen3-1.10.0.zip",
+      "sha256": "7ebbbe9c3c360304de60d249d37c266d83a6a726546ffcc086e48aa7cca8006d",
+      "fileSizeBytes": 48282016,
+      "version": "1.10.0",
+      "releasedAt": "2026-12-09T17:46:56Z",
       "manifestPath": "manifest.json",
       "modId": "g9-battle-sprites-gen3",
       "gameVersion": null,
-      "surveyedRelease": "v1.9.3"
+      "surveyedRelease": "v1.10.0"
     }
   },
   {
@@ -10288,15 +10288,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v0.28.0/woob_os-0.28.0.zip",
-      "sha256": "3c47b38b6a8e39c383c2b5108410365e8b6bd22e59c307a56a2ba75d5fdb9d87",
-      "fileSizeBytes": 1214005,
-      "version": "0.28.0",
-      "releasedAt": "2026-11-26T18:30:57Z",
+      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v0.33.0/woob_os-0.33.0.zip",
+      "sha256": "f2c492154ce8eb0025eebefdd691f51621d364baa7a260a70c3215b1b323add5",
+      "fileSizeBytes": 3691089,
+      "version": "0.33.0",
+      "releasedAt": "2026-12-08T00:55:27Z",
       "manifestPath": "manifest.json",
       "modId": "woob_os",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v0.28.0"
+      "surveyedRelease": "v0.33.0"
     }
   },
   {
@@ -11088,15 +11088,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/max-raids/releases/download/v1.0.1/max_raids-1.0.1.zip",
-      "sha256": "37ec1e9da0970ef29803336220a3f4bebbb7b942a9dc8ac7a5a68e9cd57593ec",
-      "fileSizeBytes": 24391576,
-      "version": "1.0.1",
-      "releasedAt": "2026-11-23T07:57:17Z",
+      "fileUrl": "https://github.com/poooooby/max-raids/releases/download/v1.2.0/max_raids-1.2.0.zip",
+      "sha256": "ed8ce62ba0ad952cea7044d3d802540ba4ad9749457e4dc3ab3a5697ff792025",
+      "fileSizeBytes": 23545940,
+      "version": "1.2.0",
+      "releasedAt": "2026-12-09T22:14:09Z",
       "manifestPath": "manifest.json",
       "modId": "max_raids",
       "gameVersion": null,
-      "surveyedRelease": "v1.0.1"
+      "surveyedRelease": "v1.2.0"
     }
   },
   {
@@ -11276,15 +11276,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.0/gen3-hd-sprites-0.18.0.zip",
-      "sha256": "2f5e2a2010413614aa7077566b690325229e5e6169552d8efecae66853cc5e73",
-      "fileSizeBytes": 1066139,
-      "version": "0.18.0",
-      "releasedAt": "2026-11-24T06:22:52Z",
+      "fileUrl": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.2/gen3-hd-sprites-0.18.2.zip",
+      "sha256": "c9bcd4bd0860e60a40ab94dbc2c63401a31dc0d16b7b9461e5f367cc12dd02e0",
+      "fileSizeBytes": 1068023,
+      "version": "0.18.2",
+      "releasedAt": "2026-12-09T17:07:44Z",
       "manifestPath": "manifest.json",
       "modId": "gen3-hd-sprites",
       "gameVersion": null,
-      "surveyedRelease": "v0.18.0"
+      "surveyedRelease": "v0.18.2"
     }
   },
   {
@@ -11372,15 +11372,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/Tooandorisu/Cross-Game-Music/releases/download/0.1.30/Cross-Game-Music-0.1.30.zip",
-      "sha256": "b0326c9b7d2f301861d267440e0fa80bae0fd00129f8f071542044e4a9ef232c",
-      "fileSizeBytes": 136629,
-      "version": "0.1.30",
-      "releasedAt": "2026-11-12T13:38:39Z",
+      "fileUrl": "https://github.com/Tooandorisu/Cross-Game-Music/releases/download/0.1.35/Cross-Game-Music-0.1.35.zip",
+      "sha256": "ba379dea98c41316e01c42afb27261670845bd2655719db600575759d8948ed7",
+      "fileSizeBytes": 152965,
+      "version": "0.1.35",
+      "releasedAt": "2026-12-02T15:14:07Z",
       "manifestPath": "cross_game_music/manifest.json",
       "modId": "cross_game_music",
       "gameVersion": ">=0.0.0-0 <2.0.0",
-      "surveyedRelease": "0.1.30"
+      "surveyedRelease": "0.1.35"
     }
   },
   {
@@ -14284,15 +14284,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/Theeohn/QoL-Comp/releases/download/1.6/QoL-Comp-v1.6.zip",
-      "sha256": "9128970487aeb79014e67394298feeee21613375aba477e266c8ade5231f9716",
-      "fileSizeBytes": 109561,
-      "version": "1.6",
-      "releasedAt": "2026-11-26T06:30:57Z",
+      "fileUrl": "https://github.com/Theeohn/QoL-Comp/releases/download/1.61.0/qol_comp-1.61.0.zip",
+      "sha256": "8727cbfe3ad001a7cfd3ed20f6def2f47087728b27ae7d42df22df2d08fd0457",
+      "fileSizeBytes": 113092,
+      "version": "1.61",
+      "releasedAt": "2026-11-30T01:10:30Z",
       "manifestPath": "manifest.json",
       "modId": "qol_comp",
       "gameVersion": "0.0.0-dev || >=0.1.69 <3.0.0",
-      "surveyedRelease": "1.6"
+      "surveyedRelease": "1.61.0"
     }
   },
   {
@@ -14316,15 +14316,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/leomontenegro6/gen2_gsc_pt-br_mod/releases/download/v0.1.0/gen2_gsc_pt-br_mod-0.1.0.zip",
-      "sha256": "43620548960ead19b872ca2262e6d9bcb4ce5c13a361a4f3092c343e0ad05298",
-      "fileSizeBytes": 1247091,
-      "version": "0.1.0",
-      "releasedAt": "2026-11-23T01:33:34Z",
+      "fileUrl": "https://github.com/leomontenegro6/gen2_gsc_pt-br_mod/releases/download/v0.1.2/gen2_gsc_pt-br_mod-0.1.2.zip",
+      "sha256": "3755d8b561697ce2afb1599604a8e6e6060fa1e3c4d3736f3d4462a3f4e2451a",
+      "fileSizeBytes": 1288185,
+      "version": "0.1.2",
+      "releasedAt": "2026-11-29T17:11:00Z",
       "manifestPath": "manifest.json",
       "modId": "gen2_gsc_pt-br_mod",
       "gameVersion": ">=0.0.0-dev <1.0.0",
-      "surveyedRelease": "v0.1.0"
+      "surveyedRelease": "v0.1.2"
     }
   },
   {
@@ -14380,15 +14380,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/Theeohn/Free-Roam/releases/download/0.5.21/Free-Roam-v0.5.21.zip",
-      "sha256": "da4d15a7f4bf2b73b57c22566d84aef3399b79af321862d74fab3fdd44522cba",
-      "fileSizeBytes": 58943,
-      "version": "0.5.21",
-      "releasedAt": "2026-11-26T05:50:19Z",
+      "fileUrl": "https://github.com/Theeohn/Free-Roam/releases/download/1.3.1/Free-Roam-1.3.1.zip",
+      "sha256": "559172df9de2c78328ee4ae72e71f7ed02e7392468700e21e745fab73428b577",
+      "fileSizeBytes": 250950,
+      "version": "1.3.1",
+      "releasedAt": "2026-12-09T16:44:12Z",
       "manifestPath": "manifest.json",
       "modId": "Free-Roam",
       "gameVersion": "0.0.0-dev || >=0.1.69 <3.0.0",
-      "surveyedRelease": "0.5.21"
+      "surveyedRelease": "1.3.1"
     }
   },
   {
@@ -14412,15 +14412,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/Tooandorisu/Seasonal-World/releases/download/1.4.0-beta1/seasonal_world-1.4.0-beta1.zip",
-      "sha256": "180439234c43fc0ef1995f9cba829ec0e1f8929c7673c796db4f962f53121a41",
-      "fileSizeBytes": 210699,
-      "version": "1.4.0-beta.1",
-      "releasedAt": "2026-11-27T11:34:36Z",
-      "manifestPath": "manifest.json",
+      "fileUrl": "https://github.com/Tooandorisu/Seasonal-World/releases/download/1.4.0-beta2/seasonal_world-1.4.0-beta.2.zip",
+      "sha256": "302f8bc82dd77d02bbc2cae6a61732ea663909feba90aefe1c4e656f32501270",
+      "fileSizeBytes": 211362,
+      "version": "1.4.0-beta.2",
+      "releasedAt": "2026-11-30T21:48:46Z",
+      "manifestPath": "seasonal_world/manifest.json",
       "modId": "seasonal_world",
       "gameVersion": null,
-      "surveyedRelease": "1.4.0-beta1"
+      "surveyedRelease": "1.4.0-beta2"
     }
   },
   {
