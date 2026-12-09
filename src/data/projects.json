@@ -14454,5 +14454,261 @@
       "gameVersion": ">=0.0.0-dev <1.0.0",
       "surveyedRelease": null
     }
+  },
+  {
+    "id": "trainer-controls",
+    "title": "Trainer Controls",
+    "creator": "MarcoAFSchaefer",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "Remap everything: game buttons, speed, quick save/load, zoom and field shortcuts (Cut, Surf, Fly, Bicycle...) on keyboard, mouse and gamepad, with PlayStation, Xbox and Nintendo button names.",
+    "homepageUrl": "https://github.com/MarcoAFSchaefer/trainer-controls",
+    "modId": "trainer_controls",
+    "releasesUrl": "https://github.com/MarcoAFSchaefer/trainer-controls/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "fileUrl": "https://github.com/MarcoAFSchaefer/trainer-controls/releases/download/v0.4.0/trainer_controls-0.4.0.zip",
+      "sha256": "c5236c40cdac601f9c97450487a4ffb91cd359be7012618ccfd9e0c7f0ab3df9",
+      "fileSizeBytes": 74301,
+      "version": "0.4.0",
+      "releasedAt": "2026-11-26T17:16:32Z",
+      "manifestPath": "manifest.json",
+      "modId": "trainer_controls",
+      "gameVersion": "0.0.0-dev || >=0.3.93 <2.0.0",
+      "surveyedRelease": "v0.4.0"
+    }
+  },
+  {
+    "id": "trainer-desk",
+    "title": "Trainer Desk",
+    "creator": "MarcoAFSchaefer",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "An IDE-style layout: the game in the middle, dockable tabbed panels from other mods around it, with draggable dividers and themes.",
+    "homepageUrl": "https://github.com/MarcoAFSchaefer/trainer-desk",
+    "modId": "trainer_desk",
+    "releasesUrl": "https://github.com/MarcoAFSchaefer/trainer-desk/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "fileUrl": "https://github.com/MarcoAFSchaefer/trainer-desk/releases/download/v0.9.0/trainer_desk-0.9.0.zip",
+      "sha256": "8a15d946a7a9f7a704c80ac58a11db6bfb27e0266f7dfdf0728810c494cd7a15",
+      "fileSizeBytes": 105800,
+      "version": "0.9.0",
+      "releasedAt": "2026-11-26T17:16:14Z",
+      "manifestPath": "manifest.json",
+      "modId": "trainer_desk",
+      "gameVersion": "0.0.0-dev || >=0.3.93 <2.0.0",
+      "surveyedRelease": "v0.9.0"
+    }
+  },
+  {
+    "id": "trainer-journey",
+    "title": "Trainer Journey",
+    "creator": "MarcoAFSchaefer",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "Where to go next in FireRed/LeafGreen: story steps, HMs and key items, obstacles, post-game and Pokédex rewards, read from your save. Spoiler-free by default.",
+    "homepageUrl": "https://github.com/MarcoAFSchaefer/trainer-journey",
+    "modId": "trainer_journey",
+    "releasesUrl": "https://github.com/MarcoAFSchaefer/trainer-journey/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "fileUrl": "https://github.com/MarcoAFSchaefer/trainer-journey/releases/download/v0.5.0/trainer_journey-0.5.0.zip",
+      "sha256": "d6e2fd8c636c84471ec7b965bd56af0771199a94d2aebf45a456fbfe3b9c456e",
+      "fileSizeBytes": 119136,
+      "version": "0.5.0",
+      "releasedAt": "2026-11-26T17:16:35Z",
+      "manifestPath": "manifest.json",
+      "modId": "trainer_journey",
+      "gameVersion": "0.0.0-dev || >=0.3.93 <2.0.0",
+      "surveyedRelease": "v0.5.0"
+    }
+  },
+  {
+    "id": "trainer-lens",
+    "title": "Trainer Lens",
+    "creator": "MarcoAFSchaefer",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "18 panels for FireRed/LeafGreen: catch chances, area Pokémon, IV/EV sheets, held items, maps, Pokédex, PC sorting, field tools and more.",
+    "homepageUrl": "https://github.com/MarcoAFSchaefer/trainer-lens",
+    "modId": "trainer_lens",
+    "releasesUrl": "https://github.com/MarcoAFSchaefer/trainer-lens/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "fileUrl": "https://github.com/MarcoAFSchaefer/trainer-lens/releases/download/v2.17.0/trainer_lens-2.17.0.zip",
+      "sha256": "bd0b7a0111fe038d3652fa2ac2c465c3fdf31c3cd4a530a71526d61c7603f3f1",
+      "fileSizeBytes": 156704,
+      "version": "2.17.0",
+      "releasedAt": "2026-11-26T17:16:22Z",
+      "manifestPath": "manifest.json",
+      "modId": "trainer_lens",
+      "gameVersion": "0.0.0-dev || >=0.3.93 <2.0.0",
+      "surveyedRelease": "v2.17.0"
+    }
+  },
+  {
+    "id": "trainer-pilot",
+    "title": "Trainer Pilot",
+    "creator": "MarcoAFSchaefer",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "A training and hunting bot that plays with the game's own buttons: routes, healing, EV training, shiny and IV hunting, catching, reset hunting.",
+    "homepageUrl": "https://github.com/MarcoAFSchaefer/trainer-pilot",
+    "modId": "trainer_pilot",
+    "releasesUrl": "https://github.com/MarcoAFSchaefer/trainer-pilot/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "fileUrl": "https://github.com/MarcoAFSchaefer/trainer-pilot/releases/download/v0.36.0/trainer_pilot-0.36.0.zip",
+      "sha256": "af5b5e50bc5304d93a4a79efea87e8d98504869ba46c8d983ec241446f59c6aa",
+      "fileSizeBytes": 162868,
+      "version": "0.36.0",
+      "releasedAt": "2026-11-26T17:16:25Z",
+      "manifestPath": "manifest.json",
+      "modId": "trainer_pilot",
+      "gameVersion": "0.0.0-dev || >=0.3.93 <2.0.0",
+      "surveyedRelease": "v0.36.0"
+    }
+  },
+  {
+    "id": "trainer-tactics",
+    "title": "Trainer Tactics",
+    "creator": "MarcoAFSchaefer",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "A battle brain: the best play each turn with real damage numbers, shown as advice on the battle screen or played for you (moves, status, set-up, switches). Trainer Pilot uses it when installed.",
+    "homepageUrl": "https://github.com/MarcoAFSchaefer/trainer-tactics",
+    "modId": "trainer_tactics",
+    "releasesUrl": "https://github.com/MarcoAFSchaefer/trainer-tactics/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "fileUrl": "https://github.com/MarcoAFSchaefer/trainer-tactics/releases/download/v0.3.0/trainer_tactics-0.3.0.zip",
+      "sha256": "4b527c75912fea9914489c06ac7fd5645c9e4ab3d367b1f533d15ba24da3e442",
+      "fileSizeBytes": 68653,
+      "version": "0.3.0",
+      "releasedAt": "2026-11-26T17:16:41Z",
+      "manifestPath": "manifest.json",
+      "modId": "trainer_tactics",
+      "gameVersion": "0.0.0-dev || >=0.3.93 <2.0.0",
+      "surveyedRelease": "v0.3.0"
+    }
+  },
+  {
+    "id": "frlg-ranch-importer",
+    "title": "FRLG Ranch Importer",
+    "creator": "Smidja2",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "Ranch importer for FRLG - Gen1recomp",
+    "homepageUrl": "https://github.com/Smidja2/FRLG-RANCH-importer",
+    "modId": "RANCH_FIRE_RED_MODELS",
+    "releasesUrl": "https://github.com/Smidja2/FRLG-RANCH-importer/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "fileUrl": "https://github.com/Smidja2/FRLG-RANCH-importer/releases/download/1.0/FRLG.Ranch.Importer.zip",
+      "sha256": "dc837e2d260b66d3567dde60273d96b70e8e3f6d56a00d68e35992b4dcf9ea31",
+      "fileSizeBytes": 164393,
+      "version": "7.0.3",
+      "releasedAt": "2026-12-01T22:01:59Z",
+      "manifestPath": "manifest.json",
+      "modId": "RANCH_FIRE_RED_MODELS",
+      "gameVersion": ">=0.4.8 <2.0.0",
+      "surveyedRelease": "1.0"
+    }
+  },
+  {
+    "id": "frlg-move-anims",
+    "title": "FRLG Modern Move Animations",
+    "creator": "somekindawizard",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "gen1recomp FireRed/LeafGreen mod: real battle animations for post-Gen-3 moves (with 1025Dex), converted from pokeemerald-expansion",
+    "homepageUrl": "https://github.com/somekindawizard/frlg-move-anims",
+    "modId": "frlg_move_anims",
+    "releasesUrl": "https://github.com/somekindawizard/frlg-move-anims/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "fileUrl": "https://github.com/somekindawizard/frlg-move-anims/releases/download/v0.5.0/frlg_move_anims-0.5.0.zip",
+      "sha256": "7d4fdd9ed7f9492bee5dcf1b86da5a4d6a8f30a686d42aca9ea7f7afdb173cc8",
+      "fileSizeBytes": 206693,
+      "version": "0.5.0",
+      "releasedAt": "2026-11-30T16:34:58Z",
+      "manifestPath": "frlg_move_anims/manifest.json",
+      "modId": "frlg_move_anims",
+      "gameVersion": ">=0.4.0 <2.0.0",
+      "surveyedRelease": "v0.5.0"
+    }
   }
 ]

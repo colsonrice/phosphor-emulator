@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-11-27",
+  "generated": "2026-12-06",
   "engines": [
     {
       "id": "gen1recomp",
@@ -10154,6 +10154,142 @@
           "emerald"
         ],
         "engineRange": ">=0.0.0-0 <2.0.0"
+      }
+    },
+    {
+      "id": "rse-day-night",
+      "kind": "luaMod",
+      "name": "Day & Night",
+      "tagline": "Morning, day, evening and night on the outdoor maps of Emerald, Ruby and Sapphire, following the game's clock.",
+      "description": "Morning, day, evening and night on the outdoor maps of Emerald, Ruby and Sapphire, following the game's clock.",
+      "author": {
+        "name": "somekindawizard",
+        "url": "https://github.com/somekindawizard/rse-day-night"
+      },
+      "version": "1.1.0",
+      "releasedAt": "2026-12-04",
+      "license": {
+        "spdx": "MIT",
+        "text": "MIT License\n\nCopyright (c) 2026 somekindawizard\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+      },
+      "permission": "open-license",
+      "categories": [
+        "ART"
+      ],
+      "target": "Gen1Recomp",
+      "screenshots": [],
+      "download": {
+        "url": "https://github.com/somekindawizard/rse-day-night/releases/download/v1.1.0/day_night-1.1.0.zip",
+        "sizeBytes": 194444,
+        "sha256": "23ab8183c1f491a2708f510840d90ac27c87fefd16e73e60273ec8402e7e3930",
+        "manifestPath": "manifest.json"
+      },
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "modID": "day_night",
+      "requirements": {
+        "engineRange": ">=0.4.0 <2.0.0",
+        "games": [
+          "ruby",
+          "sapphire",
+          "emerald"
+        ]
+      }
+    },
+    {
+      "id": "map-randomizer",
+      "kind": "luaMod",
+      "name": "Map Randomizer",
+      "tagline": "Crystal door randomizer: every door and warp is shuffled two-way, and only seeds proven beatable without stranding you are used.",
+      "description": "Crystal door randomizer: every door and warp is shuffled two-way, and only seeds proven beatable without stranding you are used.",
+      "author": {
+        "name": "Connor-Miller",
+        "url": "https://github.com/Connor-Miller/map_randomizer"
+      },
+      "version": "0.2.9",
+      "releasedAt": "2026-12-03",
+      "license": {
+        "spdx": "MIT",
+        "text": "MIT License\n\nCopyright (c) 2026 Connor Miller\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+      },
+      "permission": "open-license",
+      "categories": [
+        "GAMEPLAY"
+      ],
+      "target": "Gen1Recomp",
+      "screenshots": [],
+      "download": {
+        "url": "https://github.com/Connor-Miller/map_randomizer/releases/download/v0.2.9/map_randomizer-0.2.9.zip",
+        "sizeBytes": 142946,
+        "sha256": "d58e8977f16de4e0a71872dfec0df0ac4393c27a9eb5e3460a83c2f735e521ca",
+        "manifestPath": "manifest.json"
+      },
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "modID": "map_randomizer",
+      "requirements": {
+        "engineRange": ">=0.0.0-dev <1.0.0",
+        "games": [
+          "gold",
+          "silver",
+          "crystal"
+        ]
+      }
+    },
+    {
+      "id": "mouse-touch-support",
+      "kind": "luaMod",
+      "name": "Mouse & Touch Support",
+      "tagline": "Play with the mouse as if the game always had it: point at menu rows, click to choose, drag party Pokémon to switch.",
+      "description": "Play with the mouse as if the game always had it: point at menu rows, click to choose, drag party Pokémon to switch.",
+      "author": {
+        "name": "rogazrok",
+        "url": "https://github.com/rogazrok/mouse-touch-support"
+      },
+      "version": "1.0.0",
+      "releasedAt": "2026-12-06",
+      "license": {
+        "spdx": "MIT"
+      },
+      "permission": "open-license",
+      "categories": [
+        "UI"
+      ],
+      "target": "Gen1Recomp",
+      "screenshots": [],
+      "download": {
+        "url": "https://github.com/rogazrok/mouse-touch-support/releases/download/v1.0.0/mouse_touch_support-1.0.0.zip",
+        "sizeBytes": 96887,
+        "sha256": "59be229df35d0dd358dbf8f9ea3501d9037c30e8132b0443ec60912d30fbc4fb",
+        "manifestPath": "manifest.json"
+      },
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "modID": "mouse_touch_support",
+      "requirements": {
+        "engineRange": ">=0.4.9 <2.0.0",
+        "games": [
+          "red",
+          "blue",
+          "yellow",
+          "gold",
+          "silver",
+          "crystal",
+          "firered",
+          "leafgreen",
+          "ruby",
+          "sapphire",
+          "emerald"
+        ]
       }
     },
     {
@@ -33817,6 +33953,367 @@
           "yellow"
         ],
         "engineRange": ">=0.0.0-dev <1.0.0"
+      }
+    },
+    {
+      "id": "trainer-controls",
+      "kind": "luaMod",
+      "name": "Trainer Controls",
+      "tagline": "Remap everything: game buttons, speed, quick save/load, zoom and field shortcuts (Cut, Surf, Fly, Bicycle...) on keyboard, mouse and gamepad, with PlayStation, Xbox and Nintendo button names.",
+      "author": {
+        "name": "MarcoAFSchaefer",
+        "url": "https://github.com/MarcoAFSchaefer/trainer-controls"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "QOL",
+        "UI",
+        "GAMEPLAY"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "0.4.0",
+      "releasedAt": "2026-11-26T17:16:32Z",
+      "modID": "trainer_controls",
+      "download": {
+        "url": "https://github.com/MarcoAFSchaefer/trainer-controls/releases/download/v0.4.0/trainer_controls-0.4.0.zip",
+        "sizeBytes": 74301,
+        "sha256": "c5236c40cdac601f9c97450487a4ffb91cd359be7012618ccfd9e0c7f0ab3df9",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/MarcoAFSchaefer/trainer-controls/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "engineRange": "0.0.0-dev || >=0.3.93 <2.0.0",
+        "games": [
+          "firered",
+          "leafgreen"
+        ]
+      }
+    },
+    {
+      "id": "trainer-desk",
+      "kind": "luaMod",
+      "name": "Trainer Desk",
+      "tagline": "An IDE-style layout: the game in the middle, dockable tabbed panels from other mods around it, with draggable dividers and themes.",
+      "author": {
+        "name": "MarcoAFSchaefer",
+        "url": "https://github.com/MarcoAFSchaefer/trainer-desk"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "UI",
+        "GAMEPLAY"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "0.9.0",
+      "releasedAt": "2026-11-26T17:16:14Z",
+      "modID": "trainer_desk",
+      "download": {
+        "url": "https://github.com/MarcoAFSchaefer/trainer-desk/releases/download/v0.9.0/trainer_desk-0.9.0.zip",
+        "sizeBytes": 105800,
+        "sha256": "8a15d946a7a9f7a704c80ac58a11db6bfb27e0266f7dfdf0728810c494cd7a15",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/MarcoAFSchaefer/trainer-desk/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "engineRange": "0.0.0-dev || >=0.3.93 <2.0.0",
+        "games": [
+          "firered",
+          "leafgreen",
+          "ruby",
+          "sapphire",
+          "emerald"
+        ]
+      }
+    },
+    {
+      "id": "trainer-journey",
+      "kind": "luaMod",
+      "name": "Trainer Journey",
+      "tagline": "Where to go next in FireRed/LeafGreen: story steps, HMs and key items, obstacles, post-game and Pokédex rewards, read from your save. Spoiler-free by default.",
+      "author": {
+        "name": "MarcoAFSchaefer",
+        "url": "https://github.com/MarcoAFSchaefer/trainer-journey"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "UI",
+        "CONTENT",
+        "QOL"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "0.5.0",
+      "releasedAt": "2026-11-26T17:16:35Z",
+      "modID": "trainer_journey",
+      "download": {
+        "url": "https://github.com/MarcoAFSchaefer/trainer-journey/releases/download/v0.5.0/trainer_journey-0.5.0.zip",
+        "sizeBytes": 119136,
+        "sha256": "d6e2fd8c636c84471ec7b965bd56af0771199a94d2aebf45a456fbfe3b9c456e",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/MarcoAFSchaefer/trainer-journey/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "engineRange": "0.0.0-dev || >=0.3.93 <2.0.0",
+        "games": [
+          "firered",
+          "leafgreen"
+        ]
+      }
+    },
+    {
+      "id": "trainer-lens",
+      "kind": "luaMod",
+      "name": "Trainer Lens",
+      "tagline": "18 panels for FireRed/LeafGreen: catch chances, area Pokémon, IV/EV sheets, held items, maps, Pokédex, PC sorting, field tools and more.",
+      "author": {
+        "name": "MarcoAFSchaefer",
+        "url": "https://github.com/MarcoAFSchaefer/trainer-lens"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "UI",
+        "GAMEPLAY",
+        "QOL"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "2.17.0",
+      "releasedAt": "2026-11-26T17:16:22Z",
+      "modID": "trainer_lens",
+      "download": {
+        "url": "https://github.com/MarcoAFSchaefer/trainer-lens/releases/download/v2.17.0/trainer_lens-2.17.0.zip",
+        "sizeBytes": 156704,
+        "sha256": "bd0b7a0111fe038d3652fa2ac2c465c3fdf31c3cd4a530a71526d61c7603f3f1",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/MarcoAFSchaefer/trainer-lens/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "permissions": [
+          "compute"
+        ],
+        "engineRange": "0.0.0-dev || >=0.3.93 <2.0.0",
+        "games": [
+          "firered",
+          "leafgreen"
+        ]
+      }
+    },
+    {
+      "id": "trainer-pilot",
+      "kind": "luaMod",
+      "name": "Trainer Pilot",
+      "tagline": "A training and hunting bot that plays with the game's own buttons: routes, healing, EV training, shiny and IV hunting, catching, reset hunting.",
+      "author": {
+        "name": "MarcoAFSchaefer",
+        "url": "https://github.com/MarcoAFSchaefer/trainer-pilot"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "GAMEPLAY"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "0.36.0",
+      "releasedAt": "2026-11-26T17:16:25Z",
+      "modID": "trainer_pilot",
+      "download": {
+        "url": "https://github.com/MarcoAFSchaefer/trainer-pilot/releases/download/v0.36.0/trainer_pilot-0.36.0.zip",
+        "sizeBytes": 162868,
+        "sha256": "af5b5e50bc5304d93a4a79efea87e8d98504869ba46c8d983ec241446f59c6aa",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/MarcoAFSchaefer/trainer-pilot/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "engineRange": "0.0.0-dev || >=0.3.93 <2.0.0",
+        "games": [
+          "firered",
+          "leafgreen"
+        ]
+      }
+    },
+    {
+      "id": "trainer-tactics",
+      "kind": "luaMod",
+      "name": "Trainer Tactics",
+      "tagline": "A battle brain: the best play each turn with real damage numbers, shown as advice on the battle screen or played for you (moves, status, set-up, switches). Trainer Pilot uses it when installed.",
+      "author": {
+        "name": "MarcoAFSchaefer",
+        "url": "https://github.com/MarcoAFSchaefer/trainer-tactics"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "GAMEPLAY",
+        "UI"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "0.3.0",
+      "releasedAt": "2026-11-26T17:16:41Z",
+      "modID": "trainer_tactics",
+      "download": {
+        "url": "https://github.com/MarcoAFSchaefer/trainer-tactics/releases/download/v0.3.0/trainer_tactics-0.3.0.zip",
+        "sizeBytes": 68653,
+        "sha256": "4b527c75912fea9914489c06ac7fd5645c9e4ab3d367b1f533d15ba24da3e442",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/MarcoAFSchaefer/trainer-tactics/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "engineRange": "0.0.0-dev || >=0.3.93 <2.0.0",
+        "games": [
+          "firered",
+          "leafgreen"
+        ]
+      }
+    },
+    {
+      "id": "frlg-ranch-importer",
+      "kind": "luaMod",
+      "name": "FRLG Ranch Importer",
+      "tagline": "Ranch importer for FRLG - Gen1recomp",
+      "author": {
+        "name": "Smidja2",
+        "url": "https://github.com/Smidja2/FRLG-RANCH-importer"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "ART"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "7.0.3",
+      "releasedAt": "2026-12-01T22:01:59Z",
+      "modID": "RANCH_FIRE_RED_MODELS",
+      "download": {
+        "url": "https://github.com/Smidja2/FRLG-RANCH-importer/releases/download/1.0/FRLG.Ranch.Importer.zip",
+        "sizeBytes": 164393,
+        "sha256": "dc837e2d260b66d3567dde60273d96b70e8e3f6d56a00d68e35992b4dcf9ea31",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/Smidja2/FRLG-RANCH-importer/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "imports": [
+          {
+            "name": "RanchPack493",
+            "required": true
+          }
+        ],
+        "engineRange": ">=0.4.8 <2.0.0",
+        "games": [
+          "firered",
+          "leafgreen",
+          "ruby",
+          "sapphire",
+          "emerald"
+        ]
+      }
+    },
+    {
+      "id": "frlg-move-anims",
+      "kind": "luaMod",
+      "name": "FRLG Modern Move Animations",
+      "tagline": "gen1recomp FireRed/LeafGreen mod: real battle animations for post-Gen-3 moves (with 1025Dex), converted from pokeemerald-expansion",
+      "author": {
+        "name": "somekindawizard",
+        "url": "https://github.com/somekindawizard/frlg-move-anims"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "GAMEPLAY",
+        "ART",
+        "CONTENT"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "0.5.0",
+      "releasedAt": "2026-11-30T16:34:58Z",
+      "modID": "frlg_move_anims",
+      "download": {
+        "url": "https://github.com/somekindawizard/frlg-move-anims/releases/download/v0.5.0/frlg_move_anims-0.5.0.zip",
+        "sizeBytes": 206693,
+        "sha256": "7d4fdd9ed7f9492bee5dcf1b86da5a4d6a8f30a686d42aca9ea7f7afdb173cc8",
+        "manifestPath": "frlg_move_anims/manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/somekindawizard/frlg-move-anims/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "engineRange": ">=0.4.0 <2.0.0",
+        "games": [
+          "firered",
+          "leafgreen"
+        ]
       }
     }
   ]

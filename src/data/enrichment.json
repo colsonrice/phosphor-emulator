@@ -12455,5 +12455,130 @@
       ],
       "engineRange": ">=0.0.0-dev <1.0.0"
     }
+  },
+  "rse-day-night": {
+    "requirements": {
+      "engineRange": ">=0.4.0 <2.0.0",
+      "games": [
+        "ruby",
+        "sapphire",
+        "emerald"
+      ]
+    }
+  },
+  "map-randomizer": {
+    "requirements": {
+      "engineRange": ">=0.0.0-dev <1.0.0",
+      "games": [
+        "gold",
+        "silver",
+        "crystal"
+      ]
+    }
+  },
+  "mouse-touch-support": {
+    "requirements": {
+      "engineRange": ">=0.4.9 <2.0.0",
+      "games": [
+        "red",
+        "blue",
+        "yellow",
+        "gold",
+        "silver",
+        "crystal",
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ]
+    }
+  },
+  "trainer-controls": {
+    "requirements": {
+      "engineRange": "0.0.0-dev || >=0.3.93 <2.0.0",
+      "games": [
+        "firered",
+        "leafgreen"
+      ]
+    }
+  },
+  "trainer-desk": {
+    "requirements": {
+      "engineRange": "0.0.0-dev || >=0.3.93 <2.0.0",
+      "games": [
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ]
+    }
+  },
+  "trainer-journey": {
+    "requirements": {
+      "engineRange": "0.0.0-dev || >=0.3.93 <2.0.0",
+      "games": [
+        "firered",
+        "leafgreen"
+      ]
+    }
+  },
+  "trainer-lens": {
+    "requirements": {
+      "permissions": [
+        "compute"
+      ],
+      "engineRange": "0.0.0-dev || >=0.3.93 <2.0.0",
+      "games": [
+        "firered",
+        "leafgreen"
+      ]
+    }
+  },
+  "trainer-pilot": {
+    "requirements": {
+      "engineRange": "0.0.0-dev || >=0.3.93 <2.0.0",
+      "games": [
+        "firered",
+        "leafgreen"
+      ]
+    }
+  },
+  "trainer-tactics": {
+    "requirements": {
+      "engineRange": "0.0.0-dev || >=0.3.93 <2.0.0",
+      "games": [
+        "firered",
+        "leafgreen"
+      ]
+    }
+  },
+  "frlg-ranch-importer": {
+    "requirements": {
+      "imports": [
+        {
+          "name": "RanchPack493",
+          "required": true
+        }
+      ],
+      "engineRange": ">=0.4.8 <2.0.0",
+      "games": [
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ]
+    }
+  },
+  "frlg-move-anims": {
+    "requirements": {
+      "engineRange": ">=0.4.0 <2.0.0",
+      "games": [
+        "firered",
+        "leafgreen"
+      ]
+    }
   }
 }
