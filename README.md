@@ -10,6 +10,23 @@ The site is intentionally data-first: every public release must pass the
 checks in `scripts/validate-catalog.mjs`, including a public permission source,
 SHA-256 checksum, and `containsRom: false` declaration.
 
+## Pages written to be found
+
+`npm run build` ends by running `scripts/build-pages.mjs`, which:
+
+- writes every page under `content/pages/` and a mod directory built from
+  `public/v1/manifest.json` as static HTML with no script (`/features/`,
+  `/guides/`, `/gen1recomp/`, `/mods/` and the system landing pages),
+- renders the React pages (home, library, privacy, licenses) into their own
+  HTML, so a crawler reads the words without running anything,
+- writes `sitemap.xml`, `robots.txt`, `llms.txt` and `404.html`.
+
+A page is one object in a `.mjs` file. [content/README.md](content/README.md)
+has the schema and the house style, and `npm run check:pages` reports what a
+page gets wrong before the build refuses it. Screenshots are assigned to pages
+in `content/shots.mjs`; the header and footer links live in
+`content/navigation.json`.
+
 ## Local development
 
 ```bash

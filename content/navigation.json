@@ -1,0 +1,195 @@
+{
+  "nav": [
+    {
+      "href": "/features/",
+      "label": "Features"
+    },
+    {
+      "href": "/guides/",
+      "label": "Guides"
+    },
+    {
+      "href": "/gen1recomp/",
+      "label": "Gen1Recomp"
+    },
+    {
+      "href": "/mods/",
+      "label": "Mods"
+    },
+    {
+      "href": "/faq/",
+      "label": "FAQ"
+    }
+  ],
+  "footer": [
+    {
+      "heading": "Emulators",
+      "links": [
+        {
+          "href": "/gba-emulator-iphone/",
+          "label": "GBA emulator for iPhone"
+        },
+        {
+          "href": "/game-boy-emulator-iphone/",
+          "label": "Game Boy emulator for iPhone"
+        },
+        {
+          "href": "/game-boy-color-emulator-iphone/",
+          "label": "Game Boy Color emulator"
+        },
+        {
+          "href": "/nintendo-ds-emulator-iphone/",
+          "label": "Nintendo DS emulator for iPhone"
+        },
+        {
+          "href": "/pokemon-emulator-iphone/",
+          "label": "Pokémon games on iPhone"
+        },
+        {
+          "href": "/emulator-for-ipad/",
+          "label": "Emulator for iPad"
+        },
+        {
+          "href": "/emulator-for-mac/",
+          "label": "Emulator for Mac"
+        },
+        {
+          "href": "/apple-watch-emulator/",
+          "label": "Emulator for Apple Watch"
+        },
+        {
+          "href": "/emulators/",
+          "label": "All systems and devices"
+        }
+      ]
+    },
+    {
+      "heading": "Features",
+      "links": [
+        {
+          "href": "/features/rewind/",
+          "label": "Rewind"
+        },
+        {
+          "href": "/features/save-states/",
+          "label": "Save states"
+        },
+        {
+          "href": "/features/fast-forward/",
+          "label": "Fast-forward"
+        },
+        {
+          "href": "/features/icloud-saves/",
+          "label": "iCloud saves"
+        },
+        {
+          "href": "/features/controllers/",
+          "label": "Controllers"
+        },
+        {
+          "href": "/features/cheats/",
+          "label": "Cheat codes"
+        },
+        {
+          "href": "/features/link-cable/",
+          "label": "Link Cable"
+        },
+        {
+          "href": "/features/",
+          "label": "All features"
+        }
+      ]
+    },
+    {
+      "heading": "Guides",
+      "links": [
+        {
+          "href": "/guides/add-games/",
+          "label": "Add your games"
+        },
+        {
+          "href": "/guides/patch-rom-hacks/",
+          "label": "Patch a ROM hack"
+        },
+        {
+          "href": "/guides/connect-a-controller/",
+          "label": "Connect a controller"
+        },
+        {
+          "href": "/guides/trade-pokemon/",
+          "label": "Trade Pokémon"
+        },
+        {
+          "href": "/guides/install-mods/",
+          "label": "Install mods"
+        },
+        {
+          "href": "/guides/play-ds-games/",
+          "label": "Play DS games"
+        },
+        {
+          "href": "/guides/troubleshooting/",
+          "label": "Troubleshooting"
+        },
+        {
+          "href": "/guides/",
+          "label": "All guides"
+        }
+      ]
+    },
+    {
+      "heading": "Mods",
+      "links": [
+        {
+          "href": "/gen1recomp/",
+          "label": "Gen1Recomp"
+        },
+        {
+          "href": "/mods/",
+          "label": "Mod directory"
+        },
+        {
+          "href": "/mods/categories/voxel/",
+          "label": "Voxel and 3D mods"
+        },
+        {
+          "href": "/features/rom-patcher/",
+          "label": "ROM hack patcher"
+        },
+        {
+          "href": "/library.html",
+          "label": "Phosphor Library"
+        }
+      ]
+    },
+    {
+      "heading": "Phosphor",
+      "links": [
+        {
+          "href": "/about/",
+          "label": "About"
+        },
+        {
+          "href": "/faq/",
+          "label": "FAQ"
+        },
+        {
+          "href": "/support/",
+          "label": "Support"
+        },
+        {
+          "href": "/press/",
+          "label": "Press kit"
+        },
+        {
+          "href": "/privacy.html",
+          "label": "Privacy"
+        },
+        {
+          "href": "/licenses.html",
+          "label": "Licenses"
+        }
+      ]
+    }
+  ]
+}

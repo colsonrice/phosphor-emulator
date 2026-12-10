@@ -55,6 +55,11 @@ jobs:
       # was read by eye.
       - name: Lint
         run: npm run lint
+      # The pages quote the App Store rating in their structured data. This
+      # refreshes it from Apple's public lookup and never fails: with Apple
+      # unreachable the build uses the committed snapshot.
+      - name: Refresh the App Store rating
+        run: node scripts/refresh-app-store.mjs
       - name: Build static site
         env:
           VITE_GITHUB_REPOSITORY: ${{ github.repository }}

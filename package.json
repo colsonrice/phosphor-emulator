@@ -8,7 +8,7 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "dev:desk": "vite --host 0.0.0.0 --open /desk.html",
-    "build": "npm run check:catalog && tsc --noEmit && vite build",
+    "build": "npm run check:catalog && tsc --noEmit && vite build && node scripts/build-pages.mjs",
     "build:desk": "tsc --noEmit && vite build --config vite.desk.config.ts",
     "preview": "vite preview --host 0.0.0.0",
     "preview:desk": "vite preview --host 0.0.0.0 --config vite.desk.config.ts",
@@ -16,7 +16,10 @@
     "check:catalog": "node scripts/validate-catalog.mjs && node scripts/build-manifest.mjs --check",
     "lint": "eslint . --ignore-pattern dist",
     "build:manifest": "node scripts/build-manifest.mjs",
-    "enrich": "node scripts/enrich-catalog.mjs"
+    "enrich": "node scripts/enrich-catalog.mjs",
+    "check:pages": "node scripts/check-pages.mjs",
+    "refresh:app-store": "node scripts/refresh-app-store.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "react": "19.2.6",

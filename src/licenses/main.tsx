@@ -1,11 +1,16 @@
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import LicensesApp from "./LicensesApp";
 import "../home.css";
 import "../legal.css";
 
-createRoot(document.getElementById("root")!).render(
+// Rendered into the HTML at build time by scripts/build-pages.mjs and
+// hydrated here; the dev server's empty root is rendered from scratch.
+const root = document.getElementById("root")!;
+const app = (
   <StrictMode>
     <LicensesApp />
-  </StrictMode>,
+  </StrictMode>
 );
+if (root.hasChildNodes()) hydrateRoot(root, app);
+else createRoot(root).render(app);
