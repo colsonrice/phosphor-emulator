@@ -162,6 +162,16 @@ local function readSource(source)
   if #source == SAVE_SIZE and not SrmDecompress.isCompressed(source) then
     return source
   end
+  -- PHOSPHOR: a Gen 3 cartridge save is a 128 KiB flash image, and the
+  -- embedding host's `load` hands it over as bytes. Upstream's own launcher
+  -- only ever passes a Gen 3 save as a picker path, so the length test above
+  -- was enough there; here the flash was opened as a FILE NAME, failed, and
+  -- the error quoted all 128 KiB back to the host in command_result.json,
+  -- which no JSON reader took, so the host heard nothing at all. No path is
+  -- 4 KiB long and none holds a NUL byte: either makes the string the image.
+  if #source >= 4096 or source:find("\0", 1, true) then
+    return handleBytes(source)
+  end
   local f, openErr = SaveData.openNative(source, "rb")
   if f then
     local data = f:read("*a")

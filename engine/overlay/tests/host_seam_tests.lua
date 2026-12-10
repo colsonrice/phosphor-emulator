@@ -652,6 +652,101 @@ local s2b = HostSeam.session(g2b, 2, sessionDeps)
 local okNil = pcall(s2b.enterWorld, nil, nil)
 check(okNil == false and #g2b.calls == 0, "gen2 enterWorld(nil) raises rather than starting a new game")
 
+-- ------- Gen 3: Game3 has a phase, a session, saveGame and a boot action
+
+-- Shaped like src/core/Game3.lua: no `overworld`, no `restoreSave`, no
+-- `writeSave`. Falling through to Gen 1's shape was the whole Gen 3 failure:
+-- `save` never saw the field and `load` called a method that is not there.
+local function fakeGen3(opts)
+  opts = opts or {}
+  local game = { phase = "boot", session = nil, calls = {}, allowed = true }
+  function game:_handleBootAction(action)
+    self.calls[#self.calls + 1] = { "boot", action.action }
+    if opts.declines then return end
+    if opts.raises then error("Schema.fromSaveTable: bad save", 0) end
+    self.session = { map = "FR_OAKS_LAB" }
+    self.phase = "field"
+  end
+  function game:_tearDownField() self.calls[#self.calls + 1] = { "tearDown" } end
+  function game:quickSaveAllowed() return self.allowed end
+  function game:saveGame()
+    self.calls[#self.calls + 1] = { "saveGame" }
+    return true
+  end
+  function game:returnToTitle()
+    self.calls[#self.calls + 1] = { "returnToTitle" }
+    self.phase, self.session = "boot", nil
+  end
+  return game
+end
+local layers = 0
+local battle = false
+local gen3Deps = {
+  SaveData = { load = function(version) return { engine = "game3", map = "FR_OAKS_LAB", _v = version } end },
+  Game3Stack = { depth = function() return layers end },
+  Game3Battle = { isActive = function() return battle end },
+}
+
+local g3 = fakeGen3()
+local s3 = HostSeam.session(g3, 3, gen3Deps)
+check(s3.inWorld() == false and s3.topIsWorld() == false, "gen3: not in the world on the title")
+local loaded3 = s3.readSlot("firered")
+check(loaded3 and loaded3._v == "firered", "gen3 reads through SaveData.load")
+s3.enterWorld(loaded3)
+check(g3.calls[1][1] == "boot" and g3.calls[1][2] == "continue",
+  "gen3 enters the world through the title's own CONTINUE boot action")
+check(s3.inWorld() == true and s3.topIsWorld() == true, "gen3: in the field after continue")
+check(s3.writeSave() == true and g3.calls[2][1] == "saveGame", "gen3 writeSave is Game3's saveGame")
+layers = 1
+check(s3.inWorld() == true and s3.topIsWorld() == false, "gen3: a start menu over the field is not the top")
+layers = 0
+battle = true
+check(s3.topIsWorld() == false, "gen3: a battle is not the field on top")
+battle = false
+g3.allowed = false
+local before = #g3.calls
+check(s3.writeSave() == false and #g3.calls == before,
+  "gen3 refuses a save the game itself would not offer, and never calls saveGame")
+g3.allowed = true
+-- A second load from the field tears the field down first, as Game3's F2 does.
+s3.enterWorld(loaded3)
+check(g3.calls[#g3.calls - 1][1] == "tearDown" and g3.calls[#g3.calls][1] == "boot",
+  "gen3 tears the field down before continuing again")
+s3.returnToTitle()
+check(s3.inWorld() == false, "gen3 returnToTitle leaves the field")
+
+local okNil3 = pcall(s3.enterWorld, nil)
+check(okNil3 == false, "gen3 enterWorld(nil) raises rather than starting a new game")
+local okForeign = pcall(s3.enterWorld, { engine = "gen1", map = "PALLET" })
+check(okForeign == false, "gen3 refuses a save that is not Game3's")
+
+-- A boot action that quietly declines, after the field was torn down, must not
+-- report a dead world as entered.
+local g3d = fakeGen3({ declines = true })
+g3d.phase, g3d.session = "field", { map = "FR_PALLET_TOWN" }
+local s3d = HostSeam.session(g3d, 3, gen3Deps)
+local okDecl, whyDecl = pcall(s3d.enterWorld, loaded3)
+check(okDecl == false and whyDecl == "no save to load", "gen3: a declined continue reports no save")
+check(g3d.phase == "boot" and g3d.calls[#g3d.calls][1] == "returnToTitle",
+  "gen3: a field torn down and not rebuilt goes back to the title")
+local g3r = fakeGen3({ raises = true })
+local s3r = HostSeam.session(g3r, 3, gen3Deps)
+local okRaise, whyRaise = pcall(s3r.enterWorld, loaded3)
+check(okRaise == false and tostring(whyRaise):find("bad save", 1, true) ~= nil,
+  "gen3: the boot action's own error is what the host hears")
+
+-- And main.lua's save handler keeps a Gen 3 export off the Game Boy paths:
+-- no 16 MiB ROM read, no bag sidecar.
+do
+  local main = io.open("main.lua", "r")
+  local src = main and main:read("*a") or ""
+  if main then main:close() end
+  check(src:find("local gen3 = GameVersion.generation(version) == 3", 1, true) ~= nil
+    and src:find("if not gen3 then", 1, true) ~= nil
+    and src:find("(not gen3) and SaveExtras.capture", 1, true) ~= nil,
+    "main.lua: a Gen 3 export reads no ROM and writes no bag sidecar")
+end
+
 -- ------- boot directive: slot + continue (spec §3.5)
 
 local selectCalls = {}

@@ -476,6 +476,86 @@ end
 -- slot readers, which need a filesystem and a ROM cache to run for real.
 function HostSeam.session(game, generation, deps)
   deps = deps or {}
+  if generation == 3 then
+    -- Game3 (FireRed, LeafGreen, Emerald, Ruby, Sapphire) has neither Gen 1's
+    -- OverworldState nor Game2's world. It is in the field when its phase
+    -- says so, its title's CONTINUE is the boot action "continue", and its
+    -- in-game SAVE is saveGame. Until this branch every host verb fell
+    -- through to Gen 1's shape: `save` answered "Start or continue a game
+    -- before saving." from inside the field, `load` died calling a
+    -- restoreSave Game3 does not have, and a continue directive never
+    -- entered the world. That is why no Gen 3 save could cross the seam.
+    local function inField()
+      return game.phase == "field" and game.session ~= nil
+    end
+    local function battling()
+      local Battle = deps.Game3Battle or package.loaded["src.core.game3.battle"]
+      return type(Battle) == "table" and type(Battle.isActive) == "function"
+        and Battle.isActive() == true
+    end
+    return {
+      -- The quest log FireRed plays on CONTINUE is not the field yet: its
+      -- own saveGame refuses there, and so does this.
+      inWorld = inField,
+      -- Nothing over the field: no start menu, no submenu, no battle.
+      topIsWorld = function()
+        if not inField() or battling() then return false end
+        local Stack = deps.Game3Stack or package.loaded["src.ui.game3.stack"]
+        return not (type(Stack) == "table" and type(Stack.depth) == "function"
+          and Stack.depth() > 0)
+      end,
+      readSlot = function(version)
+        local SaveData = deps.SaveData or require("src.core.SaveData")
+        return SaveData.load(version)
+      end,
+      -- The title's CONTINUE, without the title: what Game3's own F2 reload
+      -- does from the field (tear the field down first) and what its main
+      -- menu does from the title (resume a trade the last session left
+      -- mid-save, then the boot action). `loaded` is checked here and read
+      -- again by the boot action, which loads the active slot itself.
+      enterWorld = function(loaded)
+        if type(loaded) ~= "table" or loaded.engine ~= "game3" then
+          error("no save to load", 0)
+        end
+        if game.phase == "arena" then
+          error("Leave the link room before loading a save.", 0)
+        end
+        local before = game.session
+        local torn = false
+        if game.phase == "field" or game.phase == "quest_log" then
+          game:_tearDownField()
+          torn = true
+          pcall(function() require("src.core.game3.ghosts").clear() end)
+        end
+        pcall(function() require("src.core.game3.link.trade").resumePending() end)
+        pcall(function() require("src.online.union.TradeTxn").resumePending(nil) end)
+        local ok, err = pcall(game._handleBootAction, game, { action = "continue" })
+        -- Entered means a NEW session in the field (or its quest log). The
+        -- boot action returns quietly on a save it will not continue, and a
+        -- field torn down above and not rebuilt keeps phase "field" over a
+        -- stopped world: reported as entered, every later verb would act on
+        -- nothing. Back to the title instead, the state a refused CONTINUE
+        -- leaves on the cartridge.
+        local entered = ok and game.session ~= nil and game.session ~= before
+          and (game.phase == "field" or game.phase == "quest_log")
+        if not entered then
+          if torn then pcall(game.returnToTitle, game) end
+          error(ok and "no save to load" or err, 0)
+        end
+      end,
+      -- Only where the game itself would offer SAVE (quickSaveAllowed: the
+      -- field, nothing on screen, no script mid-frame). A save taken under a
+      -- battle or a cutscene is a picture of a moment the cartridge could
+      -- never have saved, and the export would carry it into the 2D game.
+      writeSave = function()
+        if type(game.quickSaveAllowed) == "function" and not game:quickSaveAllowed() then
+          return false
+        end
+        return game:saveGame() == true
+      end,
+      returnToTitle = function() game:returnToTitle() end,
+    }
+  end
   if generation == 2 then
     return {
       inWorld = function()

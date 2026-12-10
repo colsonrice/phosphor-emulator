@@ -664,13 +664,22 @@ local function pollHostCommands(dt)
       -- machine regions -- accepted by every checksum, fatal to the real
       -- cartridge on Continue -- which is why the image matters at all.
       local cartImage = HostSeam.resolveExportCartImage(nil, version)
+      -- A Gen 3 game's export is a whole 128 KiB flash image written into
+      -- that cartridge image (Gen3Save.exportPort): it reads no ROM, and it
+      -- has a pocket for everything the bag holds.
+      local gen3 = GameVersion.generation(version) == 3
       -- The staged base cartridge: exportSav derives the map-header cache
       -- from it for the save's position, so Continue on the vanilla game
       -- never runs a stale template's script pointer in the wrong bank.
       -- picked_rom.gb exists until the importer consumes it; the host
       -- refreshes baseroms/baserom.gb every launch as the durable copy.
-      local rom = love.filesystem.read("picked_rom.gb")
-                  or love.filesystem.read("baseroms/baserom.gb")
+      -- Not for Gen 3, which would read a 16 MiB cartridge per save for a
+      -- codec that never looks at it.
+      local rom = nil
+      if not gen3 then
+        rom = love.filesystem.read("picked_rom.gb")
+              or love.filesystem.read("baseroms/baserom.gb")
+      end
       local bytes, cerr = SaveConvert.exportSav(Game.save, version, cartImage, rom)
       if not bytes then error(tostring(cerr), 0) end
       love.filesystem.createDirectory("host")
@@ -701,8 +710,11 @@ local function pollHostCommands(dt)
       -- Stamped with this export's own fingerprint so it can never speak for
       -- a different cartridge; written or cleared every time, so the host can
       -- never pick up one belonging to the save before this one.
+      -- Not for Gen 3: the flash image keeps every pocket the game has, and
+      -- Game3's save table has no `inventory` for the sidecar to read, so
+      -- it would stamp an empty bag beside a full one.
       local SaveExtras = require("src.save_convert.SaveExtras")
-      local extras = SaveExtras.capture(Game.save, SaveExtras.stamp(bytes))
+      local extras = (not gen3) and SaveExtras.capture(Game.save, SaveExtras.stamp(bytes)) or nil
       if extras then
         love.filesystem.write(SaveExtras.EXPORT_PATH, extras)
       else
