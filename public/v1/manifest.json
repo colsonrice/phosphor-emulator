@@ -4,7 +4,7 @@
   "engines": [
     {
       "id": "gen1recomp",
-      "catalogedAgainst": "0.4.10"
+      "catalogedAgainst": "0.4.11"
     }
   ],
   "games": [
