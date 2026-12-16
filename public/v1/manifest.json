@@ -26774,10 +26774,20 @@
       ],
       "target": "Gen1Recomp",
       "engine": {
+        "id": "gen1recomp",
         "family": "gen1recomp",
         "games": []
       },
       "screenshots": [],
+      "version": "1.0.19",
+      "releasedAt": "2026-11-07T15:15:56Z",
+      "modID": "gmarcs_gen2_voxel_mod",
+      "download": {
+        "url": "https://github.com/gmarcmods/gmarcs_gen2_voxel_mod/releases/download/v1.0.19/gmarcs_gen2_voxel_mod-1.0.19.zip",
+        "sizeBytes": 3363410,
+        "sha256": "abc7a65dd63ff3422857431c85ef38b76618796392937d1e6f70818ca9e80bab",
+        "manifestPath": "manifest.json"
+      },
       "project": {
         "url": "https://github.com/gmarcmods/gmarcs_gen2_voxel_mod/releases",
         "status": "permission-needed"

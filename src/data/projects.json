@@ -9746,7 +9746,19 @@
     "homepageUrl": "https://github.com/gmarcmods/gmarcs_gen2_voxel_mod",
     "modId": "gmarcs_gen2_voxel_mod",
     "releasesUrl": "https://github.com/gmarcmods/gmarcs_gen2_voxel_mod/releases",
-    "reviewStatus": "permission-needed"
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "fileUrl": "https://github.com/gmarcmods/gmarcs_gen2_voxel_mod/releases/download/v1.0.19/gmarcs_gen2_voxel_mod-1.0.19.zip",
+      "sha256": "abc7a65dd63ff3422857431c85ef38b76618796392937d1e6f70818ca9e80bab",
+      "fileSizeBytes": 3363410,
+      "version": "1.0.19",
+      "releasedAt": "2026-11-07T15:15:56Z",
+      "manifestPath": "manifest.json",
+      "modId": "gmarcs_gen2_voxel_mod",
+      "gameVersion": null,
+      "surveyedRelease": "v1.0.19"
+    }
   },
   {
     "id": "kanto-in-motion",
