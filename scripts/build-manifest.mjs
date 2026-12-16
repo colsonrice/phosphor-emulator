@@ -584,8 +584,8 @@ export async function buildManifest({ onBeyondEngine } = {}) {
   // build-time clock would make every build dirty and --check meaningless.
   // The newest release date is stable, reproducible, and the thing a reader
   // actually wants to know about the catalog's age.
-  const generated = releases
-    .map((release) => release.releaseDate)
+  const generated = entries
+    .map((entry) => entry.releasedAt?.slice(0, 10))
     .filter(Boolean)
     .sort()
     .at(-1) ?? "";

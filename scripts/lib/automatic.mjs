@@ -7,13 +7,16 @@ const token = /^[a-z0-9][a-z0-9_.-]{0,99}$/i;
 // Existing links, opt-outs and previously reviewed IDs stay under editorial control.
 export function newProjects(items, rows, paused) {
   const ids = new Set(rows.flatMap(x => [x.id,x.modId,x.directSource?.modId]).filter(Boolean).map(x => x.toLowerCase()));
-  const urls = JSON.stringify(rows).toLowerCase();
+  const repos = new Set(rows.flatMap(row => [row.homepageUrl, row.releasesUrl,
+    row.fileUrl, row.directSource?.fileUrl]).map(url =>
+    /^https:\/\/(?:github\.com|raw\.githubusercontent\.com)\/([^/]+\/[^/?#]+)/i.exec(url ?? "")?.[1]?.toLowerCase().replace(/\.git$/, "")));
   const projects = [];
   for (const item of items) {
-    const repo = item.github?.toLowerCase();
+    if (typeof item?.github !== "string" || typeof item.id !== "string") continue;
+    const repo = item.github.toLowerCase();
     if (!repo || repo.split("/").length !== 2 || !repo.split("/").every(p => token.test(p))
         || !item.id || !token.test(item.id) || item.latest?.prerelease || !item.latest?.zip
-        || blocked.has(repo) || paused.has(repo) || urls.includes("github.com/" + repo)) continue;
+        || blocked.has(repo) || paused.has(repo) || repos.has(repo)) continue;
     const id = item.id.toLowerCase().replace(/[_.]+/g, "-");
     if (ids.has(id) || ids.has(item.id.toLowerCase()) || paused.has(id)) continue;
     const homepageUrl = "https://github.com/" + item.github;

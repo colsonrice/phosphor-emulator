@@ -41,6 +41,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { treeURL, matchesBlob, treeCandidate } from "./lib/tree-release.mjs";
 import { cacheNameFor } from "./backfill-mod-imports.mjs";
 import { ENGINE_VERSIONS } from "./engine-family.mjs";
 import { requirementsFrom, requiresFrom, usesNetwork } from "./enrich-catalog.mjs";
@@ -72,9 +73,11 @@ const ASSET_URL = /^https:\/\/github\.com\/([^/]+)\/([^/]+)\/releases\/download\
 export function pinOf(row) {
   const direct = row?.directSource ?? null;
   const from = direct ?? row ?? {};
-  const m = ASSET_URL.exec(from.fileUrl ?? "");
+  const tree = treeURL.exec(from.fileUrl ?? "");
+  const m = tree ?? ASSET_URL.exec(from.fileUrl ?? "");
   if (!m) return null;
   return {
+    ...(tree ? {tree:true} : {}),
     tier: direct ? 2 : 1,
     repo: `${m[1]}/${m[2]}`,
     tag: decodeURIComponent(m[3]),
@@ -310,6 +313,7 @@ async function bytesFor(asset, row) {
       chunks.push(chunk);
     }
     const data = Buffer.concat(chunks);
+    if (asset.blob && !matchesBlob(data, asset.blob)) throw new Error("Git blob mismatch");
     if (data.length !== asset.size || (want && sha256(data) !== want)) {
       throw new Error("Release size or SHA-256 mismatch");
     }
@@ -326,7 +330,14 @@ async function bytesFor(asset, row) {
 async function evaluate(row, context, pin) {
   if (context.paused.has(row.id) || context.paused.has(pin.repo.toLowerCase()))
     return { verdict: "held", why: ["Paused by publisher"] };
-  const found = await context.latest(pin.repo);
+  let found;
+  if (pin.tree) {
+    const head = await context.head(pin.repo);
+    if (pin.tag === head.sha) return { verdict:"unchanged" };
+    found = treeCandidate(pin, head, await context.files(pin.repo + "/git/trees/" + pin.tag),
+      await context.files(pin.repo + "/git/trees/" + head.sha));
+    if (found.verdict) return found;
+  } else found = await context.latest(pin.repo);
   if (found.unreachable) return { verdict: "unevaluated", why: [found.unreachable] };
 
   const { release } = found;
@@ -348,7 +359,7 @@ async function evaluate(row, context, pin) {
       why: [`a ${humanSize(asset.size)} download, over what the installer can unpack`] };
   }
 
-  if (context.auto && !/^sha256:[a-f0-9]{64}$/.test(asset.digest ?? ""))
+  if (context.auto && !pin.tree && !/^sha256:[a-f0-9]{64}$/.test(asset.digest ?? ""))
     return { verdict:"held", why:["GitHub digest unavailable"] };
   const fetched = await bytesFor(asset, row);
 
@@ -356,7 +367,7 @@ async function evaluate(row, context, pin) {
   // check runs, because the checks are about bytes nobody has looked at and
   // these are the ones somebody did.
   if (sha256(fetched.bytes) === pin.sha256) {
-    if (asset.url === pin.fileUrl) return { verdict: "unchanged" };
+    if (pin.tree || asset.url === pin.fileUrl) return { verdict: "unchanged" };
     return { verdict: "moved", to: release.tag,
              fresh: { fileUrl: asset.url, fileName: asset.name } };
   }
@@ -485,6 +496,13 @@ async function main() {
     auto, paused, engineVersion,
     enrichment,
     latest: memo(latestRelease),
+    head: memo(async repo => JSON.parse(await retryRead(() => gh("repos/"+repo+"/commits/HEAD",
+      "{sha, date:.commit.committer.date}")))),
+    files: memo(async key => {
+      const result = JSON.parse(await retryRead(() => gh("repos/"+key, "{truncated,tree}")));
+      if (result.truncated) throw new Error("Incomplete creator file listing");
+      return result.tree;
+    }),
     license: memo(licenseOf),
     catalogModIds: new Set(installable.map((row) => pinOf(row)?.modId).filter(Boolean)),
   };

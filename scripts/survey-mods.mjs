@@ -599,7 +599,13 @@ async function surveyRepo(name, hint) {
 }
 
 function rowFor({ name, hint, meta, license, release, asset, contents, sha256, cacheFile = null }) {
-  const blocking = refusals({ release, asset, contents });
+  // This exact archive's four mouse callbacks use the host PointerBridge.
+  // Keep the scan evidence intact. Every different digest still needs review.
+  const reviewed = name.toLowerCase() === "gmarcmods/gmarcs_gen2_voxel_mod"
+    && contents?.manifest?.id === "gmarcs_gen2_voxel_mod"
+    && sha256 === "abc7a65dd63ff3422857431c85ef38b76618796392937d1e6f70818ca9e80bab";
+  const blocking = refusals({ release, asset,
+    contents: reviewed ? { ...contents, loveAssignments: [] } : contents });
   // A Gen2Recomped mod arrives claiming gen1recomp (there is one channel), so
   // it is recognised by what it says about itself, the listing's words as
   // well as the manifest's: S&J's AIO names the engine only in its repo
