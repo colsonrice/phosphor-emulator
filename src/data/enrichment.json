@@ -9583,11 +9583,11 @@
       "asOf": "2026-11-19"
     },
     "requirements": {
+      "engineRange": ">=0.0.0-dev <1.0.0",
       "games": [
         "firered",
         "leafgreen"
-      ],
-      "engineRange": ">=0.0.0-dev <1.0.0"
+      ]
     }
   },
   "advanced-camera-options": {
@@ -10236,6 +10236,15 @@
       "asOf": "2026-11-19"
     },
     "requirements": {
+      "conflicts": [
+        "1025dex",
+        "national_dex"
+      ],
+      "worksWith": [
+        "g9-battle-sprites-gen3",
+        "recomp_achievements@>=0.1.0"
+      ],
+      "engineRange": ">=0.3.95",
       "games": [
         "red",
         "blue",
@@ -10248,8 +10257,7 @@
         "ruby",
         "sapphire",
         "emerald"
-      ],
-      "engineRange": ">=0.3.95"
+      ]
     }
   },
   "g9-battle-sprites-gen3": {
@@ -10304,6 +10312,7 @@
       }
     ],
     "requirements": {
+      "engineRange": ">=0.3.95",
       "games": [
         "red",
         "blue",
@@ -10316,8 +10325,7 @@
         "ruby",
         "sapphire",
         "emerald"
-      ],
-      "engineRange": ">=0.3.95"
+      ]
     }
   },
   "traduccion-gen1recomp-todos-es": {
@@ -10367,6 +10375,21 @@
       }
     ],
     "requirements": {
+      "conflicts": [
+        "the_world",
+        "weather_fx"
+      ],
+      "worksWith": [
+        "BATTLE_ART_VOXEL_FORK",
+        "BATTLE_ART_VOXEL_GEN2",
+        "DRAMATIC_SHAPE",
+        "DRAMALESS_SHAPE",
+        "potato_voxel",
+        "POTATO_VOXEL",
+        "STADIUM2_OVERWORLD_MODELS"
+      ],
+      "experimental": true,
+      "engineRange": ">=0.1.37 <2.0.0",
       "games": [
         "red",
         "blue",
@@ -10377,8 +10400,7 @@
         "firered",
         "leafgreen",
         "emerald"
-      ],
-      "engineRange": ">=0.1.37 <2.0.0"
+      ]
     }
   },
   "g1r-modern-spawns": {
@@ -10388,6 +10410,18 @@
       "asOf": "2026-11-19"
     },
     "requirements": {
+      "conflicts": [
+        "1025Dex",
+        "wildfollowers"
+      ],
+      "worksWith": [
+        "wilds_of_kanto_gen3",
+        "wilds_of_hoenn",
+        "national_dex",
+        "national_dex_gen3",
+        "kanto_gear"
+      ],
+      "engineRange": ">=0.3.0",
       "games": [
         "red",
         "blue",
@@ -10400,8 +10434,7 @@
         "ruby",
         "sapphire",
         "emerald"
-      ],
-      "engineRange": ">=0.3.0"
+      ]
     }
   },
   "gen1recomp-dscrete-items": {
@@ -12421,6 +12454,10 @@
   },
   "free-roam": {
     "requirements": {
+      "worksWith": [
+        "recomp_achievements@>=0.1.0"
+      ],
+      "engineRange": "0.0.0-dev || >=0.1.69 <3.0.0",
       "games": [
         "red",
         "blue",
@@ -12433,8 +12470,7 @@
         "ruby",
         "sapphire",
         "emerald"
-      ],
-      "engineRange": "0.0.0-dev || >=0.1.69 <3.0.0"
+      ]
     }
   },
   "seasonal-world": {

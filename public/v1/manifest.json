@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "engines": [
     {
       "id": "gen1recomp",
@@ -9651,8 +9651,8 @@
         "name": "poooooby",
         "url": "https://github.com/poooooby/vivid-worlds-og"
       },
-      "version": "1.2.0",
-      "releasedAt": "2026-12-09",
+      "version": "1.3.1",
+      "releasedAt": "2026-12-10",
       "license": {
         "spdx": "MIT"
       },
@@ -9663,9 +9663,9 @@
       "target": "Gen1Recomp",
       "screenshots": [],
       "download": {
-        "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.2.0/vivid-worlds-og-v1.2.0.zip",
-        "sizeBytes": 3322446,
-        "sha256": "3e22b34a918b6aa2c3125fd2e530723849724e4a6dc20739f3195b59ee059df3",
+        "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.3.1/vivid-worlds-og-v1.3.1.zip",
+        "sizeBytes": 3351452,
+        "sha256": "ca7ae09aaae67236453275d15e58f17962c45f6e790f6b37aacd343c113bd173",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -25943,13 +25943,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.1.9",
-      "releasedAt": "2026-12-02T15:07:49Z",
+      "version": "0.2.0",
+      "releasedAt": "2026-12-14T01:33:45Z",
       "modID": "gen3_frlg_pt-br_mod",
       "download": {
-        "url": "https://github.com/LordSangreal/gen3_frlg_pt-br_mod/releases/download/v0.1.9/gen3_frlg_pt-br_mod-0.1.9.zip",
-        "sizeBytes": 577162,
-        "sha256": "f5178b098025f39a02cc6129d4dc43a7362b0089ab12c1fda8060a4d2c4004e1",
+        "url": "https://github.com/LordSangreal/gen3_frlg_pt-br_mod/releases/download/v0.2.0/gen3_frlg_pt-br_mod-0.2.0.zip",
+        "sizeBytes": 589173,
+        "sha256": "9572fe9f91f3bcdb4ac3be744402bc5f5851cafa2e09322a2831831d40aa378e",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -25957,11 +25957,11 @@
         "status": "permission-needed"
       },
       "requirements": {
+        "engineRange": ">=0.0.0-dev <1.0.0",
         "games": [
           "firered",
           "leafgreen"
-        ],
-        "engineRange": ">=0.0.0-dev <1.0.0"
+        ]
       },
       "popularity": {
         "downloads": 81,
@@ -27589,13 +27589,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.22.3",
-      "releasedAt": "2026-12-05T20:43:13Z",
+      "version": "1.24.0",
+      "releasedAt": "2026-12-11T06:23:08Z",
       "modID": "national_dex_gen3",
       "download": {
-        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.22.3/national_dex_gen3-1.22.3.zip",
-        "sizeBytes": 18491621,
-        "sha256": "20d50a62256614c0b2c0ff8ec120765cf6d04cb8c61a29cf1d991f235b0ac894",
+        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.24.0/national_dex_gen3-1.24.0.zip",
+        "sizeBytes": 18757735,
+        "sha256": "2542366dc47234f236260c6ebfe56e5799560a6398e675e7ea61172c002122e1",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -27603,6 +27603,15 @@
         "status": "permission-needed"
       },
       "requirements": {
+        "conflicts": [
+          "1025dex",
+          "national_dex"
+        ],
+        "worksWith": [
+          "g9-battle-sprites-gen3",
+          "recomp_achievements@>=0.1.0"
+        ],
+        "engineRange": ">=0.3.95",
         "games": [
           "red",
           "blue",
@@ -27615,8 +27624,7 @@
           "ruby",
           "sapphire",
           "emerald"
-        ],
-        "engineRange": ">=0.3.95"
+        ]
       },
       "popularity": {
         "downloads": 1791,
@@ -27724,13 +27732,13 @@
           "url": "https://raw.githubusercontent.com/poooooby/woob_os/main/docs/screenshots/map.png"
         }
       ],
-      "version": "0.33.0",
-      "releasedAt": "2026-12-08T00:55:27Z",
+      "version": "1.0.1",
+      "releasedAt": "2026-12-15T22:20:15Z",
       "modID": "woob_os",
       "download": {
-        "url": "https://github.com/poooooby/woob_os/releases/download/v0.33.0/woob_os-0.33.0.zip",
-        "sizeBytes": 3691089,
-        "sha256": "f2c492154ce8eb0025eebefdd691f51621d364baa7a260a70c3215b1b323add5",
+        "url": "https://github.com/poooooby/woob_os/releases/download/v1.0.1/woob_os-1.0.1.zip",
+        "sizeBytes": 4011351,
+        "sha256": "53c2e0c6b955689207813c72f0c949bb72fd083f90fef40ca2c70c3a0280432c",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -27738,6 +27746,7 @@
         "status": "permission-needed"
       },
       "requirements": {
+        "engineRange": ">=0.3.95",
         "games": [
           "red",
           "blue",
@@ -27750,8 +27759,7 @@
           "ruby",
           "sapphire",
           "emerald"
-        ],
-        "engineRange": ">=0.3.95"
+        ]
       },
       "popularity": {
         "downloads": 383,
@@ -27992,13 +28000,13 @@
           "url": "https://raw.githubusercontent.com/HimioneGranger/Lightweight-Weather-and-Skies/main/media/lightning-anvil.gif"
         }
       ],
-      "version": "1.3.0",
-      "releasedAt": "2026-10-29T02:00:53Z",
+      "version": "1.3.1",
+      "releasedAt": "2026-12-14T17:24:30Z",
       "modID": "the_world_weather_quest_lite_private",
       "download": {
-        "url": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.3.0/Lightweight-Weather-and-Skies-1.3.0.zip",
-        "sizeBytes": 28077541,
-        "sha256": "e230f7343c7d1d643bf97ad69956c09b45783c5c024f4fe3e48b5091b74a6692",
+        "url": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.3.1/Lightweight-Weather-and-Skies-1.3.1.zip",
+        "sizeBytes": 28087499,
+        "sha256": "27b82b40d9c8bc8e285a9f846886c1a73e40792626ea6e91b86e3f933b70c9ad",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -28006,6 +28014,21 @@
         "status": "permission-needed"
       },
       "requirements": {
+        "conflicts": [
+          "the_world",
+          "weather_fx"
+        ],
+        "worksWith": [
+          "BATTLE_ART_VOXEL_FORK",
+          "BATTLE_ART_VOXEL_GEN2",
+          "DRAMATIC_SHAPE",
+          "DRAMALESS_SHAPE",
+          "potato_voxel",
+          "POTATO_VOXEL",
+          "STADIUM2_OVERWORLD_MODELS"
+        ],
+        "experimental": true,
+        "engineRange": ">=0.1.37 <2.0.0",
         "games": [
           "red",
           "blue",
@@ -28016,8 +28039,7 @@
           "firered",
           "leafgreen",
           "emerald"
-        ],
-        "engineRange": ">=0.1.37 <2.0.0"
+        ]
       },
       "popularity": {
         "downloads": 97,
@@ -28046,13 +28068,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.20.1",
-      "releasedAt": "2026-11-22T19:26:14Z",
+      "version": "0.21.1",
+      "releasedAt": "2026-12-10T03:32:49Z",
       "modID": "modern_spawns",
       "download": {
-        "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.20.1/modern_spawns-0.20.1.zip",
-        "sizeBytes": 254540,
-        "sha256": "2d751c522d8bf5fa3142d5d48691a10952fd6928b899b6156c990b42c11e332f",
+        "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.21.1/modern_spawns-0.21.1.zip",
+        "sizeBytes": 256815,
+        "sha256": "cb7322d2cec36dd92634242b179e7d7b9a78ea5158c6f80653277fc4e07fa3a9",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -28060,6 +28082,18 @@
         "status": "permission-needed"
       },
       "requirements": {
+        "conflicts": [
+          "1025Dex",
+          "wildfollowers"
+        ],
+        "worksWith": [
+          "wilds_of_kanto_gen3",
+          "wilds_of_hoenn",
+          "national_dex",
+          "national_dex_gen3",
+          "kanto_gear"
+        ],
+        "engineRange": ">=0.3.0",
         "games": [
           "red",
           "blue",
@@ -28072,8 +28106,7 @@
           "ruby",
           "sapphire",
           "emerald"
-        ],
-        "engineRange": ">=0.3.0"
+        ]
       },
       "popularity": {
         "downloads": 821,
@@ -29349,13 +29382,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.18.2",
-      "releasedAt": "2026-12-09T17:07:44Z",
+      "version": "0.18.7",
+      "releasedAt": "2026-12-14T21:13:11Z",
       "modID": "gen3-hd-sprites",
       "download": {
-        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.2/gen3-hd-sprites-0.18.2.zip",
-        "sizeBytes": 1068023,
-        "sha256": "c9bcd4bd0860e60a40ab94dbc2c63401a31dc0d16b7b9461e5f367cc12dd02e0",
+        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.7/gen3-hd-sprites-0.18.7.zip",
+        "sizeBytes": 1071622,
+        "sha256": "fa52b84a9b9b3b590fe9ecd735c6e6b1ed6857a2ea3c6aaa13def0c77c1df6d9",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -33851,13 +33884,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.3.1",
-      "releasedAt": "2026-12-09T16:44:12Z",
+      "version": "1.4.1",
+      "releasedAt": "2026-12-13T20:43:16Z",
       "modID": "Free-Roam",
       "download": {
-        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.3.1/Free-Roam-1.3.1.zip",
-        "sizeBytes": 250950,
-        "sha256": "559172df9de2c78328ee4ae72e71f7ed02e7392468700e21e745fab73428b577",
+        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.4.1/Free-Roam-1.4.1.zip",
+        "sizeBytes": 302435,
+        "sha256": "936528af7e5d73d7f2953a31dea19aa5177c4c137ade6e104e2fe10f04550753",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -33865,6 +33898,10 @@
         "status": "permission-needed"
       },
       "requirements": {
+        "worksWith": [
+          "recomp_achievements@>=0.1.0"
+        ],
+        "engineRange": "0.0.0-dev || >=0.1.69 <3.0.0",
         "games": [
           "red",
           "blue",
@@ -33877,8 +33914,7 @@
           "ruby",
           "sapphire",
           "emerald"
-        ],
-        "engineRange": "0.0.0-dev || >=0.1.69 <3.0.0"
+        ]
       }
     },
     {
