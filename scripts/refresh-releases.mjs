@@ -13,8 +13,7 @@
 // imported, not copied): no ROM, a manifest no deeper than the installer looks,
 // the entry and size ceilings, no writes to the love table. On top of those,
 // the things only a refresh can get wrong: the modId must be the one the row
-// pins, the release must not rule out the engine we ship, a tier 1 repo must
-// still be under the licence its listing names, and the release must not have
+// pins, a tier 1 repo must still be under the licence its listing names, and the release must not have
 // started needing the network or a mod the catalog does not carry.
 //
 // **A row whose new archive fails anything keeps its old pin.** It is reported
@@ -34,15 +33,18 @@
 //
 // Requires the `gh` CLI, authenticated, like the survey.
 
+import { execFileSync } from "node:child_process";
+import { autoHold, newProjects } from "./lib/automatic.mjs";
+import { advances, retryRead } from "./lib/freshness.mjs";
 import { createHash } from "node:crypto";
-import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { cacheNameFor } from "./backfill-mod-imports.mjs";
 import { ENGINE_VERSIONS } from "./engine-family.mjs";
 import { requirementsFrom, requiresFrom, usesNetwork } from "./enrich-catalog.mjs";
-import { readPinned } from "./lib/cache.mjs";
+import { readPinned, findCachedAsset, nameForNewBytes } from "./lib/cache.mjs";
 import { satisfies } from "./lib/semver.mjs";
 import {
   gh, humanSize, inspect, refusals, MAX_TOTAL_UNCOMPRESSED, PERMISSIVE,
@@ -185,9 +187,14 @@ export function changeReasons({
 /// move with it because they are facts about the archive, not about the mod:
 /// left behind, the first fails verify-releases and the last is a false claim.
 export function refreshedRow(row, fresh) {
+  // Release notes belong to a single version. Only carry a new, reviewed
+  // summary when provided. The app can link to the tag without copying prose.
+  const metadata = { ...(row.directSource ?? row) };
+  delete metadata.changeNotes;
+  if (fresh.changeNotes) metadata.changeNotes = fresh.changeNotes;
   if (row.directSource) {
     return { ...row, directSource: {
-      ...row.directSource,
+      ...metadata,
       fileUrl: fresh.fileUrl,
       sha256: fresh.sha256,
       fileSizeBytes: fresh.fileSizeBytes,
@@ -199,7 +206,7 @@ export function refreshedRow(row, fresh) {
     } };
   }
   const next = {
-    ...row,
+    ...metadata,
     version: fresh.version,
     releaseDate: fresh.publishedAt.slice(0, 10),
     fileUrl: fresh.fileUrl,
@@ -261,8 +268,8 @@ const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 /// becomes a verdict: the survey learned that the expensive way.
 async function latestRelease(repo) {
   try {
-    const out = await gh(`repos/${repo}/releases/latest`,
-      "{tag:.tag_name, published:.published_at, assets:[.assets[]|{name:.name, url:.browser_download_url, size:.size, digest:(.digest // null)}]}");
+    const out = await retryRead(() => gh(`repos/${repo}/releases/latest`,
+      "{tag:.tag_name, published:.published_at, assets:[.assets[]|{name:.name, url:.browser_download_url, size:.size, digest:(.digest // null)}]}"));
     return { release: JSON.parse(out) };
   } catch (error) {
     const said = `${error?.stderr ?? ""}${error?.message ?? ""}`;
@@ -273,7 +280,7 @@ async function latestRelease(repo) {
 
 async function licenseOf(repo) {
   try {
-    const out = await gh(`repos/${repo}/license`, "{spdx:.license.spdx_id, text:.content}");
+    const out = await retryRead(() => gh(`repos/${repo}/license`, "{spdx:.license.spdx_id, text:.content}"));
     const { spdx, text } = JSON.parse(out);
     return { spdx, text: text ? Buffer.from(text, "base64").toString("utf8").trim() : null };
   } catch {
@@ -281,60 +288,44 @@ async function licenseOf(repo) {
   }
 }
 
-const readOrNull = (path) => readFile(path).catch(() => null);
-
-/// The asset's bytes, and where they sit on disk.
-///
-/// The cache is keyed `owner__repo__asset`, like the survey's, so
-/// backfill-mod-imports finds a refreshed tier 2 archive where it looks. That
-/// key has no tag in it, and plenty of authors upload `mod.zip` every time, so
-/// a cache hit proves nothing until the bytes match what GitHub says the asset
-/// is. Hashing a stale hit against a new tag would publish a URL that serves
-/// one file next to the digest of another.
-///
-/// And the file already at that name may be the PINNED release, which a row
-/// that ends up held back still needs there. So new bytes that collide are
-/// parked beside it, and `promote` moves them over only once the row is
-/// actually rewritten.
-async function bytesFor(asset, pin) {
-  const name = cacheNameFor({ directSource: { fileUrl: asset.url } });
-  const settled = join(CACHE, name);
-  const parked = join(CACHE, `incoming__${sha256(asset.url).slice(0, 12)}__${name}`);
-
+// Cache under the consuming tier's key so the backfill works even on
+// a clean runner. A previous pin must remain readable after a collision.
+async function bytesFor(asset, row) {
+  const name = cacheNameFor(row.directSource ? { directSource: { fileUrl: asset.url } }
+    : { id: row.id, fileName: asset.name });
+  if (!name || /[/\\]/.test(name)) throw new Error("Invalid archive name");
   const want = asset.digest?.replace(/^sha256:/, "") ?? null;
-  const isTheAsset = (bytes) => {
-    if (bytes.length !== asset.size) return false;
-    const digest = sha256(bytes);
-    // No digest from GitHub: bytes that hash to the OLD pin under a new tag
-    // are far likelier a stale hit than a re-tag, so they are fetched again.
-    return want ? digest === want : digest !== pin.sha256;
-  };
-
-  for (const path of [settled, parked]) {
-    const bytes = await readOrNull(path);
-    if (bytes && isTheAsset(bytes)) return { bytes, path, settled };
+  if (want) {
+    const cached = await findCachedAsset(CACHE, name, asset);
+    if (cached) return cached;
   }
-
-  const response = await fetch(asset.url, { redirect: "follow" });
-  if (!response.ok) return { unreachable: `${asset.url} answered ${response.status}` };
-  const bytes = Buffer.from(await response.arrayBuffer());
-  if (bytes.length !== asset.size || (want && sha256(bytes) !== want)) {
-    return { unreachable: `${asset.url} served ${bytes.length} bytes that are not the asset GitHub lists` };
-  }
+  const bytes = await retryRead(async () => {
+    const response = await fetch(asset.url, { redirect: "follow", signal: AbortSignal.timeout(45000) });
+    if (!response.ok) throw new Error(`HTTP ${response.status} downloading release`);
+    const chunks = [];
+    let received = 0;
+    for await (const chunk of response.body) {
+      received += chunk.length;
+      if (received > asset.size) throw new Error("Download exceeds declared size");
+      chunks.push(chunk);
+    }
+    const data = Buffer.concat(chunks);
+    if (data.length !== asset.size || (want && sha256(data) !== want)) {
+      throw new Error("Release size or SHA-256 mismatch");
+    }
+    return data;
+  });
 
   await mkdir(CACHE, { recursive: true });
-  const path = (await readOrNull(settled)) ? parked : settled;
+  const path = join(CACHE, await nameForNewBytes(CACHE, name, bytes));
   await writeFile(path, bytes);
-  return { bytes, path, settled };
-}
-
-async function promote({ path, settled }) {
-  if (path !== settled) await rename(path, settled);
+  return { bytes, path };
 }
 
 /// One row, all the way to a verdict. Writes nothing but the cache.
-async function evaluate(row, context) {
-  const pin = pinOf(row);
+async function evaluate(row, context, pin) {
+  if (context.paused.has(row.id) || context.paused.has(pin.repo.toLowerCase()))
+    return { verdict: "held", why: ["Paused by publisher"] };
   const found = await context.latest(pin.repo);
   if (found.unreachable) return { verdict: "unevaluated", why: [found.unreachable] };
 
@@ -343,26 +334,35 @@ async function evaluate(row, context) {
 
   const { asset, why } = pickAsset(release.assets, pin.fileName);
   if (!asset) return { verdict: "held", to: release.tag, why: [why] };
-  if (sameRelease(pin, release, asset)) return { verdict: "unchanged" };
+  if (pinOf({fileUrl: asset.url})?.repo.toLowerCase() !== pin.repo.toLowerCase()) {
+    return { verdict: "held", why: ["Creator repository changed. Verify ownership manually."] };
+  }
+  // Without a digest even the same size and tag can hide a re-cut.
+  if (asset.digest && sameRelease(pin, release, asset)) return { verdict: "unchanged" };
 
   // The survey's own bound: past this the installer could not unpack it, so
   // there is nothing to learn by downloading it.
+  if (!Number.isSafeInteger(asset.size) || asset.size <= 0) return { verdict: "held", why: ["Invalid release size"] };
   if (asset.size > MAX_TOTAL_UNCOMPRESSED) {
     return { verdict: "held", to: release.tag,
       why: [`a ${humanSize(asset.size)} download, over what the installer can unpack`] };
   }
 
-  const fetched = await bytesFor(asset, pin);
-  if (fetched.unreachable) return { verdict: "unevaluated", to: release.tag, why: [fetched.unreachable] };
+  if (context.auto && !/^sha256:[a-f0-9]{64}$/.test(asset.digest ?? ""))
+    return { verdict:"held", why:["GitHub digest unavailable"] };
+  const fetched = await bytesFor(asset, row);
 
   // The pinned bytes at a new address: see `movedRow`. Decided before any
   // check runs, because the checks are about bytes nobody has looked at and
   // these are the ones somebody did.
   if (sha256(fetched.bytes) === pin.sha256) {
-    return { verdict: "moved", to: release.tag, fetched,
+    if (asset.url === pin.fileUrl) return { verdict: "unchanged" };
+    return { verdict: "moved", to: release.tag,
              fresh: { fileUrl: asset.url, fileName: asset.name } };
   }
 
+  execFileSync("python3", [fileURLToPath(new URL("./check-zip.py",import.meta.url)), fetched.path],
+    {timeout:60000, stdio:"pipe"});
   const contents = await inspect(fetched.path);
   const why2 = refusals({ release, asset, contents });
   const manifest = contents.manifest?.unreadable ? null : contents.manifest;
@@ -411,6 +411,17 @@ async function evaluate(row, context) {
     }));
   }
 
+  if (context.auto) {
+    const reason = autoHold(manifest, context.catalogModIds);
+    if (reason) why2.push(reason);
+    if (manifest?.game_version && !satisfies(context.engineVersion,manifest.game_version))
+      why2.push("Engine range excludes the catalog engine");
+  }
+  if (!manifest?.id) why2.push("No mod ID to compare to the pin");
+  if (asset.url === pin.fileUrl) why2.push("The creator replaced a pinned asset at the same URL. Review manually.");
+  if (!advances(pin.version, manifest?.version)) {
+    why2.push("Changed bytes without a strictly newer numeric manifest version. Review manually.");
+  }
   const fresh = why2.length ? null : {
     tag: release.tag,
     publishedAt: release.published,
@@ -437,7 +448,7 @@ async function evaluate(row, context) {
   }
 
   if (!fresh) return { verdict: "held", to: release.tag, why: why2 };
-  return { verdict: "refreshed", to: release.tag, fresh, fetched, manifest, networkUse, notes };
+  return { verdict: "refreshed", to: release.tag, fresh, manifest, networkUse, notes };
 }
 
 const memo = (fn) => {
@@ -468,8 +479,10 @@ async function main() {
   const enrichment = JSON.parse(await readFile(ENRICHMENT, "utf8"));
   const installable = [...releases, ...projects.filter((project) => project.directSource)];
 
+  const auto = args.includes("--auto");
+  const paused = new Set(JSON.parse(await readFile(new URL("./workshop-holds.json",import.meta.url))));
   const context = {
-    engineVersion,
+    auto, paused, engineVersion,
     enrichment,
     latest: memo(latestRelease),
     license: memo(licenseOf),
@@ -480,13 +493,32 @@ async function main() {
     + `${write ? "" : " (dry run)"}\n`);
 
   const results = [];
-  for (const row of installable) {
+  const pending = new Map();
+  if (auto && !only) {
+    const feed = await retryRead(async () => {
+      const r = await fetch("https://bryanthaboi.github.io/gen1recomp-mod-index/data/index.json",
+        {signal:AbortSignal.timeout(20000)});
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const data = await r.json();
+      if (!data.mods?.length) throw new Error("empty mod index");
+      return data.mods;
+    }).catch(error => { console.error(error); process.exitCode = 1; return []; });
+    for (const row of newProjects(feed, [...releases,...projects], paused)) {
+      pending.set(row, { repo:row.homepageUrl.slice("https://github.com/".length),
+        tier:2, version:"0", tag:"new", modId:row.modId, fileSizeBytes:0 });
+      row.directSource = {permission:"none-direct-source",modId:row.modId};
+    }
+  }
+  for (const row of [...installable,...pending.keys()]) {
     if (only && !only.has(row.id)) continue;
-    const pin = pinOf(row);
+    const pin = pending.get(row) ?? pinOf(row);
     process.stdout.write(`  [${results.length + 1}] ${row.id}\x1b[K\r`);
     const result = pin
-      ? await evaluate(row, context).catch((error) => ({ verdict: "unevaluated", why: [String(error?.message ?? error)] }))
+      ? await evaluate(row, context, pin).catch((error) => ({ verdict: "unevaluated", why: [String(error?.message ?? error)] }))
       : { verdict: "held", why: ["its file is not a GitHub release asset, so there is no latest release to compare"] };
+    if (pending.has(row) && result.verdict === "refreshed") {
+      context.catalogModIds.add(row.modId);
+    }
     results.push({ row, pin, ...result });
   }
   process.stdout.write("\x1b[K");
@@ -540,7 +572,7 @@ async function main() {
     engine: { [ENGINE]: engineVersion },
     rows: results.map((r) => ({
       id: r.row.id, tier: r.pin?.tier ?? null, repo: r.pin?.repo ?? null, verdict: r.verdict,
-      from: r.pin ? { tag: r.pin.tag, version: r.pin.version, sha256: r.pin.sha256 } : null,
+      from: r.pin && !pending.has(r.row) ? { tag: r.pin.tag, version: r.pin.version, sha256: r.pin.sha256 } : null,
       to: r.verdict === "refreshed"
         ? { tag: r.to, version: r.fresh.version, sha256: r.fresh.sha256,
             fileSizeBytes: r.fresh.fileSizeBytes, fileUrl: r.fresh.fileUrl }
@@ -563,22 +595,17 @@ async function main() {
   for (const r of [...of("refreshed"), ...of("moved")]) {
     const next = r.verdict === "moved" ? movedRow(r.row, r.fresh) : refreshedRow(r.row, r.fresh);
     const list = r.row.directSource ? projects : releases;
-    list[list.indexOf(r.row)] = next;
-    await promote(r.fetched);
+    if (pending.has(r.row)) projects.push(next);
+    else list[list.indexOf(r.row)] = next;
     if (r.verdict === "moved") continue;
 
-    // Tier 1 publishes what the manifest says about itself (permissions,
-    // conflicts, which games), read by enrich-catalog from the pinned bytes.
-    // Those bytes just changed, and a full enrichment pass is three hundred
-    // repositories away, so the one block is re-read here by the same rule.
-    // Tier 2 publishes only imports and requires, which the backfill fills.
-    if (!r.row.directSource) {
-      const requirements = requirementsFrom(r.manifest, { usesNetwork: r.networkUse });
-      const entry = (enrichment[r.row.id] ??= {});
-      if (requirements) entry.requirements = requirements;
-      else delete entry.requirements;
-      if (Object.keys(entry).length === 0) delete enrichment[r.row.id];
-    }
+    // Both tiers disclose the new archive's requirements. Never leave
+    // a previous release's games or conflicts attached to a new pin.
+    const requirements = requirementsFrom(r.manifest, { usesNetwork: r.networkUse });
+    const entry = (enrichment[r.row.id] ??= {});
+    if (requirements) entry.requirements = requirements;
+    else delete entry.requirements;
+    if (Object.keys(entry).length === 0) delete enrichment[r.row.id];
   }
 
   await writeFile(RELEASES, JSON.stringify(releases, null, 2) + "\n");

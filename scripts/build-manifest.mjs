@@ -256,6 +256,7 @@ function entriesForRelease(release, errors) {
         url: release.fileUrl,
         sizeBytes: release.fileSizeBytes,
         sha256: release.sha256,
+        ...(release.changeNotes ? { changeNotes: release.changeNotes } : {}),
         // Where the mod's manifest sits inside the archive. Published so the
         // app can assert against the catalog itself that nothing offered is
         // deeper than its own installer will look, rather than comparing a
@@ -397,6 +398,7 @@ function entryForProject(project, errors) {
         url: direct.fileUrl,
         sizeBytes: direct.fileSizeBytes,
         sha256: direct.sha256,
+        ...(direct.changeNotes ? { changeNotes: direct.changeNotes } : {}),
         manifestPath: direct.manifestPath,
       },
     } : {}),

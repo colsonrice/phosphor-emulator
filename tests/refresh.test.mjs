@@ -272,3 +272,26 @@ test("two listings of one mod are reported, by the id the engine installs under"
   ]);
   assert.deepEqual(duplicateListings([tier1, tier2]), []);
 });
+
+import { advances, retryRead } from "../scripts/lib/freshness.mjs";
+
+test("a recut, downgrade or ambiguous version never advances the pin", () => {
+  for (const next of ["1.0.0", "0.9", "1.2-beta", undefined]) assert.ok(!advances("1.0", next));
+  assert.ok(advances("v1.2.9", "1.2.10"));
+  assert.ok(advances("1", "1.0.0.1"));
+});
+
+test("transient reads retry with a limit and permanent failures stop", async () => {
+  const waits = [];
+  let calls = 0;
+  assert.equal(await retryRead(() => {
+    if (++calls < 3) throw new Error("HTTP 503");
+    return "ok";
+  }, ms => waits.push(ms)), "ok");
+  assert.deepEqual(waits, [1000, 2000]);
+  for (const [code, count] of [[404, 1], [429, 3]]) {
+    calls = 0;
+    await assert.rejects(retryRead(() => { calls++; throw new Error("HTTP " + code); }, () => {}));
+    assert.equal(calls, count);
+  }
+});

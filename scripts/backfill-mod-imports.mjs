@@ -88,8 +88,15 @@ async function main() {
   const enrichment = JSON.parse(await readFile(ENRICHMENT, "utf8"));
 
   // Everything with an install button. A link-out has no archive to open.
-  const rows = [...releases, ...projects.filter((project) => project.directSource)];
+  let rows = [...releases, ...projects.filter((project) => project.directSource)];
 
+  // A clean runner only has the archives evaluated in this refresh.
+  if (process.argv.includes("--refreshed")) {
+    const report = JSON.parse(await readFile(new URL("../survey/refresh-report.json", import.meta.url)));
+    const ids = new Set(report.rows.filter(r => r.verdict === "refreshed").map(r => r.id));
+    rows = rows.filter(row => ids.has(row.id));
+    if (rows.length !== ids.size) throw new Error("Refresh report and catalog disagree");
+  }
   const unread = [];
   const declaring = [];
   const depending = [];

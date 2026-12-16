@@ -1,0 +1,73 @@
+name: Sync Workshop releases
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: workshop-releases
+  cancel-in-progress: false
+jobs:
+  inspect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    outputs:
+      changed: ${{ steps.diff.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - name: Inspect creator releases and discover indexed projects
+        run: node scripts/refresh-releases.mjs --auto --write
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Verify the exact publishable catalog
+        id: diff
+        run: |
+          node scripts/backfill-mod-imports.mjs --refreshed --write
+          npm run build:manifest
+          npm test
+          npm run lint
+          npm run build
+          git diff --exit-code -- . ':!src/data/projects.json' ':!src/data/releases.json' ':!src/data/enrichment.json' ':!public/v1/manifest.json'
+          git diff --binary -- src/data/projects.json src/data/releases.json src/data/enrichment.json public/v1/manifest.json > survey/candidate.patch
+          jq -r '.rows | group_by(.verdict)[] | "\(.[0].verdict) · \(length)"' survey/refresh-report.json >> "$GITHUB_STEP_SUMMARY"
+          if test -s survey/candidate.patch; then echo changed=true >> "$GITHUB_OUTPUT"; fi
+          jq -e 'any(.rows[]; .verdict == "unchanged" or .verdict == "refreshed")' survey/refresh-report.json
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: workshop-report
+          path: |
+            survey/refresh-report.json
+            survey/candidate.patch
+  publish:
+    needs: inspect
+    if: needs.inspect.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: workshop-report
+          path: survey
+      - name: Commit only tested catalog data and deploy Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git apply --index survey/candidate.patch
+          git diff --cached --name-only | grep -Ev '^(src/data/(projects|releases|enrichment)|public/v1/manifest)\.json$' && exit 1
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync verified Workshop release pins'
+          git push origin HEAD:main
+          gh workflow run pages.yml --ref main
