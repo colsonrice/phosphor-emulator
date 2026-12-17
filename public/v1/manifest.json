@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "engines": [
     {
       "id": "gen1recomp",
@@ -29382,13 +29382,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.18.7",
-      "releasedAt": "2026-12-14T21:13:11Z",
+      "version": "0.19.0",
+      "releasedAt": "2026-12-17T15:19:58Z",
       "modID": "gen3-hd-sprites",
       "download": {
-        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.7/gen3-hd-sprites-0.18.7.zip",
-        "sizeBytes": 1071622,
-        "sha256": "fa52b84a9b9b3b590fe9ecd735c6e6b1ed6857a2ea3c6aaa13def0c77c1df6d9",
+        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.0/gen3-hd-sprites-0.19.0.zip",
+        "sizeBytes": 1267296,
+        "sha256": "45b36afe8da6e4aabbff1aadf64188c0c232c37bae524383230a77cd669af2b8",
         "manifestPath": "manifest.json"
       },
       "project": {
