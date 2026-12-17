@@ -10300,15 +10300,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v1.0.1/woob_os-1.0.1.zip",
-      "sha256": "53c2e0c6b955689207813c72f0c949bb72fd083f90fef40ca2c70c3a0280432c",
-      "fileSizeBytes": 4011351,
-      "version": "1.0.1",
-      "releasedAt": "2026-12-15T22:20:15Z",
+      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v1.0.2/woob_os-1.0.2.zip",
+      "sha256": "6324d06c27173ffcf455ec73fea66961dfdde646221e03c6ed9966d4c540d4cf",
+      "fileSizeBytes": 4011589,
+      "version": "1.0.2",
+      "releasedAt": "2026-12-16T21:22:24Z",
       "manifestPath": "manifest.json",
       "modId": "woob_os",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v1.0.1"
+      "surveyedRelease": "v1.0.2"
     }
   },
   {

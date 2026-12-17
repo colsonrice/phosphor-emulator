@@ -3968,7 +3968,7 @@
       ],
       "worksWith": [
         "modern_spawns",
-        "national_dex"
+        "national_dex_gen3"
       ],
       "engineRange": ">=0.0.0-0",
       "games": [
