@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "engines": [
     {
       "id": "gen1recomp",
@@ -28068,13 +28068,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.21.1",
-      "releasedAt": "2026-12-10T03:32:49Z",
+      "version": "0.22.0",
+      "releasedAt": "2026-12-18T02:35:37Z",
       "modID": "modern_spawns",
       "download": {
-        "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.21.1/modern_spawns-0.21.1.zip",
-        "sizeBytes": 256815,
-        "sha256": "cb7322d2cec36dd92634242b179e7d7b9a78ea5158c6f80653277fc4e07fa3a9",
+        "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.22.0/modern_spawns-0.22.0.zip",
+        "sizeBytes": 263875,
+        "sha256": "214e69491609b6eecf2f1dbc0fd743e68f7ee14ddc67d43c120dad5d74114395",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -33884,13 +33884,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.4.1",
-      "releasedAt": "2026-12-13T20:43:16Z",
+      "version": "1.5.0",
+      "releasedAt": "2026-12-18T04:41:23Z",
       "modID": "Free-Roam",
       "download": {
-        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.4.1/Free-Roam-1.4.1.zip",
-        "sizeBytes": 302435,
-        "sha256": "936528af7e5d73d7f2953a31dea19aa5177c4c137ade6e104e2fe10f04550753",
+        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.5.0/Free-Roam-1.5.0.zip",
+        "sizeBytes": 308785,
+        "sha256": "fae2c25862587943a28069a55cc7eef1a3fc503c4d83dba0002b21a04f6f75c2",
         "manifestPath": "manifest.json"
       },
       "project": {
