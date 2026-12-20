@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-18",
+  "generated": "2026-12-20",
   "engines": [
     {
       "id": "gen1recomp",
@@ -27589,13 +27589,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.24.0",
-      "releasedAt": "2026-12-11T06:23:08Z",
+      "version": "1.26.1",
+      "releasedAt": "2026-12-19T23:27:46Z",
       "modID": "national_dex_gen3",
       "download": {
-        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.24.0/national_dex_gen3-1.24.0.zip",
-        "sizeBytes": 18757735,
-        "sha256": "2542366dc47234f236260c6ebfe56e5799560a6398e675e7ea61172c002122e1",
+        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.26.1/national_dex_gen3-1.26.1.zip",
+        "sizeBytes": 22600496,
+        "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -27609,7 +27609,8 @@
         ],
         "worksWith": [
           "g9-battle-sprites-gen3",
-          "recomp_achievements@>=0.1.0"
+          "recomp_achievements@>=0.1.0",
+          "kanto_gear"
         ],
         "engineRange": ">=0.3.95",
         "games": [
@@ -27732,13 +27733,13 @@
           "url": "https://raw.githubusercontent.com/poooooby/woob_os/main/docs/screenshots/map.png"
         }
       ],
-      "version": "1.0.2",
-      "releasedAt": "2026-12-16T21:22:24Z",
+      "version": "1.1.1",
+      "releasedAt": "2026-12-20T00:57:12Z",
       "modID": "woob_os",
       "download": {
-        "url": "https://github.com/poooooby/woob_os/releases/download/v1.0.2/woob_os-1.0.2.zip",
-        "sizeBytes": 4011589,
-        "sha256": "6324d06c27173ffcf455ec73fea66961dfdde646221e03c6ed9966d4c540d4cf",
+        "url": "https://github.com/poooooby/woob_os/releases/download/v1.1.1/woob_os-1.1.1.zip",
+        "sizeBytes": 5455609,
+        "sha256": "6e8580d15feb905e3c199d7eda57d7436b025d6b77d87fd6e35ebab8dacd4ea7",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -29382,13 +29383,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.19.0",
-      "releasedAt": "2026-12-17T15:19:58Z",
+      "version": "0.19.1",
+      "releasedAt": "2026-12-20T00:02:56Z",
       "modID": "gen3-hd-sprites",
       "download": {
-        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.0/gen3-hd-sprites-0.19.0.zip",
-        "sizeBytes": 1267296,
-        "sha256": "45b36afe8da6e4aabbff1aadf64188c0c232c37bae524383230a77cd669af2b8",
+        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.1/gen3-hd-sprites-0.19.1.zip",
+        "sizeBytes": 1268346,
+        "sha256": "5f81484cfb12c3dc11c54bab7fac61e432a9d0201852c06dfe13b7fe67ea6909",
         "manifestPath": "manifest.json"
       },
       "project": {

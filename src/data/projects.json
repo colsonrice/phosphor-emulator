@@ -10236,15 +10236,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.24.0/national_dex_gen3-1.24.0.zip",
-      "sha256": "2542366dc47234f236260c6ebfe56e5799560a6398e675e7ea61172c002122e1",
-      "fileSizeBytes": 18757735,
-      "version": "1.24.0",
-      "releasedAt": "2026-12-11T06:23:08Z",
+      "fileUrl": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.26.1/national_dex_gen3-1.26.1.zip",
+      "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343",
+      "fileSizeBytes": 22600496,
+      "version": "1.26.1",
+      "releasedAt": "2026-12-19T23:27:46Z",
       "manifestPath": "manifest.json",
       "modId": "national_dex_gen3",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v1.24.0"
+      "surveyedRelease": "v1.26.1"
     }
   },
   {
@@ -10300,15 +10300,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v1.0.2/woob_os-1.0.2.zip",
-      "sha256": "6324d06c27173ffcf455ec73fea66961dfdde646221e03c6ed9966d4c540d4cf",
-      "fileSizeBytes": 4011589,
-      "version": "1.0.2",
-      "releasedAt": "2026-12-16T21:22:24Z",
+      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v1.1.1/woob_os-1.1.1.zip",
+      "sha256": "6e8580d15feb905e3c199d7eda57d7436b025d6b77d87fd6e35ebab8dacd4ea7",
+      "fileSizeBytes": 5455609,
+      "version": "1.1.1",
+      "releasedAt": "2026-12-20T00:57:12Z",
       "manifestPath": "manifest.json",
       "modId": "woob_os",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v1.0.2"
+      "surveyedRelease": "v1.1.1"
     }
   },
   {
@@ -11288,15 +11288,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.0/gen3-hd-sprites-0.19.0.zip",
-      "sha256": "45b36afe8da6e4aabbff1aadf64188c0c232c37bae524383230a77cd669af2b8",
-      "fileSizeBytes": 1267296,
-      "version": "0.19.0",
-      "releasedAt": "2026-12-17T15:19:58Z",
+      "fileUrl": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.1/gen3-hd-sprites-0.19.1.zip",
+      "sha256": "5f81484cfb12c3dc11c54bab7fac61e432a9d0201852c06dfe13b7fe67ea6909",
+      "fileSizeBytes": 1268346,
+      "version": "0.19.1",
+      "releasedAt": "2026-12-20T00:02:56Z",
       "manifestPath": "manifest.json",
       "modId": "gen3-hd-sprites",
       "gameVersion": null,
-      "surveyedRelease": "v0.19.0"
+      "surveyedRelease": "v0.19.1"
     }
   },
   {
