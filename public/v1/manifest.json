@@ -27733,13 +27733,13 @@
           "url": "https://raw.githubusercontent.com/poooooby/woob_os/main/docs/screenshots/map.png"
         }
       ],
-      "version": "1.1.1",
-      "releasedAt": "2026-12-20T00:57:12Z",
+      "version": "1.1.2",
+      "releasedAt": "2026-12-20T17:03:23Z",
       "modID": "woob_os",
       "download": {
-        "url": "https://github.com/poooooby/woob_os/releases/download/v1.1.1/woob_os-1.1.1.zip",
-        "sizeBytes": 5455609,
-        "sha256": "6e8580d15feb905e3c199d7eda57d7436b025d6b77d87fd6e35ebab8dacd4ea7",
+        "url": "https://github.com/poooooby/woob_os/releases/download/v1.1.2/woob_os-1.1.2.zip",
+        "sizeBytes": 5455933,
+        "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -29383,13 +29383,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.19.1",
-      "releasedAt": "2026-12-20T00:02:56Z",
+      "version": "0.19.2",
+      "releasedAt": "2026-12-20T17:03:48Z",
       "modID": "gen3-hd-sprites",
       "download": {
-        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.1/gen3-hd-sprites-0.19.1.zip",
-        "sizeBytes": 1268346,
-        "sha256": "5f81484cfb12c3dc11c54bab7fac61e432a9d0201852c06dfe13b7fe67ea6909",
+        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.2/gen3-hd-sprites-0.19.2.zip",
+        "sizeBytes": 1272488,
+        "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f",
         "manifestPath": "manifest.json"
       },
       "project": {
