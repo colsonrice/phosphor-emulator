@@ -1637,8 +1637,8 @@
         "name": "MadeinTaly",
         "url": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes"
       },
-      "version": "1.27.9",
-      "releasedAt": "2026-11-04",
+      "version": "1.27.10",
+      "releasedAt": "2026-12-20",
       "license": {
         "spdx": "MIT"
       },
@@ -1653,9 +1653,9 @@
         }
       ],
       "download": {
-        "url": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes/releases/download/v1.27.9/gen3_box-1.27.9.zip",
-        "sizeBytes": 2868045,
-        "sha256": "80300a19c2a20b4323056914597ad2deaa3008f6f758ef0a47a0953fed38593e",
+        "url": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes/releases/download/v1.27.10/gen3_box-1.27.10.zip",
+        "sizeBytes": 2860503,
+        "sha256": "08738ba44e52bf995287627a6f0aa15caa4665c48b6e4f5fa73367d48df77ce3",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -2089,8 +2089,8 @@
         "name": "MadeinTaly",
         "url": "https://github.com/MadeinTaly/gen1recomp-modern-kanto"
       },
-      "version": "0.3.1",
-      "releasedAt": "2026-11-04",
+      "version": "0.3.2",
+      "releasedAt": "2026-12-20",
       "license": {
         "spdx": "MIT"
       },
@@ -2101,9 +2101,9 @@
       "target": "Gen1Recomp",
       "screenshots": [],
       "download": {
-        "url": "https://github.com/MadeinTaly/gen1recomp-modern-kanto/releases/download/v0.3.1/modern_kanto-0.3.1.zip",
-        "sizeBytes": 19641,
-        "sha256": "72ff172b7a83adc30d4da74a4f8bc8e60c2e11ea937d2efe8ee6bda8c5c34fad",
+        "url": "https://github.com/MadeinTaly/gen1recomp-modern-kanto/releases/download/v0.3.2/modern_kanto-0.3.2.zip",
+        "sizeBytes": 17520,
+        "sha256": "7c7657aae0ee21636bce4310c691e519e47129cdfa7ea3be7914a57e4519c842",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -2461,8 +2461,8 @@
         "name": "MadeinTaly",
         "url": "https://github.com/MadeinTaly/gen1recomp-running-shoes"
       },
-      "version": "1.11.1",
-      "releasedAt": "2026-11-04",
+      "version": "1.11.2",
+      "releasedAt": "2026-12-20",
       "license": {
         "spdx": "MIT"
       },
@@ -2477,9 +2477,9 @@
         }
       ],
       "download": {
-        "url": "https://github.com/MadeinTaly/gen1recomp-running-shoes/releases/download/v1.11.1/running_shoes-1.11.1.zip",
-        "sizeBytes": 79816,
-        "sha256": "33a2c21c5bda1f7a1ea46d209632c39a204cd6d1a4ea6cbfc1ea40178a06e61c",
+        "url": "https://github.com/MadeinTaly/gen1recomp-running-shoes/releases/download/v1.11.2/running_shoes-1.11.2.zip",
+        "sizeBytes": 69199,
+        "sha256": "d711bce98d3feef92d5f9e3fe6b7003babae4647d276ccd76c7e0dbf22bf55b2",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -2490,6 +2490,7 @@
       "modID": "running_shoes",
       "requirements": {
         "worksWith": [
+          "Gen2Recomped-DramaticShapes",
           "DRAMATIC_SHAPE"
         ],
         "engineRange": ">=0.0.0-0 <2.0.0",

@@ -982,6 +982,7 @@
   "gen1recomp-running-shoes": {
     "requirements": {
       "worksWith": [
+        "Gen2Recomped-DramaticShapes",
         "DRAMATIC_SHAPE"
       ],
       "engineRange": ">=0.0.0-0 <2.0.0",
