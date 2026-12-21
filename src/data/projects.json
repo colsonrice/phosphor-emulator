@@ -10492,15 +10492,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.22.0/modern_spawns-0.22.0.zip",
-      "sha256": "214e69491609b6eecf2f1dbc0fd743e68f7ee14ddc67d43c120dad5d74114395",
-      "fileSizeBytes": 263875,
-      "version": "0.22.0",
-      "releasedAt": "2026-12-18T02:35:37Z",
+      "fileUrl": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.23.0/modern_spawns-0.23.0.zip",
+      "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9",
+      "fileSizeBytes": 264551,
+      "version": "0.23.0",
+      "releasedAt": "2026-12-21T01:13:55Z",
       "manifestPath": "manifest.json",
       "modId": "modern_spawns",
       "gameVersion": ">=0.3.0",
-      "surveyedRelease": "v0.22.0"
+      "surveyedRelease": "v0.23.0"
     }
   },
   {

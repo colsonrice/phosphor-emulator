@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "engines": [
     {
       "id": "gen1recomp",
@@ -28070,13 +28070,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.22.0",
-      "releasedAt": "2026-12-18T02:35:37Z",
+      "version": "0.23.0",
+      "releasedAt": "2026-12-21T01:13:55Z",
       "modID": "modern_spawns",
       "download": {
-        "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.22.0/modern_spawns-0.22.0.zip",
-        "sizeBytes": 263875,
-        "sha256": "214e69491609b6eecf2f1dbc0fd743e68f7ee14ddc67d43c120dad5d74114395",
+        "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.23.0/modern_spawns-0.23.0.zip",
+        "sizeBytes": 264551,
+        "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9",
         "manifestPath": "manifest.json"
       },
       "project": {
