@@ -7346,8 +7346,8 @@
         "name": "piftee",
         "url": "https://github.com/piftee/gen1recomp-modern-ui-suite"
       },
-      "version": "0.1.43",
-      "releasedAt": "2026-10-18",
+      "version": "0.1.44",
+      "releasedAt": "2026-12-21",
       "license": {
         "spdx": "MIT"
       },
@@ -7358,9 +7358,9 @@
       "target": "Gen1Recomp",
       "screenshots": [],
       "download": {
-        "url": "https://github.com/piftee/gen1recomp-modern-ui-suite/releases/download/v0.1.43/modern_ui_suite-0.1.43.zip",
-        "sizeBytes": 518802,
-        "sha256": "879b45385e84095876c4c8a1599ef0c059a25544fbf7a03a04ee259344c02cdd",
+        "url": "https://github.com/piftee/gen1recomp-modern-ui-suite/releases/download/v0.1.44/modern_ui_suite-0.1.44.zip",
+        "sizeBytes": 510189,
+        "sha256": "77d279ddeb433b6e04b7d00b2ade116e871e62cee8478633a5f2a775f49d1fc6",
         "manifestPath": "manifest.json"
       },
       "engine": {
