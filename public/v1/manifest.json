@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "engines": [
     {
       "id": "gen1recomp",
@@ -25944,13 +25944,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.2.0",
-      "releasedAt": "2026-12-14T01:33:45Z",
+      "version": "0.2.1",
+      "releasedAt": "2026-12-22T01:30:53Z",
       "modID": "gen3_frlg_pt-br_mod",
       "download": {
-        "url": "https://github.com/LordSangreal/gen3_frlg_pt-br_mod/releases/download/v0.2.0/gen3_frlg_pt-br_mod-0.2.0.zip",
-        "sizeBytes": 589173,
-        "sha256": "9572fe9f91f3bcdb4ac3be744402bc5f5851cafa2e09322a2831831d40aa378e",
+        "url": "https://github.com/LordSangreal/gen3_frlg_pt-br_mod/releases/download/v0.2.1/gen3_frlg_pt-br_mod-0.2.1.zip",
+        "sizeBytes": 632405,
+        "sha256": "abb6658b609ec07099b7bcf448a3f95770e9d736136a4150575165edb56b3fc7",
         "manifestPath": "manifest.json"
       },
       "project": {

@@ -9281,15 +9281,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/LordSangreal/gen3_frlg_pt-br_mod/releases/download/v0.2.0/gen3_frlg_pt-br_mod-0.2.0.zip",
-      "sha256": "9572fe9f91f3bcdb4ac3be744402bc5f5851cafa2e09322a2831831d40aa378e",
-      "fileSizeBytes": 589173,
-      "version": "0.2.0",
-      "releasedAt": "2026-12-14T01:33:45Z",
+      "fileUrl": "https://github.com/LordSangreal/gen3_frlg_pt-br_mod/releases/download/v0.2.1/gen3_frlg_pt-br_mod-0.2.1.zip",
+      "sha256": "abb6658b609ec07099b7bcf448a3f95770e9d736136a4150575165edb56b3fc7",
+      "fileSizeBytes": 632405,
+      "version": "0.2.1",
+      "releasedAt": "2026-12-22T01:30:53Z",
       "manifestPath": "manifest.json",
       "modId": "gen3_frlg_pt-br_mod",
       "gameVersion": ">=0.0.0-dev <1.0.0",
-      "surveyedRelease": "v0.2.0"
+      "surveyedRelease": "v0.2.1"
     }
   },
   {
