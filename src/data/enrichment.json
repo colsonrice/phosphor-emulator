@@ -12618,5 +12618,13 @@
         "leafgreen"
       ]
     }
+  },
+  "papermon": {
+    "requirements": {
+      "games": [
+        "crystal",
+        "firered"
+      ]
+    }
   }
 }

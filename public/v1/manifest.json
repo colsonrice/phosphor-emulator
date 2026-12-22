@@ -34363,6 +34363,48 @@
           "leafgreen"
         ]
       }
+    },
+    {
+      "id": "papermon",
+      "kind": "luaMod",
+      "name": "Papermon",
+      "tagline": "HD-2D field renderer for FireRed: 3D towns, interiors, water, shadows and depth of field. Includes a small Crystal preview.",
+      "author": {
+        "name": "Nexhas28",
+        "url": "https://github.com/Nexhas28/papermon"
+      },
+      "permission": "no-objection",
+      "categories": [
+        "PENDING",
+        "UI",
+        "ART"
+      ],
+      "target": "Gen1Recomp",
+      "engine": {
+        "id": "gen1recomp",
+        "family": "gen1recomp",
+        "games": []
+      },
+      "screenshots": [],
+      "version": "1.10.4",
+      "releasedAt": "2026-12-22T20:03:33Z",
+      "modID": "papermon",
+      "download": {
+        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.10.4/Papermon-1.10.4.zip",
+        "sizeBytes": 641766,
+        "sha256": "e40aa10d0b7a85570d7bcd1f2f9d7af001f7049ac655dd9fb8b3a00972ba1f68",
+        "manifestPath": "manifest.json"
+      },
+      "project": {
+        "url": "https://github.com/Nexhas28/papermon/releases",
+        "status": "permission-needed"
+      },
+      "requirements": {
+        "games": [
+          "crystal",
+          "firered"
+        ]
+      }
     }
   ]
 }

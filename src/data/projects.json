@@ -14722,5 +14722,37 @@
       "gameVersion": ">=0.4.0 <2.0.0",
       "surveyedRelease": "v0.5.0"
     }
+  },
+  {
+    "id": "papermon",
+    "title": "Papermon",
+    "creator": "Nexhas28",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "HD-2D field renderer for FireRed: 3D towns, interiors, water, shadows and depth of field. Includes a small Crystal preview.",
+    "homepageUrl": "https://github.com/Nexhas28/papermon",
+    "modId": "papermon",
+    "releasesUrl": "https://github.com/Nexhas28/papermon/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "modId": "papermon",
+      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.10.4/Papermon-1.10.4.zip",
+      "sha256": "e40aa10d0b7a85570d7bcd1f2f9d7af001f7049ac655dd9fb8b3a00972ba1f68",
+      "fileSizeBytes": 641766,
+      "version": "1.10.4",
+      "releasedAt": "2026-12-22T20:03:33Z",
+      "manifestPath": "manifest.json",
+      "gameVersion": null,
+      "surveyedRelease": "v1.10.4"
+    }
   }
 ]
