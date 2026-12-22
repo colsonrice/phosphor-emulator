@@ -10236,15 +10236,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.26.1/national_dex_gen3-1.26.1.zip",
-      "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343",
-      "fileSizeBytes": 22600496,
-      "version": "1.26.1",
-      "releasedAt": "2026-12-19T23:27:46Z",
+      "fileUrl": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.1/national_dex_gen3-1.27.1.zip",
+      "sha256": "2c9d1ca46b6193dbef88e88dd225adcd50e5f799bcaa9cf7c9def4fb03d5d1d9",
+      "fileSizeBytes": 22650618,
+      "version": "1.27.1",
+      "releasedAt": "2026-12-22T04:34:27Z",
       "manifestPath": "manifest.json",
       "modId": "national_dex_gen3",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v1.26.1"
+      "surveyedRelease": "v1.27.1"
     }
   },
   {
@@ -10492,15 +10492,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.23.0/modern_spawns-0.23.0.zip",
-      "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9",
-      "fileSizeBytes": 264551,
-      "version": "0.23.0",
-      "releasedAt": "2026-12-21T01:13:55Z",
+      "fileUrl": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.24.0/modern_spawns-0.24.0.zip",
+      "sha256": "1a5bbfb4240759f2736ad83913ee40c2cd857a6332ab93b41a845c80f5d319bf",
+      "fileSizeBytes": 268186,
+      "version": "0.24.0",
+      "releasedAt": "2026-12-22T04:38:43Z",
       "manifestPath": "manifest.json",
       "modId": "modern_spawns",
       "gameVersion": ">=0.3.0",
-      "surveyedRelease": "v0.23.0"
+      "surveyedRelease": "v0.24.0"
     }
   },
   {
