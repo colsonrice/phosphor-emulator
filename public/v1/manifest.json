@@ -13722,13 +13722,13 @@
           "url": "https://raw.githubusercontent.com/wild1walker/Gen151/main/docs/lineup.png"
         }
       ],
-      "version": "1.8.0",
-      "releasedAt": "2026-09-14T00:51:14Z",
+      "version": "1.8.1",
+      "releasedAt": "2026-12-23T23:02:29Z",
       "modID": "gen151",
       "download": {
-        "url": "https://github.com/wild1walker/Gen151/releases/download/v1.8.0/gen151-1.8.0.zip",
-        "sizeBytes": 133020,
-        "sha256": "f825b5572f41e083e507a2bb1419a8879f547be143c550f65ad965f7dd269dd2",
+        "url": "https://github.com/wild1walker/Gen151/releases/download/v1.8.1/gen151-1.8.1.zip",
+        "sizeBytes": 133307,
+        "sha256": "43d3b6486acb98a2156447fb1bb92bb4769a37e78bb012ff01df56c91823e4c1",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -13736,6 +13736,10 @@
         "status": "permission-needed"
       },
       "requirements": {
+        "worksWith": [
+          "Gen1Dex"
+        ],
+        "engineRange": ">=0.0.0-0 <2.0.0",
         "games": [
           "red",
           "blue",
@@ -13743,8 +13747,7 @@
           "gold",
           "silver",
           "crystal"
-        ],
-        "engineRange": ">=0.0.0-0 <2.0.0"
+        ]
       },
       "popularity": {
         "downloads": 1512,
@@ -13793,13 +13796,13 @@
           "url": "https://raw.githubusercontent.com/wild1walker/Gen1Arena/main/docs/towns.png"
         }
       ],
-      "version": "0.38.0",
-      "releasedAt": "2026-10-19T22:56:11Z",
+      "version": "0.38.1",
+      "releasedAt": "2026-12-23T23:01:41Z",
       "modID": "gen1arena",
       "download": {
-        "url": "https://github.com/wild1walker/Gen1Arena/releases/download/v0.38.0/gen1arena-0.38.0.zip",
-        "sizeBytes": 1277178,
-        "sha256": "a476f8e3d89afffdd1442dd7d2b6ba49e3cd819474a1a68029ddb9780f8c3dc4",
+        "url": "https://github.com/wild1walker/Gen1Arena/releases/download/v0.38.1/gen1arena-0.38.1.zip",
+        "sizeBytes": 1277908,
+        "sha256": "6436a3fd0aed2e81ad1aad3505ec31ef081174d5326cc1e33743bed0f813ce90",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -13807,6 +13810,7 @@
         "status": "permission-needed"
       },
       "requirements": {
+        "engineRange": ">=0.1.37 <2.0.0",
         "games": [
           "red",
           "blue",
@@ -13819,8 +13823,7 @@
           "ruby",
           "sapphire",
           "emerald"
-        ],
-        "engineRange": ">=0.1.37 <2.0.0"
+        ]
       },
       "popularity": {
         "downloads": 2864,
@@ -17927,13 +17930,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.35.0",
-      "releasedAt": "2026-10-20T00:13:00Z",
+      "version": "1.35.1",
+      "releasedAt": "2026-12-23T23:04:44Z",
       "modID": "gen1_wild_qol",
       "download": {
-        "url": "https://github.com/wild1walker/Gen1WildQOL/releases/download/v1.35.0/gen1_wild_qol-1.35.0.zip",
-        "sizeBytes": 912529,
-        "sha256": "4d35d62a62476a8818580bd47b44b62d688c935ef652678c44a1744a9e3349ef",
+        "url": "https://github.com/wild1walker/Gen1WildQOL/releases/download/v1.35.1/gen1_wild_qol-1.35.1.zip",
+        "sizeBytes": 912776,
+        "sha256": "25d71fa6703bccac6f82d793ad441f1b3d687e793ddca11ba063368a37ac7718",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -17941,6 +17944,27 @@
         "status": "permission-needed"
       },
       "requirements": {
+        "conflicts": [
+          "gen1_sprint",
+          "gen1autosave",
+          "gen1_auto_continue",
+          "gen1_sound_qol",
+          "Gen1Follower",
+          "gen151",
+          "exp_share",
+          "quality_of_life",
+          "recomp-autosave",
+          "Gen1MenuManager",
+          "gen1_mod_menu",
+          "Gen1Remember"
+        ],
+        "worksWith": [
+          "gen1_wild_ui",
+          "CRYSTAL_251",
+          "DRAMATIC_SHAPE",
+          "unique_menu_icons"
+        ],
+        "engineRange": ">=0.2.57 <2.0.0",
         "games": [
           "red",
           "blue",
@@ -17953,8 +17977,7 @@
           "ruby",
           "sapphire",
           "emerald"
-        ],
-        "engineRange": ">=0.2.57 <2.0.0"
+        ]
       },
       "popularity": {
         "downloads": 8612,
@@ -17985,13 +18008,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.44.0",
-      "releasedAt": "2026-10-19T22:58:26Z",
+      "version": "1.44.1",
+      "releasedAt": "2026-12-23T23:04:12Z",
       "modID": "gen1_wild_ui",
       "download": {
-        "url": "https://github.com/wild1walker/Gen1WildUI/releases/download/v1.44.0/gen1_wild_ui-1.44.0.zip",
-        "sizeBytes": 2000134,
-        "sha256": "d931af00a3224c150527dbdcdbe75cadf5ceca568426afc198af94d7a9a43140",
+        "url": "https://github.com/wild1walker/Gen1WildUI/releases/download/v1.44.1/gen1_wild_ui-1.44.1.zip",
+        "sizeBytes": 2001073,
+        "sha256": "134a61029cc99f90373438b8fe590ad51c90bb1e3962a28c9dfa1199bead9da4",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -17999,6 +18022,36 @@
         "status": "permission-needed"
       },
       "requirements": {
+        "conflicts": [
+          "gen1arena",
+          "Gen1BattleUI",
+          "Gen1Dex",
+          "Gen1BillsBox",
+          "Gen1Party",
+          "gen1_modern_bag",
+          "Gen1MenuManager",
+          "gen1_mod_menu",
+          "modern_pc_ui",
+          "modern_party_ui",
+          "gen1recomp-modern-party-ui",
+          "useful_dex",
+          "pokedex_plus",
+          "widescreen_battle_intro"
+        ],
+        "worksWith": [
+          "gen1_wild_qol",
+          "unique_menu_icons",
+          "HGSS_SPRITES",
+          "Gold_Silver_Sprites",
+          "CRYSTAL_251",
+          "crystal_animated_sprites_with_shiny_visuals",
+          "DRAMATIC_SHAPE",
+          "new_icons",
+          "new_sprites",
+          "gender_mod",
+          "overworld_wild_spawns"
+        ],
+        "engineRange": ">=0.1.37 <2.0.0",
         "games": [
           "red",
           "blue",
@@ -18011,8 +18064,7 @@
           "ruby",
           "sapphire",
           "emerald"
-        ],
-        "engineRange": ">=0.1.37 <2.0.0"
+        ]
       },
       "popularity": {
         "downloads": 8695,
@@ -34386,13 +34438,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.10.7",
-      "releasedAt": "2026-12-23T01:29:43Z",
+      "version": "1.12.0",
+      "releasedAt": "2026-12-23T23:04:02Z",
       "modID": "papermon",
       "download": {
-        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.10.7/Papermon-1.10.7.zip",
-        "sizeBytes": 647130,
-        "sha256": "63347cb03e8df5299b446133169acc7a9d2d877382e0babd78905238faa46139",
+        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.12.0/Papermon-1.12.0.zip",
+        "sizeBytes": 666003,
+        "sha256": "c128de3ac341a3fb33e534cef25898cc3f97144c5fcad343262e43a84f31745b",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -34408,7 +34460,8 @@
         "engineRange": "0.0.0-dev || >=0.4.13 <2.0.0",
         "games": [
           "crystal",
-          "firered"
+          "firered",
+          "leafgreen"
         ]
       }
     }

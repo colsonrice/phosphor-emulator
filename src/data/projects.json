@@ -1945,15 +1945,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/wild1walker/Gen151/releases/download/v1.8.0/gen151-1.8.0.zip",
-      "sha256": "f825b5572f41e083e507a2bb1419a8879f547be143c550f65ad965f7dd269dd2",
-      "fileSizeBytes": 133020,
-      "version": "1.8.0",
-      "releasedAt": "2026-09-14T00:51:14Z",
+      "fileUrl": "https://github.com/wild1walker/Gen151/releases/download/v1.8.1/gen151-1.8.1.zip",
+      "sha256": "43d3b6486acb98a2156447fb1bb92bb4769a37e78bb012ff01df56c91823e4c1",
+      "fileSizeBytes": 133307,
+      "version": "1.8.1",
+      "releasedAt": "2026-12-23T23:02:29Z",
       "manifestPath": "manifest.json",
       "modId": "gen151",
       "gameVersion": ">=0.0.0-0 <2.0.0",
-      "surveyedRelease": "v1.8.0"
+      "surveyedRelease": "v1.8.1"
     }
   },
   {
@@ -1976,15 +1976,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/wild1walker/Gen1Arena/releases/download/v0.38.0/gen1arena-0.38.0.zip",
-      "sha256": "a476f8e3d89afffdd1442dd7d2b6ba49e3cd819474a1a68029ddb9780f8c3dc4",
-      "fileSizeBytes": 1277178,
-      "version": "0.38.0",
-      "releasedAt": "2026-10-19T22:56:11Z",
+      "fileUrl": "https://github.com/wild1walker/Gen1Arena/releases/download/v0.38.1/gen1arena-0.38.1.zip",
+      "sha256": "6436a3fd0aed2e81ad1aad3505ec31ef081174d5326cc1e33743bed0f813ce90",
+      "fileSizeBytes": 1277908,
+      "version": "0.38.1",
+      "releasedAt": "2026-12-23T23:01:41Z",
       "manifestPath": "manifest.json",
       "modId": "gen1arena",
       "gameVersion": ">=0.1.37 <2.0.0",
-      "surveyedRelease": "v0.38.0"
+      "surveyedRelease": "v0.38.1"
     }
   },
   {
@@ -4316,15 +4316,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/wild1walker/Gen1WildQOL/releases/download/v1.35.0/gen1_wild_qol-1.35.0.zip",
-      "sha256": "4d35d62a62476a8818580bd47b44b62d688c935ef652678c44a1744a9e3349ef",
-      "fileSizeBytes": 912529,
-      "version": "1.35.0",
-      "releasedAt": "2026-10-20T00:13:00Z",
+      "fileUrl": "https://github.com/wild1walker/Gen1WildQOL/releases/download/v1.35.1/gen1_wild_qol-1.35.1.zip",
+      "sha256": "25d71fa6703bccac6f82d793ad441f1b3d687e793ddca11ba063368a37ac7718",
+      "fileSizeBytes": 912776,
+      "version": "1.35.1",
+      "releasedAt": "2026-12-23T23:04:44Z",
       "manifestPath": "manifest.json",
       "modId": "gen1_wild_qol",
       "gameVersion": ">=0.2.57 <2.0.0",
-      "surveyedRelease": "v1.35.0"
+      "surveyedRelease": "v1.35.1"
     }
   },
   {
@@ -4347,15 +4347,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/wild1walker/Gen1WildUI/releases/download/v1.44.0/gen1_wild_ui-1.44.0.zip",
-      "sha256": "d931af00a3224c150527dbdcdbe75cadf5ceca568426afc198af94d7a9a43140",
-      "fileSizeBytes": 2000134,
-      "version": "1.44.0",
-      "releasedAt": "2026-10-19T22:58:26Z",
+      "fileUrl": "https://github.com/wild1walker/Gen1WildUI/releases/download/v1.44.1/gen1_wild_ui-1.44.1.zip",
+      "sha256": "134a61029cc99f90373438b8fe590ad51c90bb1e3962a28c9dfa1199bead9da4",
+      "fileSizeBytes": 2001073,
+      "version": "1.44.1",
+      "releasedAt": "2026-12-23T23:04:12Z",
       "manifestPath": "manifest.json",
       "modId": "gen1_wild_ui",
       "gameVersion": ">=0.1.37 <2.0.0",
-      "surveyedRelease": "v1.44.0"
+      "surveyedRelease": "v1.44.1"
     }
   },
   {
@@ -14745,14 +14745,14 @@
     "directSource": {
       "permission": "none-direct-source",
       "modId": "papermon",
-      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.10.7/Papermon-1.10.7.zip",
-      "sha256": "63347cb03e8df5299b446133169acc7a9d2d877382e0babd78905238faa46139",
-      "fileSizeBytes": 647130,
-      "version": "1.10.7",
-      "releasedAt": "2026-12-23T01:29:43Z",
+      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.12.0/Papermon-1.12.0.zip",
+      "sha256": "c128de3ac341a3fb33e534cef25898cc3f97144c5fcad343262e43a84f31745b",
+      "fileSizeBytes": 666003,
+      "version": "1.12.0",
+      "releasedAt": "2026-12-23T23:04:02Z",
       "manifestPath": "manifest.json",
       "gameVersion": "0.0.0-dev || >=0.4.13 <2.0.0",
-      "surveyedRelease": "v1.10.7"
+      "surveyedRelease": "v1.12.0"
     }
   }
 ]
