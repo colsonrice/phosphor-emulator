@@ -1389,8 +1389,8 @@
         "name": "MadeinTaly",
         "url": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real"
       },
-      "version": "0.2.0",
-      "releasedAt": "2026-08-11",
+      "version": "0.3.0",
+      "releasedAt": "2026-12-23",
       "license": {
         "spdx": "MIT"
       },
@@ -1401,9 +1401,9 @@
       "target": "Gen1Recomp",
       "screenshots": [],
       "download": {
-        "url": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real/releases/download/v0.2.0/childhood_myths_are_real-0.2.0.zip",
-        "sizeBytes": 15532,
-        "sha256": "0739946ac73b28bd147c03b6d2262863df9b744ef9aaf2520d73f8524d8ec53e",
+        "url": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real/releases/download/v0.3.0/childhood_myths_are_real-0.3.0.zip",
+        "sizeBytes": 24098,
+        "sha256": "c3492f9c218959ae53744580c52e677363b1128feda5684eead66b1fd3029719",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -1637,8 +1637,8 @@
         "name": "MadeinTaly",
         "url": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes"
       },
-      "version": "1.27.10",
-      "releasedAt": "2026-12-20",
+      "version": "1.28.0",
+      "releasedAt": "2026-12-23",
       "license": {
         "spdx": "MIT"
       },
@@ -1653,9 +1653,9 @@
         }
       ],
       "download": {
-        "url": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes/releases/download/v1.27.10/gen3_box-1.27.10.zip",
-        "sizeBytes": 2860503,
-        "sha256": "08738ba44e52bf995287627a6f0aa15caa4665c48b6e4f5fa73367d48df77ce3",
+        "url": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes/releases/download/v1.28.0/gen3_box-1.28.0.zip",
+        "sizeBytes": 2875026,
+        "sha256": "3ad8d100c7b395e968d0b903b52ef9aa5224aec81f37869d4521eaa246cffa43",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -1696,8 +1696,8 @@
         "name": "MadeinTaly",
         "url": "https://github.com/MadeinTaly/gen1recomp-gen3-dex"
       },
-      "version": "0.23.1",
-      "releasedAt": "2026-11-04",
+      "version": "0.24.0",
+      "releasedAt": "2026-12-23",
       "license": {
         "spdx": "MIT"
       },
@@ -1712,9 +1712,9 @@
         }
       ],
       "download": {
-        "url": "https://github.com/MadeinTaly/gen1recomp-gen3-dex/releases/download/v0.23.1/gen3_dex-0.23.1.zip",
-        "sizeBytes": 355541,
-        "sha256": "440f9a90ada6a16dfdea4096a8a8cb85116e7e2056d4bb64420694d23af5a2f7",
+        "url": "https://github.com/MadeinTaly/gen1recomp-gen3-dex/releases/download/v0.24.0/gen3_dex-0.24.0.zip",
+        "sizeBytes": 350743,
+        "sha256": "93a1c41aa9ff7b55d2a43d03ec67524489457324098bbb973254966c7bbd244e",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -1755,8 +1755,8 @@
         "name": "MadeinTaly",
         "url": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames"
       },
-      "version": "0.7.0",
-      "releasedAt": "2026-08-12",
+      "version": "0.8.0",
+      "releasedAt": "2026-12-23",
       "license": {
         "spdx": "MIT"
       },
@@ -1767,9 +1767,9 @@
       "target": "Gen1Recomp",
       "screenshots": [],
       "download": {
-        "url": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames/releases/download/v0.7.0/groovy_palette-0.7.0.zip",
-        "sizeBytes": 34674,
-        "sha256": "5df758904c00f053dcb32abb88126b399c9754f8128bc247f0c67e72267c0320",
+        "url": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames/releases/download/v0.8.0/groovy_palette-0.8.0.zip",
+        "sizeBytes": 41580,
+        "sha256": "c98b68e8e2ac3e5ead7c8a55d31a2d161d931cc2fa1853fce7d1fad235d18696",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -2089,8 +2089,8 @@
         "name": "MadeinTaly",
         "url": "https://github.com/MadeinTaly/gen1recomp-modern-kanto"
       },
-      "version": "0.3.2",
-      "releasedAt": "2026-12-20",
+      "version": "0.4.0",
+      "releasedAt": "2026-12-23",
       "license": {
         "spdx": "MIT"
       },
@@ -2101,9 +2101,9 @@
       "target": "Gen1Recomp",
       "screenshots": [],
       "download": {
-        "url": "https://github.com/MadeinTaly/gen1recomp-modern-kanto/releases/download/v0.3.2/modern_kanto-0.3.2.zip",
-        "sizeBytes": 17520,
-        "sha256": "7c7657aae0ee21636bce4310c691e519e47129cdfa7ea3be7914a57e4519c842",
+        "url": "https://github.com/MadeinTaly/gen1recomp-modern-kanto/releases/download/v0.4.0/modern_kanto-0.4.0.zip",
+        "sizeBytes": 18943,
+        "sha256": "c2122eea14fdc50a9d947f2f7502f99872f1203fcc0039963a0cdafc50668456",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -2461,8 +2461,8 @@
         "name": "MadeinTaly",
         "url": "https://github.com/MadeinTaly/gen1recomp-running-shoes"
       },
-      "version": "1.11.2",
-      "releasedAt": "2026-12-20",
+      "version": "1.12.0",
+      "releasedAt": "2026-12-23",
       "license": {
         "spdx": "MIT"
       },
@@ -2477,9 +2477,9 @@
         }
       ],
       "download": {
-        "url": "https://github.com/MadeinTaly/gen1recomp-running-shoes/releases/download/v1.11.2/running_shoes-1.11.2.zip",
-        "sizeBytes": 69199,
-        "sha256": "d711bce98d3feef92d5f9e3fe6b7003babae4647d276ccd76c7e0dbf22bf55b2",
+        "url": "https://github.com/MadeinTaly/gen1recomp-running-shoes/releases/download/v1.12.0/running_shoes-1.12.0.zip",
+        "sizeBytes": 73650,
+        "sha256": "e9ecdbfcf0fce40bcef63fd1e2e60095b05b6d118cfdde701558460ea90a3269",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -4803,8 +4803,8 @@
         "name": "MadeinTaly",
         "url": "https://github.com/MadeinTaly/gen1recomp-modern-johto"
       },
-      "version": "0.2.1",
-      "releasedAt": "2026-11-04",
+      "version": "0.3.0",
+      "releasedAt": "2026-12-23",
       "license": {
         "spdx": "MIT"
       },
@@ -4815,9 +4815,9 @@
       "target": "Gen1Recomp",
       "screenshots": [],
       "download": {
-        "url": "https://github.com/MadeinTaly/gen1recomp-modern-johto/releases/download/v0.2.1/modern_johto-0.2.1.zip",
-        "sizeBytes": 18190,
-        "sha256": "b749d12f75732a49209637f311dc3b6071ca51e19de49c050a589da1c2295790",
+        "url": "https://github.com/MadeinTaly/gen1recomp-modern-johto/releases/download/v0.3.0/modern_johto-0.3.0.zip",
+        "sizeBytes": 15926,
+        "sha256": "b9b87490d2149f4e31f243573764c20ec1e871409aba8a98232566b8642c3086",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -27734,13 +27734,13 @@
           "url": "https://raw.githubusercontent.com/poooooby/woob_os/main/docs/screenshots/map.png"
         }
       ],
-      "version": "1.1.2",
-      "releasedAt": "2026-12-20T17:03:23Z",
+      "version": "1.2.0",
+      "releasedAt": "2026-12-23T14:55:08Z",
       "modID": "woob_os",
       "download": {
-        "url": "https://github.com/poooooby/woob_os/releases/download/v1.1.2/woob_os-1.1.2.zip",
-        "sizeBytes": 5455933,
-        "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807",
+        "url": "https://github.com/poooooby/woob_os/releases/download/v1.2.0/woob_os-1.2.0.zip",
+        "sizeBytes": 4926113,
+        "sha256": "e1eae8ccbaedb9363af0b3507fabb33bac6cf9f1eb0a307a1c97f51834f63f3c",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -29384,13 +29384,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.20.1",
-      "releasedAt": "2026-12-23T05:43:59Z",
+      "version": "0.20.2",
+      "releasedAt": "2026-12-23T16:02:20Z",
       "modID": "gen3-hd-sprites",
       "download": {
-        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.20.1/gen3-hd-sprites-0.20.1.zip",
-        "sizeBytes": 1287544,
-        "sha256": "0162a19dea58b27ae114d4ee5a001c19bacb857f5167ce9397e337702693c661",
+        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.20.2/gen3-hd-sprites-0.20.2.zip",
+        "sizeBytes": 1288326,
+        "sha256": "350c5d298a95b3f7214422975ee83813fc98d81cff0fef4f0a8ac5e0e85541c1",
         "manifestPath": "manifest.json"
       },
       "project": {
