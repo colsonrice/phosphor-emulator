@@ -12621,6 +12621,12 @@
   },
   "papermon": {
     "requirements": {
+      "conflicts": [
+        "supervoxel69",
+        "voxel_world_gen3",
+        "gmarcs_gen2_voxel_mod"
+      ],
+      "engineRange": "0.0.0-dev || >=0.4.13 <2.0.0",
       "games": [
         "crystal",
         "firered"

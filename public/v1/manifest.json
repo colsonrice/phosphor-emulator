@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "engines": [
     {
       "id": "gen1recomp",
@@ -28002,13 +28002,13 @@
           "url": "https://raw.githubusercontent.com/HimioneGranger/Lightweight-Weather-and-Skies/main/media/lightning-anvil.gif"
         }
       ],
-      "version": "1.3.1",
-      "releasedAt": "2026-12-14T17:24:30Z",
+      "version": "1.4.0",
+      "releasedAt": "2026-12-23T01:56:42Z",
       "modID": "the_world_weather_quest_lite_private",
       "download": {
-        "url": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.3.1/Lightweight-Weather-and-Skies-1.3.1.zip",
-        "sizeBytes": 28087499,
-        "sha256": "27b82b40d9c8bc8e285a9f846886c1a73e40792626ea6e91b86e3f933b70c9ad",
+        "url": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.4.0/Lightweight-Weather-and-Skies-1.4.0.zip",
+        "sizeBytes": 29936539,
+        "sha256": "d2ed78093f8f023b7c1d00d8c078ca8d95ed2127d9ab7056836b5338832802c1",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -29384,13 +29384,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.19.2",
-      "releasedAt": "2026-12-20T17:03:48Z",
+      "version": "0.20.0",
+      "releasedAt": "2026-12-23T02:01:23Z",
       "modID": "gen3-hd-sprites",
       "download": {
-        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.2/gen3-hd-sprites-0.19.2.zip",
-        "sizeBytes": 1272488,
-        "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f",
+        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.20.0/gen3-hd-sprites-0.20.0.zip",
+        "sizeBytes": 1287307,
+        "sha256": "a1881742f6b20562fc22672f4ce4ac0904bb07faaec1effb4ecf2fe0b7c73f4d",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -34386,13 +34386,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.10.4",
-      "releasedAt": "2026-12-22T20:03:33Z",
+      "version": "1.10.7",
+      "releasedAt": "2026-12-23T01:29:43Z",
       "modID": "papermon",
       "download": {
-        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.10.4/Papermon-1.10.4.zip",
-        "sizeBytes": 641766,
-        "sha256": "e40aa10d0b7a85570d7bcd1f2f9d7af001f7049ac655dd9fb8b3a00972ba1f68",
+        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.10.7/Papermon-1.10.7.zip",
+        "sizeBytes": 647130,
+        "sha256": "63347cb03e8df5299b446133169acc7a9d2d877382e0babd78905238faa46139",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -34400,6 +34400,12 @@
         "status": "permission-needed"
       },
       "requirements": {
+        "conflicts": [
+          "supervoxel69",
+          "voxel_world_gen3",
+          "gmarcs_gen2_voxel_mod"
+        ],
+        "engineRange": "0.0.0-dev || >=0.4.13 <2.0.0",
         "games": [
           "crystal",
           "firered"
