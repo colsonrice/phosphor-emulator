@@ -27590,13 +27590,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.27.1",
-      "releasedAt": "2026-12-22T04:34:27Z",
+      "version": "1.27.2",
+      "releasedAt": "2026-12-23T03:53:58Z",
       "modID": "national_dex_gen3",
       "download": {
-        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.1/national_dex_gen3-1.27.1.zip",
-        "sizeBytes": 22650618,
-        "sha256": "2c9d1ca46b6193dbef88e88dd225adcd50e5f799bcaa9cf7c9def4fb03d5d1d9",
+        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.2/national_dex_gen3-1.27.2.zip",
+        "sizeBytes": 22652779,
+        "sha256": "d7f4b326795b6e46c43635a3ddf0b84d7f74b4c7707f5f4063274f0fe72fd980",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -29384,13 +29384,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.20.0",
-      "releasedAt": "2026-12-23T02:01:23Z",
+      "version": "0.20.1",
+      "releasedAt": "2026-12-23T05:43:59Z",
       "modID": "gen3-hd-sprites",
       "download": {
-        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.20.0/gen3-hd-sprites-0.20.0.zip",
-        "sizeBytes": 1287307,
-        "sha256": "a1881742f6b20562fc22672f4ce4ac0904bb07faaec1effb4ecf2fe0b7c73f4d",
+        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.20.1/gen3-hd-sprites-0.20.1.zip",
+        "sizeBytes": 1287544,
+        "sha256": "0162a19dea58b27ae114d4ee5a001c19bacb857f5167ce9397e337702693c661",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -33886,13 +33886,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.5.0",
-      "releasedAt": "2026-12-18T04:41:23Z",
+      "version": "1.5.1",
+      "releasedAt": "2026-12-23T04:11:14Z",
       "modID": "Free-Roam",
       "download": {
-        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.5.0/Free-Roam-1.5.0.zip",
-        "sizeBytes": 308785,
-        "sha256": "fae2c25862587943a28069a55cc7eef1a3fc503c4d83dba0002b21a04f6f75c2",
+        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.5.1/Free-Roam-1.5.1.zip",
+        "sizeBytes": 298640,
+        "sha256": "6b7a742345fb3ae9969baa292dc2ff808f0a6a996deddbcdb62a2cff539b378b",
         "manifestPath": "manifest.json"
       },
       "project": {
