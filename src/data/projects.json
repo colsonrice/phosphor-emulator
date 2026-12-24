@@ -14754,5 +14754,37 @@
       "gameVersion": "0.0.0-dev || >=0.4.13 <2.0.0",
       "surveyedRelease": "v1.12.6"
     }
+  },
+  {
+    "id": "papermon-battles",
+    "title": "Papermon Battle Scenes",
+    "creator": "Nexhas28",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "An add-on for Papermon. Single battles in FireRed and LeafGreen take place inside 3D scenes that match the place: forests, routes, caves, the sea, every gym, the Elite Four and the Champion.",
+    "homepageUrl": "https://github.com/Nexhas28/papermon",
+    "modId": "papermon_battles",
+    "releasesUrl": "https://github.com/Nexhas28/papermon/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "modId": "papermon_battles",
+      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.12.6/papermon_battles-1.12.6.zip",
+      "sha256": "49e85b2b28ef5324d0a97fbd55e8b7adc537db5a075d4d252e1fccbb255003bd",
+      "fileSizeBytes": 89557,
+      "version": "1.12.6",
+      "releasedAt": "2026-12-24T21:15:16Z",
+      "manifestPath": "manifest.json",
+      "gameVersion": "0.0.0-dev || >=0.4.20 <2.0.0",
+      "surveyedRelease": "v1.12.6"
+    }
   }
 ]

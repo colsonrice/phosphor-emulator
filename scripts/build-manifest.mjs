@@ -21,10 +21,12 @@ import { fileURLToPath } from "node:url";
 import { categorize } from "./lib/categorize.mjs";
 import { ONLINE_UNAVAILABLE } from "./lib/excluded.mjs";
 import { retiredEngineTarget } from "./lib/retired-engine.mjs";
+import { packErrors } from "./lib/packs.mjs";
 import { satisfies } from "./lib/semver.mjs";
 
 const RELEASES = new URL("../src/data/releases.json", import.meta.url);
 const PROJECTS = new URL("../src/data/projects.json", import.meta.url);
+const PACKS = new URL("../src/data/packs.json", import.meta.url);
 const ENRICHMENT = new URL("../src/data/enrichment.json", import.meta.url);
 const OUTPUT = new URL("../public/v1/manifest.json", import.meta.url);
 
@@ -578,6 +580,8 @@ export async function buildManifest({ onBeyondEngine } = {}) {
   for (const id of new Set(ids.filter((id, i) => ids.indexOf(id) !== i))) {
     errors.push(`${id}: duplicate entry id in the built manifest`);
   }
+  const packs = JSON.parse(await readFile(PACKS, "utf8"));
+  errors.push(...packErrors(packs, entries));
   if (errors.length) fail(errors);
 
   // NOT a wall-clock timestamp. The output is committed and CI diffs it, so a
@@ -623,7 +627,7 @@ export async function buildManifest({ onBeyondEngine } = {}) {
   // Since Nov 19 2026 no installable row is silent (tests/manifest.test.mjs),
   // so this list matters for link-outs nobody could read and for the chips.
   return { schemaVersion: 1, generated, engines, games: CARTRIDGES, sections: SECTIONS,
-           categories: CATEGORIES, entries: offered };
+           categories: CATEGORIES, packs, entries: offered };
 }
 
 const serialise = (manifest) => JSON.stringify(manifest, null, 2) + "\n";

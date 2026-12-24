@@ -12713,5 +12713,17 @@
         "leafgreen"
       ]
     }
+  },
+  "papermon-battles": {
+    "requirements": {
+      "requires": [
+        "papermon"
+      ],
+      "engineRange": "0.0.0-dev || >=0.4.20 <2.0.0",
+      "games": [
+        "firered",
+        "leafgreen"
+      ]
+    }
   }
 }

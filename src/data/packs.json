@@ -1,0 +1,19 @@
+[
+  {
+    "id": "papermon-3d",
+    "title": "3D Pack",
+    "tagline": "Explore and battle in 3D.",
+    "summary": "Papermon turns the towns, routes and buildings into 3D scenes. Battle Scenes, by the same creator, gives each place its own 3D battle arena. Only the look changes.",
+    "games": ["firered", "leafgreen"],
+    "art": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/celadon-city.jpg",
+    "mods": ["papermon", "papermon-battles"],
+    "extras": [
+      {
+        "id": "animated-pokemon",
+        "title": "Animated Pokémon",
+        "detail": "Full-body, moving Pokémon in battle. Also changes the game: it adds WoobleDex, with newer moves, items and the Fairy type. Keep it installed for any save you play with it.",
+        "mods": ["national-dex-gen3", "g9-battle-sprites-gen3"]
+      }
+    ]
+  }
+]
