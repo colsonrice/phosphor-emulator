@@ -29763,26 +29763,34 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.2.0",
-      "releasedAt": "2026-10-08T19:04:33Z",
+      "version": "2.1.1",
+      "releasedAt": "2026-12-24T18:59:25Z",
       "modID": "zone_radar_gen2",
       "download": {
-        "url": "https://github.com/zingamau-dev/zone_radar_gen2/releases/download/v1.2.0/zone_radar_gen2-1.2.0.zip",
-        "sizeBytes": 6984,
-        "sha256": "104f4bc7f506696e057beaf868415f3fb54b36c843d4b83ac15151e98a574ab7",
-        "manifestPath": "radar/manifest.json"
+        "url": "https://github.com/zingamau-dev/zone_radar_gen2/releases/download/v2.1.1/zone_radar_gen2-2.1.1.zip",
+        "sizeBytes": 6536,
+        "sha256": "6d448f79d893333a6d4dbe831dd9b4fb7ef717823be81a4d3c0d42c21a7c15c3",
+        "manifestPath": "zone_radar_gen2/manifest.json"
       },
       "project": {
         "url": "https://github.com/zingamau-dev/zone_radar_gen2/releases",
         "status": "permission-needed"
       },
       "requirements": {
+        "engineRange": ">=0.0.0-0 <2.0.0",
         "games": [
+          "red",
+          "blue",
+          "yellow",
           "gold",
           "silver",
-          "crystal"
-        ],
-        "engineRange": ">=0.0.0-0 <2.0.0"
+          "crystal",
+          "firered",
+          "leafgreen",
+          "ruby",
+          "sapphire",
+          "emerald"
+        ]
       },
       "popularity": {
         "downloads": 8,
