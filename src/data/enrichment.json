@@ -5413,6 +5413,20 @@
       }
     ],
     "requirements": {
+      "conflicts": [
+        "modern_pc_ui"
+      ],
+      "worksWith": [
+        "unique_menu_icons",
+        "HGSS_SPRITES",
+        "Gold_Silver_Sprites",
+        "CRYSTAL_251",
+        "crystal_animated_sprites_with_shiny_visuals",
+        "DRAMATIC_SHAPE",
+        "gender_mod",
+        "overworld_wild_spawns"
+      ],
+      "engineRange": ">=0.0.0-0 <2.0.0",
       "games": [
         "red",
         "blue",
@@ -5420,8 +5434,7 @@
         "gold",
         "silver",
         "crystal"
-      ],
-      "engineRange": ">=0.0.0-0 <2.0.0"
+      ]
     }
   },
   "gen1coop": {
@@ -5534,6 +5547,13 @@
       }
     ],
     "requirements": {
+      "conflicts": [
+        "modern_bag"
+      ],
+      "worksWith": [
+        "gen1_modern_ui"
+      ],
+      "engineRange": ">=0.0.0-0 <2.0.0",
       "games": [
         "red",
         "blue",
@@ -5541,8 +5561,7 @@
         "gold",
         "silver",
         "crystal"
-      ],
-      "engineRange": ">=0.0.0-0 <2.0.0"
+      ]
     }
   },
   "gen1recomp": {
@@ -12509,7 +12528,8 @@
   "free-roam": {
     "requirements": {
       "worksWith": [
-        "recomp_achievements@>=0.1.0"
+        "recomp_achievements@>=0.1.0",
+        "kanto_gear"
       ],
       "engineRange": "0.0.0-dev || >=0.1.69 <3.0.0",
       "games": [

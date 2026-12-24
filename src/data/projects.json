@@ -2038,15 +2038,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/wild1walker/Gen1BillsBox/releases/download/v1.14.0/Gen1BillsBox-1.14.0.zip",
-      "sha256": "4d1f6c74d9c75e4c674bca45071733a1ae7f638cb5832f7dc4fbcc5893d08ed4",
-      "fileSizeBytes": 212767,
-      "version": "1.14.0",
-      "releasedAt": "2026-10-07T09:00:23Z",
+      "fileUrl": "https://github.com/wild1walker/Gen1BillsBox/releases/download/v1.14.1/Gen1BillsBox-1.14.1.zip",
+      "sha256": "e9cdc99f8f3463ba3a7256aab716e4727ea36fb2096766414081b27e69a0fd1c",
+      "fileSizeBytes": 215491,
+      "version": "1.14.1",
+      "releasedAt": "2026-12-24T06:03:51Z",
       "manifestPath": "manifest.json",
       "modId": "Gen1BillsBox",
       "gameVersion": ">=0.0.0-0 <2.0.0",
-      "surveyedRelease": "v1.14.0"
+      "surveyedRelease": "v1.14.1"
     }
   },
   {
@@ -2177,15 +2177,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/wild1walker/Gen1ModernBag/releases/download/v1.14.0/gen1_modern_bag_v1.14.0.zip",
-      "sha256": "f3af3b22c5c129b0fe754a088c515043ed1b5856d5a949a9552a77a9d6cbb0cc",
-      "fileSizeBytes": 148241,
-      "version": "1.14.0",
-      "releasedAt": "2026-09-07T00:58:59Z",
+      "fileUrl": "https://github.com/wild1walker/Gen1ModernBag/releases/download/v1.14.1/gen1_modern_bag_v1.14.1.zip",
+      "sha256": "611df6a72c1ab0a9aebbe2cff55cb0d1c5c86b68c2a27f573197d0b2ff5611d7",
+      "fileSizeBytes": 150036,
+      "version": "1.14.1",
+      "releasedAt": "2026-12-24T06:04:08Z",
       "manifestPath": "gen1_modern_bag/manifest.json",
       "modId": "gen1_modern_bag",
       "gameVersion": ">=0.0.0-0 <2.0.0",
-      "surveyedRelease": "v1.14.0"
+      "surveyedRelease": "v1.14.1"
     }
   },
   {
@@ -4316,15 +4316,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/wild1walker/Gen1WildQOL/releases/download/v1.35.1/gen1_wild_qol-1.35.1.zip",
-      "sha256": "25d71fa6703bccac6f82d793ad441f1b3d687e793ddca11ba063368a37ac7718",
-      "fileSizeBytes": 912776,
-      "version": "1.35.1",
-      "releasedAt": "2026-12-23T23:04:44Z",
+      "fileUrl": "https://github.com/wild1walker/Gen1WildQOL/releases/download/v1.35.2/gen1_wild_qol-1.35.2.zip",
+      "sha256": "d82e8d596f96259a5ed7aac522c871b9581e41804fb4cfbfc9e2353207473769",
+      "fileSizeBytes": 913227,
+      "version": "1.35.2",
+      "releasedAt": "2026-12-24T06:07:39Z",
       "manifestPath": "manifest.json",
       "modId": "gen1_wild_qol",
       "gameVersion": ">=0.2.57 <2.0.0",
-      "surveyedRelease": "v1.35.1"
+      "surveyedRelease": "v1.35.2"
     }
   },
   {
@@ -4347,15 +4347,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/wild1walker/Gen1WildUI/releases/download/v1.44.1/gen1_wild_ui-1.44.1.zip",
-      "sha256": "134a61029cc99f90373438b8fe590ad51c90bb1e3962a28c9dfa1199bead9da4",
-      "fileSizeBytes": 2001073,
-      "version": "1.44.1",
-      "releasedAt": "2026-12-23T23:04:12Z",
+      "fileUrl": "https://github.com/wild1walker/Gen1WildUI/releases/download/v1.44.2/gen1_wild_ui-1.44.2.zip",
+      "sha256": "f6932c9f13ae26d67c2b264e36aefe4885b0d8aad53a4db23e7c1ede95bb3bbe",
+      "fileSizeBytes": 2002084,
+      "version": "1.44.2",
+      "releasedAt": "2026-12-24T06:07:32Z",
       "manifestPath": "manifest.json",
       "modId": "gen1_wild_ui",
       "gameVersion": ">=0.1.37 <2.0.0",
-      "surveyedRelease": "v1.44.1"
+      "surveyedRelease": "v1.44.2"
     }
   },
   {
@@ -14392,15 +14392,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/Theeohn/Free-Roam/releases/download/1.5.1/Free-Roam-1.5.1.zip",
-      "sha256": "6b7a742345fb3ae9969baa292dc2ff808f0a6a996deddbcdb62a2cff539b378b",
-      "fileSizeBytes": 298640,
-      "version": "1.5.1",
-      "releasedAt": "2026-12-23T04:11:14Z",
+      "fileUrl": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.0/Free-Roam-1.6.0.zip",
+      "sha256": "2fba5d2346ee6f045910e5419392f89cf3981b4a1aa3724142b974dde69ff8f1",
+      "fileSizeBytes": 331554,
+      "version": "1.6.0",
+      "releasedAt": "2026-12-24T05:26:38Z",
       "manifestPath": "manifest.json",
       "modId": "Free-Roam",
       "gameVersion": "0.0.0-dev || >=0.1.69 <3.0.0",
-      "surveyedRelease": "1.5.1"
+      "surveyedRelease": "1.6.0"
     }
   },
   {
@@ -14745,14 +14745,14 @@
     "directSource": {
       "permission": "none-direct-source",
       "modId": "papermon",
-      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.12.3/papermon-1.12.3.zip",
-      "sha256": "5d666098c68591830eebc2be56d972a7fc07f40e85677d74fb0397d8e6d2c516",
-      "fileSizeBytes": 669816,
-      "version": "1.12.3",
-      "releasedAt": "2026-12-24T02:39:37Z",
+      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.12.4/papermon-1.12.4.zip",
+      "sha256": "9c9e260e8504888d519ea62ec01c4fdfc13141b4db47207928990a0846b9ec79",
+      "fileSizeBytes": 674005,
+      "version": "1.12.4",
+      "releasedAt": "2026-12-24T03:34:57Z",
       "manifestPath": "manifest.json",
       "gameVersion": "0.0.0-dev || >=0.4.13 <2.0.0",
-      "surveyedRelease": "v1.12.3"
+      "surveyedRelease": "v1.12.4"
     }
   }
 ]
