@@ -5,7 +5,7 @@
     "tagline": "Explore and battle in 3D.",
     "summary": "Papermon turns the towns, routes and buildings into 3D scenes. Battle Scenes, by the same creator, gives each place its own 3D battle arena. Only the look changes.",
     "games": ["firered", "leafgreen"],
-    "art": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/celadon-city.jpg",
+    "art": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/pallet-town-3d.jpg",
     "mods": ["papermon", "papermon-battles"],
     "extras": [
       {
