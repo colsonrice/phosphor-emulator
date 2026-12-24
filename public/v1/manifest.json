@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "engines": [
     {
       "id": "gen1recomp",
@@ -27786,13 +27786,13 @@
           "url": "https://raw.githubusercontent.com/poooooby/woob_os/main/docs/screenshots/map.png"
         }
       ],
-      "version": "1.2.0",
-      "releasedAt": "2026-12-23T14:55:08Z",
+      "version": "1.3.0",
+      "releasedAt": "2026-12-24T01:32:00Z",
       "modID": "woob_os",
       "download": {
-        "url": "https://github.com/poooooby/woob_os/releases/download/v1.2.0/woob_os-1.2.0.zip",
-        "sizeBytes": 4926113,
-        "sha256": "e1eae8ccbaedb9363af0b3507fabb33bac6cf9f1eb0a307a1c97f51834f63f3c",
+        "url": "https://github.com/poooooby/woob_os/releases/download/v1.3.0/woob_os-1.3.0.zip",
+        "sizeBytes": 4977676,
+        "sha256": "909032abffd6b4abdd7638d53aae243dea10179cc77cdb4698b53ebe2291c20d",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -29436,13 +29436,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.20.2",
-      "releasedAt": "2026-12-23T16:02:20Z",
+      "version": "0.20.3",
+      "releasedAt": "2026-12-24T01:12:44Z",
       "modID": "gen3-hd-sprites",
       "download": {
-        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.20.2/gen3-hd-sprites-0.20.2.zip",
-        "sizeBytes": 1288326,
-        "sha256": "350c5d298a95b3f7214422975ee83813fc98d81cff0fef4f0a8ac5e0e85541c1",
+        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.20.3/gen3-hd-sprites-0.20.3.zip",
+        "sizeBytes": 1290100,
+        "sha256": "d4195bb898ad3cc5dc59e75971e52927a3571c7a080dea78d97dbed7ebccb7fa",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -34438,13 +34438,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.12.0",
-      "releasedAt": "2026-12-23T23:04:02Z",
+      "version": "1.12.3",
+      "releasedAt": "2026-12-24T02:39:37Z",
       "modID": "papermon",
       "download": {
-        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.12.0/Papermon-1.12.0.zip",
-        "sizeBytes": 666003,
-        "sha256": "c128de3ac341a3fb33e534cef25898cc3f97144c5fcad343262e43a84f31745b",
+        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.12.3/papermon-1.12.3.zip",
+        "sizeBytes": 669816,
+        "sha256": "5d666098c68591830eebc2be56d972a7fc07f40e85677d74fb0397d8e6d2c516",
         "manifestPath": "manifest.json"
       },
       "project": {
