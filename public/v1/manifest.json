@@ -34466,13 +34466,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.12.4",
-      "releasedAt": "2026-12-24T03:34:57Z",
+      "version": "1.12.6",
+      "releasedAt": "2026-12-24T21:15:16Z",
       "modID": "papermon",
       "download": {
-        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.12.4/papermon-1.12.4.zip",
-        "sizeBytes": 674005,
-        "sha256": "9c9e260e8504888d519ea62ec01c4fdfc13141b4db47207928990a0846b9ec79",
+        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.12.6/papermon-1.12.6.zip",
+        "sizeBytes": 677823,
+        "sha256": "1363e8ce28773361bd1c05ca0198747feef003acfab144e0ad5e00fde23b3236",
         "manifestPath": "manifest.json"
       },
       "project": {
