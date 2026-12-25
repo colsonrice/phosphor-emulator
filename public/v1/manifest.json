@@ -112,6 +112,80 @@
           ]
         }
       ]
+    },
+    {
+      "id": "hoenn-3d",
+      "title": "Hoenn 3D Pack",
+      "tagline": "See all of Hoenn in 3D.",
+      "summary": "Voxel Diorama builds every town and route in 3D from the game's own maps, with weather and a sky that follows the clock. Running Shoes lets you hold B to move faster.",
+      "games": [
+        "emerald",
+        "ruby",
+        "sapphire"
+      ],
+      "mods": [
+        "voxel-diorama",
+        "gen1recomp-running-shoes"
+      ]
+    },
+    {
+      "id": "wild-world",
+      "title": "Wild World Pack",
+      "tagline": "See wild Pokémon before you battle them.",
+      "summary": "Wilds of Kanto puts wild Pokémon out on the map, where they roam and react to you, and lets your own walk behind you. Wild Skies adds flocks overhead. Running Shoes lets you hold B to move faster. In Gold, Silver and Crystal, Wilds of Kanto is still a beta.",
+      "games": [
+        "red",
+        "blue",
+        "yellow",
+        "gold",
+        "silver",
+        "crystal"
+      ],
+      "mods": [
+        "overworld-spawn-mod",
+        "wild-skies",
+        "gen1recomp-running-shoes"
+      ]
+    },
+    {
+      "id": "wild-world-gen3",
+      "title": "Wild World Pack",
+      "tagline": "See wild Pokémon before you battle them.",
+      "summary": "Untamed Advanced puts wild Pokémon out on the map and lets your own walk behind you. Running Shoes lets you hold B to move faster.",
+      "games": [
+        "emerald",
+        "ruby",
+        "sapphire"
+      ],
+      "mods": [
+        "untamed-advanced",
+        "gen1recomp-running-shoes"
+      ]
+    },
+    {
+      "id": "comforts",
+      "title": "Comforts Pack",
+      "tagline": "Better boxes, a picture Pokédex and faster feet.",
+      "summary": "Gen 3 Box turns storage into a grid you can search and sort. Gen 3 Dex shows your Pokédex as pictures. Move Relearn brings back forgotten moves from the party menu. Running Shoes lets you hold B to move faster.",
+      "games": [
+        "red",
+        "blue",
+        "yellow",
+        "gold",
+        "silver",
+        "crystal",
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ],
+      "mods": [
+        "gen1recomp-gen3-boxes",
+        "gen1recomp-gen3-dex",
+        "relearn-moves",
+        "gen1recomp-running-shoes"
+      ]
     }
   ],
   "entries": [
