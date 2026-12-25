@@ -20484,7 +20484,11 @@
         "family": "gen1recomp",
         "games": []
       },
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/78207febb6bcb25daed322f83910585d88e4f4a7/mods/YoDrehDenSwagAuf@overworld_wild_spawns/thumbnail.png"
+        }
+      ],
       "version": "2.1.9",
       "releasedAt": "2026-08-21T09:48:33Z",
       "modID": "overworld_wild_spawns",
@@ -27582,7 +27586,11 @@
         "family": "gen1recomp",
         "games": []
       },
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://phosphoremulator.com/assets/packs/untamed-advanced-lab.jpg"
+        }
+      ],
       "version": "1.0.2",
       "releasedAt": "2026-10-13T20:15:41Z",
       "modID": "untamed_advanced",
@@ -27773,7 +27781,17 @@
         "family": "gen1recomp",
         "games": []
       },
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://phosphoremulator.com/assets/packs/voxel-diorama-littleroot.jpg"
+        },
+        {
+          "url": "https://phosphoremulator.com/assets/packs/voxel-diorama-littleroot-night.jpg"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/78207febb6bcb25daed322f83910585d88e4f4a7/mods/Tooandorisu@voxel_world_gen3/thumbnail.png"
+        }
+      ],
       "version": "1.33.0",
       "releasedAt": "2026-11-03T00:05:11Z",
       "modID": "voxel_world_gen3",
@@ -27944,7 +27962,11 @@
         "family": "gen1recomp",
         "games": []
       },
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://phosphoremulator.com/assets/packs/animated-pokemon-pewter-gym.jpg"
+        }
+      ],
       "version": "1.10.0",
       "releasedAt": "2026-12-09T17:46:56Z",
       "modID": "g9-battle-sprites-gen3",
@@ -34682,7 +34704,17 @@
         "family": "gen1recomp",
         "games": []
       },
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/pallet-town-3d.jpg"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/pokemon-center.jpg"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/cinnabar-island.jpg"
+        }
+      ],
       "version": "1.12.6",
       "releasedAt": "2026-12-24T21:15:16Z",
       "modID": "papermon",
@@ -34730,7 +34762,14 @@
         "family": "gen1recomp",
         "games": []
       },
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://phosphoremulator.com/assets/packs/battle-scenes-pewter-gym.jpg"
+        },
+        {
+          "url": "https://phosphoremulator.com/assets/packs/battle-scenes-viridian-forest.jpg"
+        }
+      ],
       "version": "1.12.6",
       "releasedAt": "2026-12-24T21:15:16Z",
       "modID": "papermon_battles",

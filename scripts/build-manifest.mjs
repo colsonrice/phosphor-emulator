@@ -581,6 +581,14 @@ export async function buildManifest({ onBeyondEngine } = {}) {
     errors.push(`${id}: duplicate entry id in the built manifest`);
   }
   const packs = JSON.parse(await readFile(PACKS, "utf8"));
+  // A mod in a pack is shown on its own listing with the pack's pictures of
+  // it. Only where its creator's page gave none: that choice is theirs.
+  const pictures = packs.flatMap((pack) => pack.screenshots ?? []);
+  for (const entry of entries) {
+    if (entry.screenshots?.length) continue;
+    const own = [...new Set(pictures.filter((shot) => shot.mod === entry.id).map((shot) => shot.url))];
+    if (own.length) entry.screenshots = own.map((url) => ({ url }));
+  }
   errors.push(...packErrors(packs, entries));
   if (errors.length) fail(errors);
 

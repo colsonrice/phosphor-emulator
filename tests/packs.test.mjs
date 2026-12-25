@@ -59,3 +59,14 @@ test("every picture is pinned, captioned and credited to a mod in the pack", () 
     assert.match(packErrors([pack({ screenshots })], entries).join("\n"), wanted);
   }
 });
+
+test("a pack's pictures reach the listing of the mod they show, and no other", async () => {
+  const { packs, entries } = await buildManifest();
+  const shots = packs.flatMap((row) => row.screenshots);
+  for (const entry of entries.filter((row) => shots.some((shot) => shot.mod === row.id))) {
+    assert.ok(entry.screenshots.length > 0, `${entry.id} has a picture in a pack and none of its own`);
+  }
+  const battles = entries.find((row) => row.id === "papermon-battles");
+  assert.deepEqual(battles.screenshots.map((shot) => shot.url),
+    shots.filter((shot) => shot.mod === "papermon-battles").map((shot) => shot.url));
+});
