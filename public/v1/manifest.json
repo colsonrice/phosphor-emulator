@@ -89,8 +89,8 @@
     {
       "id": "papermon-3d",
       "title": "3D Pack",
-      "tagline": "Explore and battle in 3D.",
-      "summary": "Papermon turns the towns, routes and buildings into 3D scenes. Battle Scenes, by the same creator, gives each place its own 3D battle arena. Only the look changes.",
+      "tagline": "Explore, battle and run in 3D.",
+      "summary": "Papermon turns the towns, routes and buildings into 3D scenes. Battle Scenes, by the same creator, gives each place its own 3D battle arena. Running Shoes lets you hold B to move faster.",
       "games": [
         "firered",
         "leafgreen"
@@ -98,7 +98,8 @@
       "art": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/pallet-town-3d.jpg",
       "mods": [
         "papermon",
-        "papermon-battles"
+        "papermon-battles",
+        "gen1recomp-running-shoes"
       ],
       "extras": [
         {

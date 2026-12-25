@@ -37,11 +37,11 @@ test("the published 3D Pack covers both Kanto remakes and says what its extra ch
   const { packs, entries } = await buildManifest();
   const found = packs.find((row) => row.id === "papermon-3d");
   assert.deepEqual(found.games, ["firered", "leafgreen"]);
-  assert.deepEqual(found.mods, ["papermon", "papermon-battles"]);
+  assert.deepEqual(found.mods, ["papermon", "papermon-battles", "gen1recomp-running-shoes"]);
   const battles = entries.find((row) => row.id === "papermon-battles");
   assert.deepEqual(battles.requirements.requires, ["papermon"]);
   // WoobleDex changes moves, items and types. It is never part of the pack
-  // itself, whose summary promises that only the look changes.
+  // itself, whose summary promises a new look and faster feet and no more.
   assert.ok(!found.mods.includes("national-dex-gen3"));
   assert.match(found.extras[0].detail, /Also changes the game/);
 });
