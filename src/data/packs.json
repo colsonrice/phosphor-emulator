@@ -184,8 +184,13 @@
       "sapphire",
       "emerald"
     ],
-    "art": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-gen3-boxes/0da2598d71aa2782859af3952b5dcada95352cf0/docs/cover.png",
+    "art": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-gen3-boxes/0da2598d71aa2782859af3952b5dcada95352cf0/docs/gen3-wallpapers.png",
     "screenshots": [
+      {
+        "mod": "gen1recomp-gen3-boxes",
+        "url": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-gen3-boxes/0da2598d71aa2782859af3952b5dcada95352cf0/docs/gen3-wallpapers.png",
+        "caption": "Box wallpapers"
+      },
       {
         "mod": "gen1recomp-gen3-boxes",
         "url": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-gen3-boxes/0da2598d71aa2782859af3952b5dcada95352cf0/docs/cover.png",
@@ -195,11 +200,6 @@
         "mod": "gen1recomp-gen3-dex",
         "url": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-gen3-dex/e58eb520a0447809e06ac7b7418e7bdc29c4c4c4/docs/cover.png",
         "caption": "A picture Pokédex"
-      },
-      {
-        "mod": "gen1recomp-gen3-boxes",
-        "url": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-gen3-boxes/0da2598d71aa2782859af3952b5dcada95352cf0/docs/gen3-wallpapers.png",
-        "caption": "Box wallpapers"
       },
       {
         "mod": "gen1recomp-running-shoes",
