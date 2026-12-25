@@ -29,6 +29,22 @@ export function packErrors(packs, entries) {
     if (!list(pack?.games)) errors.push(`${label}: games is required`);
     if (!list(pack?.mods) || pack.mods.length < 2) errors.push(`${label}: needs at least two mods`);
     if (pack?.art !== undefined && !/^https:\/\//.test(pack.art)) errors.push(`${label}: art must use HTTPS`);
+    // A pack is sold on what it looks like, and every picture is somebody's
+    // work: each one names the mod it shows, and the app credits the creator.
+    const shown = new Set([...(pack?.mods ?? []), ...(pack?.extras ?? []).flatMap((extra) => extra?.mods ?? [])]);
+    if (!Array.isArray(pack?.screenshots) || !pack.screenshots.some((shot) => pack.mods?.includes(shot?.mod))) {
+      errors.push(`${label}: needs a screenshot of one of its own mods`);
+    }
+    for (const shot of pack?.screenshots ?? []) {
+      if (!/^https:\/\//.test(shot?.url ?? "") || !text(shot?.caption)) {
+        errors.push(`${label}: a screenshot needs an HTTPS url and a caption`);
+      }
+      if (!shown.has(shot?.mod)) errors.push(`${label}: a screenshot names ${shot?.mod}, which is not in the pack`);
+      // A branch name lets the picture change after somebody chose it.
+      if (/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/(main|master|HEAD)\//.test(shot?.url ?? "")) {
+        errors.push(`${label}: pin the screenshot of ${shot.mod} to a tag or a commit`);
+      }
+    }
     for (const extra of pack?.extras ?? []) {
       if (!text(extra?.id) || !text(extra?.title) || !text(extra?.detail) || !list(extra?.mods)) {
         errors.push(`${label}: an extra needs an id, a title, a detail and mods`);

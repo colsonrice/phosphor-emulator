@@ -7,7 +7,8 @@ const mod = (id, requirements = {}, download = {}) => ({
   id, modID: id, download, requirements: { games: ["firered"], ...requirements },
 });
 const pack = (extra = {}) => ({
-  id: "p", title: "P", tagline: "t", summary: "s", games: ["firered"], mods: ["a", "b"], ...extra,
+  id: "p", title: "P", tagline: "t", summary: "s", games: ["firered"], mods: ["a", "b"],
+  screenshots: [{ mod: "a", url: "https://example.com/a.png", caption: "A" }], ...extra,
 });
 
 test("a sound pack has nothing to report", () => {
@@ -44,4 +45,17 @@ test("the published 3D Pack covers both Kanto remakes and says what its extra ch
   // itself, whose summary promises a new look and faster feet and no more.
   assert.ok(!found.mods.includes("national-dex-gen3"));
   assert.match(found.extras[0].detail, /Also changes the game/);
+});
+
+test("every picture is pinned, captioned and credited to a mod in the pack", () => {
+  const entries = [mod("a"), mod("b")];
+  const shot = { mod: "a", url: "https://example.com/a.png", caption: "A" };
+  for (const [screenshots, wanted] of [
+    [[], /needs a screenshot of one of its own mods/],
+    [[shot, { ...shot, mod: "z" }], /names z, which is not in the pack/],
+    [[{ ...shot, caption: "" }], /an HTTPS url and a caption/],
+    [[{ ...shot, url: "https://raw.githubusercontent.com/o/r/main/a.png" }], /pin the screenshot of a/],
+  ]) {
+    assert.match(packErrors([pack({ screenshots })], entries).join("\n"), wanted);
+  }
 });

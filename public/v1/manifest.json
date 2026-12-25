@@ -96,6 +96,43 @@
         "leafgreen"
       ],
       "art": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/pallet-town-3d.jpg",
+      "screenshots": [
+        {
+          "mod": "papermon",
+          "url": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/pallet-town-3d.jpg",
+          "caption": "Pallet Town"
+        },
+        {
+          "mod": "papermon-battles",
+          "url": "https://phosphoremulator.com/assets/packs/battle-scenes-pewter-gym.jpg",
+          "caption": "A battle in Pewter Gym"
+        },
+        {
+          "mod": "papermon-battles",
+          "url": "https://phosphoremulator.com/assets/packs/battle-scenes-viridian-forest.jpg",
+          "caption": "A battle in Viridian Forest"
+        },
+        {
+          "mod": "papermon",
+          "url": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/pokemon-center.jpg",
+          "caption": "Inside a Pokémon Center"
+        },
+        {
+          "mod": "papermon",
+          "url": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/cinnabar-island.jpg",
+          "caption": "Cinnabar Island"
+        },
+        {
+          "mod": "gen1recomp-running-shoes",
+          "url": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-running-shoes/6e01914446ad173bf211258ece5ea0e6878d5848/docs/preview.png",
+          "caption": "Trails you can leave behind you"
+        },
+        {
+          "mod": "g9-battle-sprites-gen3",
+          "url": "https://phosphoremulator.com/assets/packs/animated-pokemon-pewter-gym.jpg",
+          "caption": "Full-body, moving Pokémon"
+        }
+      ],
       "mods": [
         "papermon",
         "papermon-battles",
@@ -123,6 +160,29 @@
         "ruby",
         "sapphire"
       ],
+      "art": "https://phosphoremulator.com/assets/packs/voxel-diorama-littleroot.jpg",
+      "screenshots": [
+        {
+          "mod": "voxel-diorama",
+          "url": "https://phosphoremulator.com/assets/packs/voxel-diorama-littleroot.jpg",
+          "caption": "Littleroot Town"
+        },
+        {
+          "mod": "voxel-diorama",
+          "url": "https://phosphoremulator.com/assets/packs/voxel-diorama-littleroot-night.jpg",
+          "caption": "Littleroot Town at night"
+        },
+        {
+          "mod": "voxel-diorama",
+          "url": "https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/78207febb6bcb25daed322f83910585d88e4f4a7/mods/Tooandorisu@voxel_world_gen3/thumbnail.png",
+          "caption": "Voxel Diorama"
+        },
+        {
+          "mod": "gen1recomp-running-shoes",
+          "url": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-running-shoes/6e01914446ad173bf211258ece5ea0e6878d5848/docs/preview.png",
+          "caption": "Trails you can leave behind you"
+        }
+      ],
       "mods": [
         "voxel-diorama",
         "gen1recomp-running-shoes"
@@ -141,6 +201,24 @@
         "silver",
         "crystal"
       ],
+      "art": "https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/78207febb6bcb25daed322f83910585d88e4f4a7/mods/ShaneHudson@wild_skies/thumbnail.png",
+      "screenshots": [
+        {
+          "mod": "wild-skies",
+          "url": "https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/78207febb6bcb25daed322f83910585d88e4f4a7/mods/ShaneHudson@wild_skies/thumbnail.png",
+          "caption": "A flock on the move"
+        },
+        {
+          "mod": "overworld-spawn-mod",
+          "url": "https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/78207febb6bcb25daed322f83910585d88e4f4a7/mods/YoDrehDenSwagAuf@overworld_wild_spawns/thumbnail.png",
+          "caption": "Wild Pokémon in the water"
+        },
+        {
+          "mod": "gen1recomp-running-shoes",
+          "url": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-running-shoes/6e01914446ad173bf211258ece5ea0e6878d5848/docs/preview.png",
+          "caption": "Trails you can leave behind you"
+        }
+      ],
       "mods": [
         "overworld-spawn-mod",
         "wild-skies",
@@ -156,6 +234,19 @@
         "emerald",
         "ruby",
         "sapphire"
+      ],
+      "art": "https://phosphoremulator.com/assets/packs/untamed-advanced-lab.jpg",
+      "screenshots": [
+        {
+          "mod": "untamed-advanced",
+          "url": "https://phosphoremulator.com/assets/packs/untamed-advanced-lab.jpg",
+          "caption": "Mudkip walking behind you"
+        },
+        {
+          "mod": "gen1recomp-running-shoes",
+          "url": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-running-shoes/6e01914446ad173bf211258ece5ea0e6878d5848/docs/preview.png",
+          "caption": "Trails you can leave behind you"
+        }
       ],
       "mods": [
         "untamed-advanced",
@@ -179,6 +270,29 @@
         "ruby",
         "sapphire",
         "emerald"
+      ],
+      "art": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-gen3-boxes/0da2598d71aa2782859af3952b5dcada95352cf0/docs/cover.png",
+      "screenshots": [
+        {
+          "mod": "gen1recomp-gen3-boxes",
+          "url": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-gen3-boxes/0da2598d71aa2782859af3952b5dcada95352cf0/docs/cover.png",
+          "caption": "Storage on a grid"
+        },
+        {
+          "mod": "gen1recomp-gen3-dex",
+          "url": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-gen3-dex/e58eb520a0447809e06ac7b7418e7bdc29c4c4c4/docs/cover.png",
+          "caption": "A picture Pokédex"
+        },
+        {
+          "mod": "gen1recomp-gen3-boxes",
+          "url": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-gen3-boxes/0da2598d71aa2782859af3952b5dcada95352cf0/docs/gen3-wallpapers.png",
+          "caption": "Box wallpapers"
+        },
+        {
+          "mod": "gen1recomp-running-shoes",
+          "url": "https://raw.githubusercontent.com/MadeinTaly/gen1recomp-running-shoes/6e01914446ad173bf211258ece5ea0e6878d5848/docs/preview.png",
+          "caption": "Trails you can leave behind you"
+        }
       ],
       "mods": [
         "gen1recomp-gen3-boxes",
