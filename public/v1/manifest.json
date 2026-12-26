@@ -34715,13 +34715,13 @@
           "url": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/cinnabar-island.jpg"
         }
       ],
-      "version": "1.12.9",
-      "releasedAt": "2026-12-26T01:09:07Z",
+      "version": "1.12.10",
+      "releasedAt": "2026-12-26T06:04:10Z",
       "modID": "papermon",
       "download": {
-        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.12.9/papermon-1.12.9.zip",
-        "sizeBytes": 680937,
-        "sha256": "ba5e039f57d887b30d4a5287af629d6e3c87fc7c3edd0dcca7e88c8c8b7c3866",
+        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.12.10/papermon-1.12.10.zip",
+        "sizeBytes": 687332,
+        "sha256": "2fb786eba0a7129c1db06e75fc1f76975e820879d50ef2c26ac7e71789b99a8c",
         "manifestPath": "manifest.json"
       },
       "project": {
