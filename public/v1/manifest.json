@@ -30002,13 +30002,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "2.1.1",
-      "releasedAt": "2026-12-24T18:59:25Z",
+      "version": "2.1.2",
+      "releasedAt": "2026-12-26T10:12:57Z",
       "modID": "zone_radar_gen2",
       "download": {
-        "url": "https://github.com/zingamau-dev/zone_radar_gen2/releases/download/v2.1.1/zone_radar_gen2-2.1.1.zip",
-        "sizeBytes": 6536,
-        "sha256": "6d448f79d893333a6d4dbe831dd9b4fb7ef717823be81a4d3c0d42c21a7c15c3",
+        "url": "https://github.com/zingamau-dev/zone_radar_gen2/releases/download/v2.1.2/zone_radar_gen2-2.1.2.zip",
+        "sizeBytes": 6933,
+        "sha256": "d84f99f2a6fa3ac9ba401ecf3e6887dc269a896c14e96e7c4d15cd9cf5ecac74",
         "manifestPath": "zone_radar_gen2/manifest.json"
       },
       "project": {
@@ -30057,26 +30057,34 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.0.0",
-      "releasedAt": "2026-10-07T19:57:41Z",
+      "version": "1.1.0",
+      "releasedAt": "2026-12-26T10:10:35Z",
       "modID": "self_trade_gen2",
       "download": {
-        "url": "https://github.com/zingamau-dev/self_trade_gen2/releases/download/v1.0.0/self_trade_gen2-1.0.0.zip",
-        "sizeBytes": 6607,
-        "sha256": "607e8f3faecc4e3cfb8f81bb8d08a71cd057030205d28fc01c759a268419b868",
-        "manifestPath": "self trade/manifest.json"
+        "url": "https://github.com/zingamau-dev/self_trade_gen2/releases/download/v1.1.0/self_trade_gen2-1.1.0.zip",
+        "sizeBytes": 4263,
+        "sha256": "68b79d5a141f5a2e39c8b5797bca0191f820ef4a6efb5b4cc883c39788920143",
+        "manifestPath": "self_trade_gen2/manifest.json"
       },
       "project": {
         "url": "https://github.com/zingamau-dev/self_trade_gen2/releases",
         "status": "permission-needed"
       },
       "requirements": {
+        "engineRange": ">=0.0.0-0 <2.0.0",
         "games": [
+          "red",
+          "blue",
+          "yellow",
           "gold",
           "silver",
-          "crystal"
-        ],
-        "engineRange": ">=0.0.0-0 <2.0.0"
+          "crystal",
+          "firered",
+          "leafgreen",
+          "ruby",
+          "sapphire",
+          "emerald"
+        ]
       },
       "popularity": {
         "downloads": 3,
