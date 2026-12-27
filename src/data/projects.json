@@ -14745,14 +14745,14 @@
     "directSource": {
       "permission": "none-direct-source",
       "modId": "papermon",
-      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.12.11/papermon-1.12.11.zip",
-      "sha256": "f184ebc465cbeba63943b0a8f5eac812c0c87013eca2cf7b93839ac17d1aa5ff",
-      "fileSizeBytes": 692046,
-      "version": "1.12.11",
-      "releasedAt": "2026-12-27T03:12:35Z",
+      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.13.0/papermon-1.13.0.zip",
+      "sha256": "3ab1e71a11b6c39ebaeaab334043f42ab708623870acdff8218c3762a79b945c",
+      "fileSizeBytes": 861038,
+      "version": "1.13.0",
+      "releasedAt": "2026-12-27T08:41:19Z",
       "manifestPath": "manifest.json",
       "gameVersion": "0.0.0-dev || >=0.4.13 <2.0.0",
-      "surveyedRelease": "v1.12.11"
+      "surveyedRelease": "v1.13.0"
     }
   },
   {
