@@ -14328,15 +14328,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/leomontenegro6/gen2_gsc_pt-br_mod/releases/download/v0.1.2/gen2_gsc_pt-br_mod-0.1.2.zip",
-      "sha256": "3755d8b561697ce2afb1599604a8e6e6060fa1e3c4d3736f3d4462a3f4e2451a",
-      "fileSizeBytes": 1288185,
-      "version": "0.1.2",
-      "releasedAt": "2026-11-29T17:11:00Z",
+      "fileUrl": "https://github.com/leomontenegro6/gen2_gsc_pt-br_mod/releases/download/v0.1.3/gen2_gsc_pt-br_mod-0.1.3.zip",
+      "sha256": "6e0fb4aa6ceeab04b32dbfb657c0516cda378ab31bab450c5e3d91eedebf77ef",
+      "fileSizeBytes": 1288427,
+      "version": "0.1.3",
+      "releasedAt": "2026-12-27T00:59:20Z",
       "manifestPath": "manifest.json",
       "modId": "gen2_gsc_pt-br_mod",
       "gameVersion": ">=0.0.0-dev <1.0.0",
-      "surveyedRelease": "v0.1.2"
+      "surveyedRelease": "v0.1.3"
     }
   },
   {
@@ -14745,14 +14745,14 @@
     "directSource": {
       "permission": "none-direct-source",
       "modId": "papermon",
-      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.12.10/papermon-1.12.10.zip",
-      "sha256": "2fb786eba0a7129c1db06e75fc1f76975e820879d50ef2c26ac7e71789b99a8c",
-      "fileSizeBytes": 687332,
-      "version": "1.12.10",
-      "releasedAt": "2026-12-26T06:04:10Z",
+      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.12.11/papermon-1.12.11.zip",
+      "sha256": "f184ebc465cbeba63943b0a8f5eac812c0c87013eca2cf7b93839ac17d1aa5ff",
+      "fileSizeBytes": 692046,
+      "version": "1.12.11",
+      "releasedAt": "2026-12-27T03:12:35Z",
       "manifestPath": "manifest.json",
       "gameVersion": "0.0.0-dev || >=0.4.13 <2.0.0",
-      "surveyedRelease": "v1.12.10"
+      "surveyedRelease": "v1.12.11"
     }
   },
   {
