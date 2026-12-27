@@ -10300,15 +10300,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v1.4.0/woob_os-1.4.0.zip",
-      "sha256": "b0cf077865269574106f7313dedcdecaf9ebb741d00f46ee74945a01cd062124",
-      "fileSizeBytes": 4948801,
-      "version": "1.4.0",
-      "releasedAt": "2026-12-26T23:36:28Z",
+      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v1.5.1/woob_os-1.5.1.zip",
+      "sha256": "4cc3525bd3b7d174d68df6534044ea92cc1ce48ce0b990f1bc56b717467a5b19",
+      "fileSizeBytes": 4952052,
+      "version": "1.5.1",
+      "releasedAt": "2026-12-27T17:56:12Z",
       "manifestPath": "manifest.json",
       "modId": "woob_os",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v1.4.0"
+      "surveyedRelease": "v1.5.1"
     }
   },
   {
@@ -14392,15 +14392,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.0/Free-Roam-1.6.0.zip",
-      "sha256": "2fba5d2346ee6f045910e5419392f89cf3981b4a1aa3724142b974dde69ff8f1",
-      "fileSizeBytes": 331554,
-      "version": "1.6.0",
-      "releasedAt": "2026-12-24T05:26:38Z",
+      "fileUrl": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.1/Free-Roam-1.6.1.zip",
+      "sha256": "d3898f7f8118e1a2aaae10da3dc7668a8216348e16548f50e64fdf0d2282ce54",
+      "fileSizeBytes": 340553,
+      "version": "1.6.1",
+      "releasedAt": "2026-12-27T15:17:53Z",
       "manifestPath": "manifest.json",
       "modId": "Free-Roam",
       "gameVersion": "0.0.0-dev || >=0.1.69 <3.0.0",
-      "surveyedRelease": "1.6.0"
+      "surveyedRelease": "1.6.1"
     }
   },
   {
@@ -14745,14 +14745,14 @@
     "directSource": {
       "permission": "none-direct-source",
       "modId": "papermon",
-      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.13.0/papermon-1.13.0.zip",
-      "sha256": "3ab1e71a11b6c39ebaeaab334043f42ab708623870acdff8218c3762a79b945c",
-      "fileSizeBytes": 861038,
-      "version": "1.13.0",
-      "releasedAt": "2026-12-27T08:41:19Z",
+      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.13.2/papermon-1.13.2.zip",
+      "sha256": "759d52a55b709dcce5d518b3148f13ee8babf4b92bf5bd92caf5da0d28945a94",
+      "fileSizeBytes": 862868,
+      "version": "1.13.2",
+      "releasedAt": "2026-12-27T17:56:30Z",
       "manifestPath": "manifest.json",
       "gameVersion": "0.0.0-dev || >=0.4.13 <2.0.0",
-      "surveyedRelease": "v1.13.0"
+      "surveyedRelease": "v1.13.2"
     }
   },
   {

@@ -9869,8 +9869,8 @@
         "name": "poooooby",
         "url": "https://github.com/poooooby/vivid-worlds-og"
       },
-      "version": "1.3.3",
-      "releasedAt": "2026-12-16",
+      "version": "1.3.4",
+      "releasedAt": "2026-12-27",
       "license": {
         "spdx": "MIT"
       },
@@ -9881,9 +9881,9 @@
       "target": "Gen1Recomp",
       "screenshots": [],
       "download": {
-        "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.3.3/vivid-worlds-og-v1.3.3.zip",
-        "sizeBytes": 3352949,
-        "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994",
+        "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.3.4/vivid-worlds-og-v1.3.4.zip",
+        "sizeBytes": 3353529,
+        "sha256": "73f1b5f5b35393bc799c1ff30753d7882fd0852055aad7b104256ff17480599d",
         "manifestPath": "manifest.json"
       },
       "engine": {
@@ -28044,13 +28044,13 @@
           "url": "https://raw.githubusercontent.com/poooooby/woob_os/main/docs/screenshots/map.png"
         }
       ],
-      "version": "1.4.0",
-      "releasedAt": "2026-12-26T23:36:28Z",
+      "version": "1.5.1",
+      "releasedAt": "2026-12-27T17:56:12Z",
       "modID": "woob_os",
       "download": {
-        "url": "https://github.com/poooooby/woob_os/releases/download/v1.4.0/woob_os-1.4.0.zip",
-        "sizeBytes": 4948801,
-        "sha256": "b0cf077865269574106f7313dedcdecaf9ebb741d00f46ee74945a01cd062124",
+        "url": "https://github.com/poooooby/woob_os/releases/download/v1.5.1/woob_os-1.5.1.zip",
+        "sizeBytes": 4952052,
+        "sha256": "4cc3525bd3b7d174d68df6534044ea92cc1ce48ce0b990f1bc56b717467a5b19",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -34212,13 +34212,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.6.0",
-      "releasedAt": "2026-12-24T05:26:38Z",
+      "version": "1.6.1",
+      "releasedAt": "2026-12-27T15:17:53Z",
       "modID": "Free-Roam",
       "download": {
-        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.0/Free-Roam-1.6.0.zip",
-        "sizeBytes": 331554,
-        "sha256": "2fba5d2346ee6f045910e5419392f89cf3981b4a1aa3724142b974dde69ff8f1",
+        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.1/Free-Roam-1.6.1.zip",
+        "sizeBytes": 340553,
+        "sha256": "d3898f7f8118e1a2aaae10da3dc7668a8216348e16548f50e64fdf0d2282ce54",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -34723,13 +34723,13 @@
           "url": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/cinnabar-island.jpg"
         }
       ],
-      "version": "1.13.0",
-      "releasedAt": "2026-12-27T08:41:19Z",
+      "version": "1.13.2",
+      "releasedAt": "2026-12-27T17:56:30Z",
       "modID": "papermon",
       "download": {
-        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.13.0/papermon-1.13.0.zip",
-        "sizeBytes": 861038,
-        "sha256": "3ab1e71a11b6c39ebaeaab334043f42ab708623870acdff8218c3762a79b945c",
+        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.13.2/papermon-1.13.2.zip",
+        "sizeBytes": 862868,
+        "sha256": "759d52a55b709dcce5d518b3148f13ee8babf4b92bf5bd92caf5da0d28945a94",
         "manifestPath": "manifest.json"
       },
       "project": {
