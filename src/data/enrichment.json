@@ -12733,5 +12733,74 @@
         "leafgreen"
       ]
     }
+  },
+  "extended-encounter-table": {
+    "requirements": {
+      "games": [
+        "red",
+        "blue",
+        "yellow",
+        "gold",
+        "silver",
+        "crystal",
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ]
+    }
+  },
+  "hidden-item-sparkles": {
+    "requirements": {
+      "engineRange": ">=0.1.37 <2.0.0",
+      "games": [
+        "red",
+        "blue",
+        "yellow"
+      ]
+    }
+  },
+  "kanto-pinball": {
+    "requirements": {
+      "worksWith": [
+        "national_dex_gen3"
+      ],
+      "games": [
+        "red",
+        "blue",
+        "yellow",
+        "gold",
+        "silver",
+        "crystal",
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ]
+    }
+  },
+  "pixel-racers": {
+    "requirements": {
+      "worksWith": [
+        "woob_os",
+        "kanto_gear",
+        "national_dex_gen3"
+      ],
+      "games": [
+        "red",
+        "blue",
+        "yellow",
+        "gold",
+        "silver",
+        "crystal",
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ]
+    }
   }
 }

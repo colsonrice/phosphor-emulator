@@ -10300,15 +10300,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v1.5.2/woob_os-1.5.2.zip",
-      "sha256": "e3f4250dbb3e33c2d52bd5993f98815eed0c64002f026285fb7fbc1e1f55c1c2",
-      "fileSizeBytes": 4953316,
-      "version": "1.5.2",
-      "releasedAt": "2026-12-28T01:14:36Z",
+      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v1.5.5/woob_os-1.5.5.zip",
+      "sha256": "aaa3ad3c34277ebf4f695605c0d703dd2833f84235f6fcfebc1c395ccaeba3e6",
+      "fileSizeBytes": 4954926,
+      "version": "1.5.5",
+      "releasedAt": "2026-12-28T18:40:33Z",
       "manifestPath": "manifest.json",
       "modId": "woob_os",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v1.5.2"
+      "surveyedRelease": "v1.5.5"
     }
   },
   {
@@ -10492,15 +10492,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.24.0/modern_spawns-0.24.0.zip",
-      "sha256": "1a5bbfb4240759f2736ad83913ee40c2cd857a6332ab93b41a845c80f5d319bf",
-      "fileSizeBytes": 268186,
-      "version": "0.24.0",
-      "releasedAt": "2026-12-22T04:38:43Z",
+      "fileUrl": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.26.1/modern_spawns-0.26.1.zip",
+      "sha256": "fd93648bbc2894581f6900b30fda12cd6a9e581a2733a0775279c0ea6bc6fa9a",
+      "fileSizeBytes": 332935,
+      "version": "0.26.1",
+      "releasedAt": "2026-12-28T16:24:39Z",
       "manifestPath": "manifest.json",
       "modId": "modern_spawns",
       "gameVersion": ">=0.3.0",
-      "surveyedRelease": "v0.24.0"
+      "surveyedRelease": "v0.26.1"
     }
   },
   {
@@ -14785,6 +14785,134 @@
       "manifestPath": "manifest.json",
       "gameVersion": "0.0.0-dev || >=0.4.20 <2.0.0",
       "surveyedRelease": "v1.12.6"
+    }
+  },
+  {
+    "id": "extended-encounter-table",
+    "title": "Extended Encounter Table",
+    "creator": "Xmiq-gen1recomp",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "Lets mods add weighted wild encounters while keeping the original slots reachable in Generations 1, 2, and 3.",
+    "homepageUrl": "https://github.com/xmiq-gen1recomp/extended_encounter_table",
+    "modId": "extended_encounter_table",
+    "releasesUrl": "https://github.com/xmiq-gen1recomp/extended_encounter_table/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "modId": "extended_encounter_table",
+      "fileUrl": "https://github.com/xmiq-gen1recomp/extended_encounter_table/releases/download/1.0.0/extended_encounter_table.zip",
+      "sha256": "667c3ce462071f184ce2545b7b67c18681fcdd6c412ea7e16e6d51dc9b36c984",
+      "fileSizeBytes": 6279,
+      "version": "1.0.0",
+      "releasedAt": "2026-12-10T08:36:45Z",
+      "manifestPath": "manifest.json",
+      "gameVersion": null,
+      "surveyedRelease": "1.0.0"
+    }
+  },
+  {
+    "id": "hidden-item-sparkles",
+    "title": "Hidden Item Sparkles",
+    "creator": "depende3000",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "Marks every hidden item you haven't picked up yet with a blinking sparkle on the overworld, in 2D, TILT and 3D mods like Dramaless Shape. H hides or shows them.",
+    "homepageUrl": "https://github.com/depende3000/hidden_item_sparkles",
+    "modId": "hidden_item_sparkles",
+    "releasesUrl": "https://github.com/depende3000/hidden_item_sparkles/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "modId": "hidden_item_sparkles",
+      "fileUrl": "https://github.com/depende3000/hidden_item_sparkles/releases/download/v1.1.0/hidden_item_sparkles-1.1.0.zip",
+      "sha256": "abbaca2d1abcfbe2b2565c078d197f62b4e8f59e71fcf971804a84f38d6ee3ea",
+      "fileSizeBytes": 6897,
+      "version": "1.1.0",
+      "releasedAt": "2026-12-17T11:47:47Z",
+      "manifestPath": "manifest.json",
+      "gameVersion": ">=0.1.37 <2.0.0",
+      "surveyedRelease": "v1.1.0"
+    }
+  },
+  {
+    "id": "kanto-pinball",
+    "title": "Kanto Pinball",
+    "creator": "THCrazy420",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "Catch Pokémon across eight pinball tables, uncover two secret tables and earn prizes for your adventure. Challenge a friend on four local head-to-head tables.",
+    "homepageUrl": "https://github.com/THCrazy420/Gen1recomp-Kanto-Pinball",
+    "modId": "kanto_pinball",
+    "releasesUrl": "https://github.com/THCrazy420/Gen1recomp-Kanto-Pinball/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "modId": "kanto_pinball",
+      "fileUrl": "https://github.com/THCrazy420/Gen1recomp-Kanto-Pinball/releases/download/15.0.3/kanto_pinball-15.0.3.zip",
+      "sha256": "a81a92665b07e02446953a5cf56324f350eff79c7e428c17ecbffe5acfa6a7da",
+      "fileSizeBytes": 62242429,
+      "version": "15.0.3",
+      "releasedAt": "2026-12-27T01:50:41Z",
+      "manifestPath": "manifest.json",
+      "gameVersion": null,
+      "surveyedRelease": "15.0.3"
+    }
+  },
+  {
+    "id": "pixel-racers",
+    "title": "Pixel Racers",
+    "creator": "THCrazy420",
+    "kind": "mod",
+    "category": "gen1recomp",
+    "compatibility": [
+      "gen1recomp"
+    ],
+    "target": "Gen1Recomp",
+    "engine": {
+      "family": "gen1recomp",
+      "games": []
+    },
+    "summary": "Race as one of 12 Pokémon, explore Free Roam with up to four local players and trade arcade credits for items in your adventure’s Bag.",
+    "homepageUrl": "https://github.com/THCrazy420/Gen1recomp-Pixel-Racers",
+    "modId": "pixel_racers",
+    "releasesUrl": "https://github.com/THCrazy420/Gen1recomp-Pixel-Racers/releases",
+    "reviewStatus": "permission-needed",
+    "directSource": {
+      "permission": "none-direct-source",
+      "modId": "pixel_racers",
+      "fileUrl": "https://github.com/THCrazy420/Gen1recomp-Pixel-Racers/releases/download/0.6.32/pixel_racers-0.6.32.zip",
+      "sha256": "236c2582d87f8063d33858060faf7150d9d218d737b944b3fa61bbe6ed788d7e",
+      "fileSizeBytes": 27614623,
+      "version": "0.6.32",
+      "releasedAt": "2026-12-28T13:32:11Z",
+      "manifestPath": "manifest.json",
+      "gameVersion": null,
+      "surveyedRelease": "0.6.32"
     }
   }
 ]
