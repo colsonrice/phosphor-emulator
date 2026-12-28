@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "engines": [
     {
       "id": "gen1recomp",
@@ -27896,13 +27896,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.27.2",
-      "releasedAt": "2026-12-23T03:53:58Z",
+      "version": "1.27.3",
+      "releasedAt": "2026-12-28T02:16:28Z",
       "modID": "national_dex_gen3",
       "download": {
-        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.2/national_dex_gen3-1.27.2.zip",
-        "sizeBytes": 22652779,
-        "sha256": "d7f4b326795b6e46c43635a3ddf0b84d7f74b4c7707f5f4063274f0fe72fd980",
+        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.3/national_dex_gen3-1.27.3.zip",
+        "sizeBytes": 22653282,
+        "sha256": "0546b996ae11c0083c3a448ab01e422ef1c6ed1f5195f40887d1ec6e25d00e8b",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -28044,13 +28044,13 @@
           "url": "https://raw.githubusercontent.com/poooooby/woob_os/main/docs/screenshots/map.png"
         }
       ],
-      "version": "1.5.1",
-      "releasedAt": "2026-12-27T17:56:12Z",
+      "version": "1.5.2",
+      "releasedAt": "2026-12-28T01:14:36Z",
       "modID": "woob_os",
       "download": {
-        "url": "https://github.com/poooooby/woob_os/releases/download/v1.5.1/woob_os-1.5.1.zip",
-        "sizeBytes": 4952052,
-        "sha256": "4cc3525bd3b7d174d68df6534044ea92cc1ce48ce0b990f1bc56b717467a5b19",
+        "url": "https://github.com/poooooby/woob_os/releases/download/v1.5.2/woob_os-1.5.2.zip",
+        "sizeBytes": 4953316,
+        "sha256": "e3f4250dbb3e33c2d52bd5993f98815eed0c64002f026285fb7fbc1e1f55c1c2",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -34212,14 +34212,14 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.6.1",
-      "releasedAt": "2026-12-27T15:17:53Z",
+      "version": "1.6.2",
+      "releasedAt": "2026-12-27T23:13:15Z",
       "modID": "Free-Roam",
       "download": {
-        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.1/Free-Roam-1.6.1.zip",
-        "sizeBytes": 340553,
-        "sha256": "d3898f7f8118e1a2aaae10da3dc7668a8216348e16548f50e64fdf0d2282ce54",
-        "manifestPath": "manifest.json"
+        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.2/Free-Roam-1.6.2-source.zip",
+        "sizeBytes": 345096,
+        "sha256": "c2d44358da168639f100a94c21b68a313b266b9b5a25a7bb5e28b4ddb0b5b9c6",
+        "manifestPath": "Free-Roam-1.6.2/manifest.json"
       },
       "project": {
         "url": "https://github.com/Theeohn/Free-Roam/releases",

@@ -10236,15 +10236,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.2/national_dex_gen3-1.27.2.zip",
-      "sha256": "d7f4b326795b6e46c43635a3ddf0b84d7f74b4c7707f5f4063274f0fe72fd980",
-      "fileSizeBytes": 22652779,
-      "version": "1.27.2",
-      "releasedAt": "2026-12-23T03:53:58Z",
+      "fileUrl": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.3/national_dex_gen3-1.27.3.zip",
+      "sha256": "0546b996ae11c0083c3a448ab01e422ef1c6ed1f5195f40887d1ec6e25d00e8b",
+      "fileSizeBytes": 22653282,
+      "version": "1.27.3",
+      "releasedAt": "2026-12-28T02:16:28Z",
       "manifestPath": "manifest.json",
       "modId": "national_dex_gen3",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v1.27.2"
+      "surveyedRelease": "v1.27.3"
     }
   },
   {
@@ -10300,15 +10300,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v1.5.1/woob_os-1.5.1.zip",
-      "sha256": "4cc3525bd3b7d174d68df6534044ea92cc1ce48ce0b990f1bc56b717467a5b19",
-      "fileSizeBytes": 4952052,
-      "version": "1.5.1",
-      "releasedAt": "2026-12-27T17:56:12Z",
+      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v1.5.2/woob_os-1.5.2.zip",
+      "sha256": "e3f4250dbb3e33c2d52bd5993f98815eed0c64002f026285fb7fbc1e1f55c1c2",
+      "fileSizeBytes": 4953316,
+      "version": "1.5.2",
+      "releasedAt": "2026-12-28T01:14:36Z",
       "manifestPath": "manifest.json",
       "modId": "woob_os",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v1.5.1"
+      "surveyedRelease": "v1.5.2"
     }
   },
   {
@@ -14392,15 +14392,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.1/Free-Roam-1.6.1.zip",
-      "sha256": "d3898f7f8118e1a2aaae10da3dc7668a8216348e16548f50e64fdf0d2282ce54",
-      "fileSizeBytes": 340553,
-      "version": "1.6.1",
-      "releasedAt": "2026-12-27T15:17:53Z",
-      "manifestPath": "manifest.json",
+      "fileUrl": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.2/Free-Roam-1.6.2-source.zip",
+      "sha256": "c2d44358da168639f100a94c21b68a313b266b9b5a25a7bb5e28b4ddb0b5b9c6",
+      "fileSizeBytes": 345096,
+      "version": "1.6.2",
+      "releasedAt": "2026-12-27T23:13:15Z",
+      "manifestPath": "Free-Roam-1.6.2/manifest.json",
       "modId": "Free-Roam",
       "gameVersion": "0.0.0-dev || >=0.1.69 <3.0.0",
-      "surveyedRelease": "1.6.1"
+      "surveyedRelease": "1.6.2"
     }
   },
   {
