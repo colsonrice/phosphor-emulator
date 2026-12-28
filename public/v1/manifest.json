@@ -34212,14 +34212,14 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.6.2",
-      "releasedAt": "2026-12-27T23:13:15Z",
+      "version": "1.6.3",
+      "releasedAt": "2026-12-28T05:36:33Z",
       "modID": "Free-Roam",
       "download": {
-        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.2/Free-Roam-1.6.2-source.zip",
-        "sizeBytes": 345096,
-        "sha256": "c2d44358da168639f100a94c21b68a313b266b9b5a25a7bb5e28b4ddb0b5b9c6",
-        "manifestPath": "Free-Roam-1.6.2/manifest.json"
+        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.3/Free-Roam-1.6.3.zip",
+        "sizeBytes": 351221,
+        "sha256": "d24c1bd81c7f75ed732e158b7e4ef924e0c37c661fb7bf05c2cd33c82f6814f5",
+        "manifestPath": "manifest.json"
       },
       "project": {
         "url": "https://github.com/Theeohn/Free-Roam/releases",

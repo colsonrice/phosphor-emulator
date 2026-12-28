@@ -14392,15 +14392,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.2/Free-Roam-1.6.2-source.zip",
-      "sha256": "c2d44358da168639f100a94c21b68a313b266b9b5a25a7bb5e28b4ddb0b5b9c6",
-      "fileSizeBytes": 345096,
-      "version": "1.6.2",
-      "releasedAt": "2026-12-27T23:13:15Z",
-      "manifestPath": "Free-Roam-1.6.2/manifest.json",
+      "fileUrl": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.3/Free-Roam-1.6.3.zip",
+      "sha256": "d24c1bd81c7f75ed732e158b7e4ef924e0c37c661fb7bf05c2cd33c82f6814f5",
+      "fileSizeBytes": 351221,
+      "version": "1.6.3",
+      "releasedAt": "2026-12-28T05:36:33Z",
+      "manifestPath": "manifest.json",
       "modId": "Free-Roam",
       "gameVersion": "0.0.0-dev || >=0.1.69 <3.0.0",
-      "surveyedRelease": "1.6.2"
+      "surveyedRelease": "1.6.3"
     }
   },
   {
