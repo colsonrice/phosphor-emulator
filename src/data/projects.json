@@ -10236,15 +10236,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.4/national_dex_gen3-1.27.4.zip",
-      "sha256": "a12b0db16a1463816292f12bc111b48a11fe160fd7ef56ae98eb4f5a45c79235",
-      "fileSizeBytes": 22653469,
-      "version": "1.27.4",
-      "releasedAt": "2026-12-29T02:03:03Z",
+      "fileUrl": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.5/national_dex_gen3-1.27.5.zip",
+      "sha256": "c6f24288e14d5529679da2fa8911690bccfcbcde1985f91c050a2dccd20624bc",
+      "fileSizeBytes": 22654646,
+      "version": "1.27.5",
+      "releasedAt": "2026-12-29T16:25:47Z",
       "manifestPath": "manifest.json",
       "modId": "national_dex_gen3",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v1.27.4"
+      "surveyedRelease": "v1.27.5"
     }
   },
   {
@@ -10300,15 +10300,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v1.5.5/woob_os-1.5.5.zip",
-      "sha256": "aaa3ad3c34277ebf4f695605c0d703dd2833f84235f6fcfebc1c395ccaeba3e6",
-      "fileSizeBytes": 4954926,
-      "version": "1.5.5",
-      "releasedAt": "2026-12-28T18:40:33Z",
+      "fileUrl": "https://github.com/poooooby/woob_os/releases/download/v1.5.6/woob_os-1.5.6.zip",
+      "sha256": "c8a1f2a821c3f697b107e1ae271f893d8c066cb5ef041a29974122213ebd0d14",
+      "fileSizeBytes": 4957298,
+      "version": "1.5.6",
+      "releasedAt": "2026-12-29T16:26:11Z",
       "manifestPath": "manifest.json",
       "modId": "woob_os",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v1.5.5"
+      "surveyedRelease": "v1.5.6"
     }
   },
   {
