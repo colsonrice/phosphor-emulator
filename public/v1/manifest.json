@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "engines": [
     {
       "id": "gen1recomp",
@@ -27896,13 +27896,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.27.3",
-      "releasedAt": "2026-12-28T02:16:28Z",
+      "version": "1.27.4",
+      "releasedAt": "2026-12-29T02:03:03Z",
       "modID": "national_dex_gen3",
       "download": {
-        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.3/national_dex_gen3-1.27.3.zip",
-        "sizeBytes": 22653282,
-        "sha256": "0546b996ae11c0083c3a448ab01e422ef1c6ed1f5195f40887d1ec6e25d00e8b",
+        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.4/national_dex_gen3-1.27.4.zip",
+        "sizeBytes": 22653469,
+        "sha256": "a12b0db16a1463816292f12bc111b48a11fe160fd7ef56ae98eb4f5a45c79235",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -34723,13 +34723,13 @@
           "url": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/cinnabar-island.jpg"
         }
       ],
-      "version": "1.13.2",
-      "releasedAt": "2026-12-27T17:56:30Z",
+      "version": "1.14.1",
+      "releasedAt": "2026-12-29T03:34:14Z",
       "modID": "papermon",
       "download": {
-        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.13.2/papermon-1.13.2.zip",
-        "sizeBytes": 862868,
-        "sha256": "759d52a55b709dcce5d518b3148f13ee8babf4b92bf5bd92caf5da0d28945a94",
+        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.14.1/papermon-1.14.1.zip",
+        "sizeBytes": 879955,
+        "sha256": "72e2f70cc53052e47d68c07b09e508f4a07a6f28e0d31a3c611970cabb9295ae",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -34972,13 +34972,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.6.32",
-      "releasedAt": "2026-12-28T13:32:11Z",
+      "version": "0.6.35",
+      "releasedAt": "2026-12-29T01:19:59Z",
       "modID": "pixel_racers",
       "download": {
-        "url": "https://github.com/THCrazy420/Gen1recomp-Pixel-Racers/releases/download/0.6.32/pixel_racers-0.6.32.zip",
-        "sizeBytes": 27614623,
-        "sha256": "236c2582d87f8063d33858060faf7150d9d218d737b944b3fa61bbe6ed788d7e",
+        "url": "https://github.com/THCrazy420/Gen1recomp-Pixel-Racers/releases/download/0.6.35/pixel_racers-0.6.35.zip",
+        "sizeBytes": 27737790,
+        "sha256": "cb6bb3f35a3ce976914b39ff129ef917241d2f998ebb404820d325533e09f014",
         "manifestPath": "manifest.json"
       },
       "project": {

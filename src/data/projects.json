@@ -10236,15 +10236,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.3/national_dex_gen3-1.27.3.zip",
-      "sha256": "0546b996ae11c0083c3a448ab01e422ef1c6ed1f5195f40887d1ec6e25d00e8b",
-      "fileSizeBytes": 22653282,
-      "version": "1.27.3",
-      "releasedAt": "2026-12-28T02:16:28Z",
+      "fileUrl": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.4/national_dex_gen3-1.27.4.zip",
+      "sha256": "a12b0db16a1463816292f12bc111b48a11fe160fd7ef56ae98eb4f5a45c79235",
+      "fileSizeBytes": 22653469,
+      "version": "1.27.4",
+      "releasedAt": "2026-12-29T02:03:03Z",
       "manifestPath": "manifest.json",
       "modId": "national_dex_gen3",
       "gameVersion": ">=0.3.95",
-      "surveyedRelease": "v1.27.3"
+      "surveyedRelease": "v1.27.4"
     }
   },
   {
@@ -14745,14 +14745,14 @@
     "directSource": {
       "permission": "none-direct-source",
       "modId": "papermon",
-      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.13.2/papermon-1.13.2.zip",
-      "sha256": "759d52a55b709dcce5d518b3148f13ee8babf4b92bf5bd92caf5da0d28945a94",
-      "fileSizeBytes": 862868,
-      "version": "1.13.2",
-      "releasedAt": "2026-12-27T17:56:30Z",
+      "fileUrl": "https://github.com/Nexhas28/papermon/releases/download/v1.14.1/papermon-1.14.1.zip",
+      "sha256": "72e2f70cc53052e47d68c07b09e508f4a07a6f28e0d31a3c611970cabb9295ae",
+      "fileSizeBytes": 879955,
+      "version": "1.14.1",
+      "releasedAt": "2026-12-29T03:34:14Z",
       "manifestPath": "manifest.json",
       "gameVersion": "0.0.0-dev || >=0.4.13 <2.0.0",
-      "surveyedRelease": "v1.13.2"
+      "surveyedRelease": "v1.14.1"
     }
   },
   {
@@ -14905,14 +14905,14 @@
     "directSource": {
       "permission": "none-direct-source",
       "modId": "pixel_racers",
-      "fileUrl": "https://github.com/THCrazy420/Gen1recomp-Pixel-Racers/releases/download/0.6.32/pixel_racers-0.6.32.zip",
-      "sha256": "236c2582d87f8063d33858060faf7150d9d218d737b944b3fa61bbe6ed788d7e",
-      "fileSizeBytes": 27614623,
-      "version": "0.6.32",
-      "releasedAt": "2026-12-28T13:32:11Z",
+      "fileUrl": "https://github.com/THCrazy420/Gen1recomp-Pixel-Racers/releases/download/0.6.35/pixel_racers-0.6.35.zip",
+      "sha256": "cb6bb3f35a3ce976914b39ff129ef917241d2f998ebb404820d325533e09f014",
+      "fileSizeBytes": 27737790,
+      "version": "0.6.35",
+      "releasedAt": "2026-12-29T01:19:59Z",
       "manifestPath": "manifest.json",
       "gameVersion": null,
-      "surveyedRelease": "0.6.32"
+      "surveyedRelease": "0.6.35"
     }
   }
 ]
