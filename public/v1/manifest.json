@@ -29694,13 +29694,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.20.3",
-      "releasedAt": "2026-12-24T01:12:44Z",
+      "version": "0.21.0",
+      "releasedAt": "2026-12-29T05:11:08Z",
       "modID": "gen3-hd-sprites",
       "download": {
-        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.20.3/gen3-hd-sprites-0.20.3.zip",
-        "sizeBytes": 1290100,
-        "sha256": "d4195bb898ad3cc5dc59e75971e52927a3571c7a080dea78d97dbed7ebccb7fa",
+        "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.21.0/gen3-hd-sprites-0.21.0.zip",
+        "sizeBytes": 1412007,
+        "sha256": "30e58dd0eaa46a7f7cbac96e12238a02e14685d1cc3825774adb1979b39a4bfd",
         "manifestPath": "manifest.json"
       },
       "project": {
