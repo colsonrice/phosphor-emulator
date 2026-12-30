@@ -27896,13 +27896,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.27.5",
-      "releasedAt": "2026-12-29T16:25:47Z",
+      "version": "1.27.6",
+      "releasedAt": "2026-12-29T23:13:03Z",
       "modID": "national_dex_gen3",
       "download": {
-        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.5/national_dex_gen3-1.27.5.zip",
-        "sizeBytes": 22654646,
-        "sha256": "c6f24288e14d5529679da2fa8911690bccfcbcde1985f91c050a2dccd20624bc",
+        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.6/national_dex_gen3-1.27.6.zip",
+        "sizeBytes": 22655159,
+        "sha256": "94d641981dee0c7b4790f5bfdde90adda9662c72d44cff8e09d9e9cbaa13fa0b",
         "manifestPath": "manifest.json"
       },
       "project": {
