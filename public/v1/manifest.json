@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "engines": [
     {
       "id": "gen1recomp",
@@ -27896,13 +27896,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.27.6",
-      "releasedAt": "2026-12-29T23:13:03Z",
+      "version": "1.27.7",
+      "releasedAt": "2026-12-30T06:17:09Z",
       "modID": "national_dex_gen3",
       "download": {
-        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.6/national_dex_gen3-1.27.6.zip",
-        "sizeBytes": 22655159,
-        "sha256": "94d641981dee0c7b4790f5bfdde90adda9662c72d44cff8e09d9e9cbaa13fa0b",
+        "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.7/national_dex_gen3-1.27.7.zip",
+        "sizeBytes": 22655925,
+        "sha256": "ff56c5b07a7dcceae5998d93b1baa05ee1a36e23c8c09ab6d9699f922a947f60",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -28380,13 +28380,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "0.26.1",
-      "releasedAt": "2026-12-28T16:24:39Z",
+      "version": "0.27.0",
+      "releasedAt": "2026-12-30T06:09:02Z",
       "modID": "modern_spawns",
       "download": {
-        "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.26.1/modern_spawns-0.26.1.zip",
-        "sizeBytes": 332935,
-        "sha256": "fd93648bbc2894581f6900b30fda12cd6a9e581a2733a0775279c0ea6bc6fa9a",
+        "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.27.0/modern_spawns-0.27.0.zip",
+        "sizeBytes": 696459,
+        "sha256": "cff7b65fba250adee1b3c67439ebdad26be2e87c2b7b066bd20f5cc8346efb51",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -34723,13 +34723,13 @@
           "url": "https://raw.githubusercontent.com/Nexhas28/papermon/v1.12.6/docs/images/cinnabar-island.jpg"
         }
       ],
-      "version": "1.14.1",
-      "releasedAt": "2026-12-29T03:34:14Z",
+      "version": "1.14.2",
+      "releasedAt": "2026-12-30T06:08:35Z",
       "modID": "papermon",
       "download": {
-        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.14.1/papermon-1.14.1.zip",
-        "sizeBytes": 879955,
-        "sha256": "72e2f70cc53052e47d68c07b09e508f4a07a6f28e0d31a3c611970cabb9295ae",
+        "url": "https://github.com/Nexhas28/papermon/releases/download/v1.14.2/papermon-1.14.2.zip",
+        "sizeBytes": 892320,
+        "sha256": "a965a775ff03d80eb08cc107f9fb4386e9907ffe771edf77fa22eac515731cc9",
         "manifestPath": "manifest.json"
       },
       "project": {
