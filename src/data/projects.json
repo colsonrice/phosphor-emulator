@@ -10460,15 +10460,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.4.0/Lightweight-Weather-and-Skies-1.4.0.zip",
-      "sha256": "d2ed78093f8f023b7c1d00d8c078ca8d95ed2127d9ab7056836b5338832802c1",
-      "fileSizeBytes": 29936539,
-      "version": "1.4.0",
-      "releasedAt": "2026-12-23T01:56:42Z",
+      "fileUrl": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.5.0/Lightweight-Weather-and-Skies-1.5.0.zip",
+      "sha256": "b47d3f41beba2fe661f1f91c2048a49d1a69be9ec2262afe2cfa9cfd9a3f14d5",
+      "fileSizeBytes": 35167823,
+      "version": "1.5.0",
+      "releasedAt": "2026-12-31T09:36:42Z",
       "manifestPath": "manifest.json",
       "modId": "the_world_weather_quest_lite_private",
       "gameVersion": ">=0.1.37 <2.0.0",
-      "surveyedRelease": "v1.4.0"
+      "surveyedRelease": "v1.5.0"
     }
   },
   {

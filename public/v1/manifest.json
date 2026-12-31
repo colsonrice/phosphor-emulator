@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "engines": [
     {
       "id": "gen1recomp",
@@ -28312,13 +28312,13 @@
           "url": "https://raw.githubusercontent.com/HimioneGranger/Lightweight-Weather-and-Skies/main/media/lightning-anvil.gif"
         }
       ],
-      "version": "1.4.0",
-      "releasedAt": "2026-12-23T01:56:42Z",
+      "version": "1.5.0",
+      "releasedAt": "2026-12-31T09:36:42Z",
       "modID": "the_world_weather_quest_lite_private",
       "download": {
-        "url": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.4.0/Lightweight-Weather-and-Skies-1.4.0.zip",
-        "sizeBytes": 29936539,
-        "sha256": "d2ed78093f8f023b7c1d00d8c078ca8d95ed2127d9ab7056836b5338832802c1",
+        "url": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.5.0/Lightweight-Weather-and-Skies-1.5.0.zip",
+        "sizeBytes": 35167823,
+        "sha256": "b47d3f41beba2fe661f1f91c2048a49d1a69be9ec2262afe2cfa9cfd9a3f14d5",
         "manifestPath": "manifest.json"
       },
       "project": {
