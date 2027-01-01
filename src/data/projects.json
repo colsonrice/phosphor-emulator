@@ -14296,15 +14296,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/Theeohn/QoL-Comp/releases/download/1.61.0/qol_comp-1.61.0.zip",
-      "sha256": "8727cbfe3ad001a7cfd3ed20f6def2f47087728b27ae7d42df22df2d08fd0457",
-      "fileSizeBytes": 113092,
-      "version": "1.61",
-      "releasedAt": "2026-11-30T01:10:30Z",
+      "fileUrl": "https://github.com/Theeohn/QoL-Comp/releases/download/2.0.0/qol_comp-2.0.0.zip",
+      "sha256": "b5093880b5ae1786dba73e20ae2fcde054e18fa092ae4c831b386a5db87d349c",
+      "fileSizeBytes": 166849,
+      "version": "2.0.0",
+      "releasedAt": "2027-01-01T03:57:06Z",
       "manifestPath": "manifest.json",
       "modId": "qol_comp",
       "gameVersion": "0.0.0-dev || >=0.1.69 <3.0.0",
-      "surveyedRelease": "1.61.0"
+      "surveyedRelease": "2.0.0"
     }
   },
   {
@@ -14392,15 +14392,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.3/Free-Roam-1.6.3.zip",
-      "sha256": "d24c1bd81c7f75ed732e158b7e4ef924e0c37c661fb7bf05c2cd33c82f6814f5",
-      "fileSizeBytes": 351221,
-      "version": "1.6.3",
-      "releasedAt": "2026-12-28T05:36:33Z",
+      "fileUrl": "https://github.com/Theeohn/Free-Roam/releases/download/1.9.9/Free-Roam-1.9.9.zip",
+      "sha256": "a830487b6ce05e94ac865b66442c351c14b20825b0681564b55fce6b9c62a454",
+      "fileSizeBytes": 428767,
+      "version": "1.9.9",
+      "releasedAt": "2027-01-01T08:35:11Z",
       "manifestPath": "manifest.json",
       "modId": "Free-Roam",
       "gameVersion": "0.0.0-dev || >=0.1.69 <3.0.0",
-      "surveyedRelease": "1.6.3"
+      "surveyedRelease": "1.9.9"
     }
   },
   {

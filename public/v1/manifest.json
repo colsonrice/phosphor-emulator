@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "engines": [
     {
       "id": "gen1recomp",
@@ -34072,13 +34072,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.61",
-      "releasedAt": "2026-11-30T01:10:30Z",
+      "version": "2.0.0",
+      "releasedAt": "2027-01-01T03:57:06Z",
       "modID": "qol_comp",
       "download": {
-        "url": "https://github.com/Theeohn/QoL-Comp/releases/download/1.61.0/qol_comp-1.61.0.zip",
-        "sizeBytes": 113092,
-        "sha256": "8727cbfe3ad001a7cfd3ed20f6def2f47087728b27ae7d42df22df2d08fd0457",
+        "url": "https://github.com/Theeohn/QoL-Comp/releases/download/2.0.0/qol_comp-2.0.0.zip",
+        "sizeBytes": 166849,
+        "sha256": "b5093880b5ae1786dba73e20ae2fcde054e18fa092ae4c831b386a5db87d349c",
         "manifestPath": "manifest.json"
       },
       "project": {
@@ -34086,6 +34086,7 @@
         "status": "permission-needed"
       },
       "requirements": {
+        "engineRange": "0.0.0-dev || >=0.1.69 <3.0.0",
         "games": [
           "red",
           "blue",
@@ -34098,8 +34099,7 @@
           "ruby",
           "sapphire",
           "emerald"
-        ],
-        "engineRange": "0.0.0-dev || >=0.1.69 <3.0.0"
+        ]
       }
     },
     {
@@ -34212,13 +34212,13 @@
         "games": []
       },
       "screenshots": [],
-      "version": "1.6.3",
-      "releasedAt": "2026-12-28T05:36:33Z",
+      "version": "1.9.9",
+      "releasedAt": "2027-01-01T08:35:11Z",
       "modID": "Free-Roam",
       "download": {
-        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.3/Free-Roam-1.6.3.zip",
-        "sizeBytes": 351221,
-        "sha256": "d24c1bd81c7f75ed732e158b7e4ef924e0c37c661fb7bf05c2cd33c82f6814f5",
+        "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.9.9/Free-Roam-1.9.9.zip",
+        "sizeBytes": 428767,
+        "sha256": "a830487b6ce05e94ac865b66442c351c14b20825b0681564b55fce6b9c62a454",
         "manifestPath": "manifest.json"
       },
       "project": {
