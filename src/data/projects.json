@@ -10460,15 +10460,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.5.0/Lightweight-Weather-and-Skies-1.5.0.zip",
-      "sha256": "b47d3f41beba2fe661f1f91c2048a49d1a69be9ec2262afe2cfa9cfd9a3f14d5",
-      "fileSizeBytes": 35167823,
-      "version": "1.5.0",
-      "releasedAt": "2026-12-31T09:36:42Z",
+      "fileUrl": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.5.2/Lightweight-Weather-and-Skies-1.5.2.zip",
+      "sha256": "75beefa9252617dbc5f4454550a4d6c39473230b8a3203ff1176e4f062f1a4ab",
+      "fileSizeBytes": 35172113,
+      "version": "1.5.2",
+      "releasedAt": "2027-01-02T05:34:21Z",
       "manifestPath": "manifest.json",
       "modId": "the_world_weather_quest_lite_private",
       "gameVersion": ">=0.1.37 <2.0.0",
-      "surveyedRelease": "v1.5.0"
+      "surveyedRelease": "v1.5.2"
     }
   },
   {
@@ -14296,15 +14296,15 @@
     "reviewStatus": "permission-needed",
     "directSource": {
       "permission": "none-direct-source",
-      "fileUrl": "https://github.com/Theeohn/QoL-Comp/releases/download/2.0.0/qol_comp-2.0.0.zip",
-      "sha256": "b5093880b5ae1786dba73e20ae2fcde054e18fa092ae4c831b386a5db87d349c",
-      "fileSizeBytes": 166849,
-      "version": "2.0.0",
-      "releasedAt": "2027-01-01T03:57:06Z",
+      "fileUrl": "https://github.com/Theeohn/QoL-Comp/releases/download/2.0.1/qol_comp-2.0.1.zip",
+      "sha256": "5a12c0aafa4672d5f1aa45d1fc9495246bf06bc426a08cc0e56b200daa3a33c2",
+      "fileSizeBytes": 170260,
+      "version": "2.0.1",
+      "releasedAt": "2027-01-02T02:26:20Z",
       "manifestPath": "manifest.json",
       "modId": "qol_comp",
       "gameVersion": "0.0.0-dev || >=0.1.69 <3.0.0",
-      "surveyedRelease": "2.0.0"
+      "surveyedRelease": "2.0.1"
     }
   },
   {
